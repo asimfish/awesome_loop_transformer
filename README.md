@@ -441,7 +441,9 @@ Stable optimization, retrofitting, and reinforcement learning.
 
 - **Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers.** arXiv, 2026. [Paper](https://arxiv.org/abs/2606.18206) · [Code](https://github.com/nilskiKonjIzDunava/fprm)
 
-- **FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.29812)
+- **FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.29812) · [Code](https://github.com/Superone77/FlashLoop)
+
+  Training-free cross-loop token-sparse updates, sparse attention, and KV-residual quantization.
 
 - **From Chain-of-Thought to Loops: Non-Autoregressive Latent Reasoning via Looped Transformers.** arXiv, 2026. [Paper](https://arxiv.org/abs/2610.11472)
 
@@ -608,7 +610,9 @@ Adaptive halting, latency, memory, and quantization.
 
 - **Extending Reasoning in Typed Decision Models via Looping.** arXiv, 2026. [Paper](https://arxiv.org/abs/2611.07736)
 
-- **FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.29812)
+- **FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.29812) · [Code](https://github.com/Superone77/FlashLoop)
+
+  Training-free cross-loop token-sparse updates, sparse attention, and KV-residual quantization.
 
 - **FlexLoop: Depth-Elastic Looped Policies for Adaptive Test-Time Computation in Deep RL.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.34488)
 

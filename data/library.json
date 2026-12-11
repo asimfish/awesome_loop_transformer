@@ -6445,6 +6445,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2609.29812"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Superone77/FlashLoop"
       }
     ],
     "core": false,
@@ -6457,7 +6461,7 @@
       "Efficiency: Latency, KV Cache & Quantization",
       "Retrofitting & Training-Free"
     ],
-    "summary": "",
+    "summary": "Training-free cross-loop token-sparse updates, sparse attention, and KV-residual quantization.",
     "kind": "Paper"
   },
   {

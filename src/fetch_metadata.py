@@ -291,7 +291,7 @@ CURATED = [
     ("2609.33270", "Tiny Recursive Reasoners", "NeurIPS", 2026, "https://github.com/water-vapor/charm", "", "2026-11-06"),
     ("2610.08830", "Applications & Cross-Modal;Adaptive Computation & Halting", "arXiv", 2026, "", "", "2026-11-06"),
     ("2609.30820", "Efficiency: Latency, KV Cache & Quantization", "arXiv", 2026, "", "", "2026-11-06"),
-    ("2609.29812", "Efficiency: Latency, KV Cache & Quantization;Retrofitting & Training-Free", "arXiv", 2026, "", "", "2026-11-06"),
+    ("2609.29812", "Efficiency: Latency, KV Cache & Quantization;Retrofitting & Training-Free", "arXiv", 2026, "https://github.com/Superone77/FlashLoop", "Training-free cross-loop token-sparse updates, sparse attention, and KV-residual quantization.", "2026-11-06"),
     ("2609.29768", "Applications & Cross-Modal", "arXiv", 2026, "", "", "2026-11-06"),
     ("2609.27373", "Efficiency: Latency, KV Cache & Quantization", "arXiv", 2026, "https://github.com/tbn5pj/WISE_code", "", "2026-11-06"),
     ("2609.28809", "Tiny Recursive Reasoners;Interpretability & Latent Dynamics", "arXiv", 2026, "", "", "2026-11-06"),
