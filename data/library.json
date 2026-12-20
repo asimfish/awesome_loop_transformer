@@ -8129,5 +8129,32 @@
     ],
     "summary": "",
     "kind": "Paper"
+  },
+  {
+    "id": "loop-",
+    "title": "A Survey of Looped Transformers",
+    "year": 2026,
+    "venue": "Figshare",
+    "authors": "Haoyang Su",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.6084/m9.figshare.35397742"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Hoyant-Su/Looped-Transformers"
+      }
+    ],
+    "core": false,
+    "category": "Surveys & related reasoning",
+    "categories": [
+      "Surveys & related reasoning"
+    ],
+    "tags": [
+      "Surveys"
+    ],
+    "summary": "",
+    "kind": "Survey"
   }
 ]
