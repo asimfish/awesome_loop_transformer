@@ -22,7 +22,7 @@ A fixed pretraining budget and a variable inference budget answer different ques
 
 ## Understand the taxonomy
 
-The collection has six broad reading areas. Original fine-grained topics remain searchable on every record, and a paper can belong to more than one area. Core papers are a reading route rather than a separate research category.
+The collection has six broad reading areas divided into 13 topics. The README lists each paper once, under its primary topic; the browser also finds papers by their secondary topics. Core papers are a reading route rather than a separate research category.
 
 [Training & adaptation](index.html?category=Training+%26+adaptation#library) · [Architectures & pretraining](index.html?category=Architectures+%26+pretraining#library)
 
@@ -30,4 +30,4 @@ The collection has six broad reading areas. Original fine-grained topics remain 
 
 Check the baseline, data budget, model size, and evaluation setting before comparing results. The collection's listed year follows the existing catalog and may be a venue year rather than the first preprint date. External articles are context, not evidence of a proprietary model's architecture.
 
-[Complete paper catalog](data/papers.csv) · [Original core PDFs](https://github.com/asimfish/awesome_loop_transformer/tree/main/papers/original)
+[Complete paper catalog](data/papers.csv) · [BibTeX export](data/papers.bib)

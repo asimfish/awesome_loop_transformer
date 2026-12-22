@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
-<title id="title">RECURRENT DEPTH</title><desc id="desc">Repeat with the same parameters. Loop count controls computation; shared weights control parameter reuse.</desc>
-<rect width="1100" height="300" rx="16" fill="#132d35"/>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91c9c0"/></marker></defs>
-<g font-family="Verdana, sans-serif"><text x="38" y="38" fill="#9bb8bf" font-size="12" letter-spacing="3">RECURRENT DEPTH</text><rect x="80" y="92" width="260" height="104" rx="8" fill="#1e3b44" stroke="#47646b"/><text x="102" y="128" fill="#f6f5ed" font-size="24">Input</text><text x="102" y="159" fill="#c7d8da" font-size="14">Embed tokens</text><path d="M348 144H407" stroke="#91c9c0" stroke-width="2" marker-end="url(#arrow)"/><rect x="420" y="92" width="260" height="104" rx="8" fill="#28544f" stroke="#91c9c0"/><text x="442" y="128" fill="#f6f5ed" font-size="24">Shared block</text><text x="442" y="159" fill="#c7d8da" font-size="14">Update the hidden state</text><path d="M688 144H747" stroke="#91c9c0" stroke-width="2" marker-end="url(#arrow)"/><rect x="760" y="92" width="260" height="104" rx="8" fill="#1e3b44" stroke="#47646b"/><text x="782" y="128" fill="#f6f5ed" font-size="24">Output</text><text x="782" y="159" fill="#c7d8da" font-size="14">Read out a prediction</text><path d="M650 92V65H450V86" fill="none" stroke="#91c9c0" stroke-width="2" marker-end="url(#arrow)"/><text x="550" y="52" text-anchor="middle" fill="#c7d8da" font-size="13">Repeat with the same parameters</text><text x="550" y="276" text-anchor="middle" fill="#9bb8bf" font-size="14">Loop count controls computation; shared weights control parameter reuse.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title">
+<title id="title">Input passes through the same three layers r times, feeding the hidden state back each time, before the output.</title>
+<rect width="1100" height="310" rx="16" fill="#132d35"/>
+<g font-family="Lato, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+<g fill="none" stroke-width="3" stroke="#9bb8bf"><path d="M256 170H384M716 170H828"/></g>
+<g fill="none" stroke-width="7" stroke="#63c7b2"><path d="M694 170H720A20 20 0 0 0 740 150V98A20 20 0 0 0 720 78H380A20 20 0 0 0 360 98V150A20 20 0 0 0 380 170H392"/></g>
+<path d="M390 159L404 170L390 181Z" fill="#63c7b2" stroke="#63c7b2" stroke-width="2" stroke-linejoin="round"/>
+<path d="M828 160L842 170L828 180Z" fill="#9bb8bf"/>
+<g fill="#1e3b44" stroke="#5d8588" stroke-width="1.5"><rect x="66" y="122" width="190" height="96" rx="12"/><rect x="844" y="122" width="190" height="96" rx="12"/></g>
+<g fill="#f6f5ed"><text x="161" y="166" font-size="24" font-weight="700">Input</text><text x="939" y="166" font-size="24" font-weight="700">Output</text></g>
+<g fill="#c7d8da" font-size="17"><text x="161" y="194">token embeddings</text><text x="939" y="194">next-token scores</text></g>
+<g fill="#182c33"><rect x="406" y="112" width="84" height="116" rx="12" fill="#f6f5ed"/><text x="448" y="164" font-size="17">Layer</text><text x="448" y="194" font-size="24" font-weight="700">1</text><rect x="508" y="112" width="84" height="116" rx="12" fill="#f6f5ed"/><text x="550" y="164" font-size="17">Layer</text><text x="550" y="194" font-size="24" font-weight="700">2</text><rect x="610" y="112" width="84" height="116" rx="12" fill="#f6f5ed"/><text x="652" y="164" font-size="17">Layer</text><text x="652" y="194" font-size="24" font-weight="700">3</text></g>
+<text x="550" y="54" fill="#8fd6c6" font-size="21" font-weight="700">Loop r times with the same weights</text>
+<text x="550" y="276" fill="#c7d8da" font-size="19">3 stored layers × r loops = 3r layers of computation</text>
+</g></svg>

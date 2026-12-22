@@ -7,8 +7,8 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIMARY = ["README.md", "guide.md", "index.html", "guide.html", "data/library.json",
-           "assets/overview.svg", "assets/overview-mobile.svg", "assets/favicon.svg"]
+PRIMARY = ["README.md", "guide.md", "models.md", "CONTRIBUTING.md", "CHANGELOG.md", "index.html", "guide.html", "data/library.json",
+           "assets/overview.svg", "assets/overview-mobile.svg", "assets/favicon.svg", "assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg"]
 CJK = re.compile(r"[\u3400-\u9fff]")
 
 class Page(HTMLParser):
@@ -44,6 +44,10 @@ def check_local(base, url):
     assert target.is_relative_to(ROOT), f"Link leaves the repository: {url}"
     assert target.exists(), f"Missing local reference: {url}"
 
+def markdown_refs(source):
+    """Link targets in Markdown, including embedded HTML such as the logo."""
+    return re.findall(r"\]\(([^)]+)\)", source) + re.findall(r'\b(?:src|srcset|href)="([^"]+)"', source)
+
 def main():
     papers = json.loads((ROOT / "data/library.json").read_text(encoding="utf-8"))
     assert len(papers) == len({p["id"] for p in papers}), "Duplicate IDs"
@@ -64,15 +68,19 @@ def main():
             for img in page.images:
                 assert img.get("alt"), f"Missing image description: {name}"
         elif path.suffix == ".md":
-            for url in re.findall(r"\]\(([^)]+)\)", source):
+            for url in markdown_refs(source):
                 check_local(path.parent, url)
             anchors=set(re.findall(r'<a id="([^"]+)"',source))
-            anchors.update(re.sub(r"[^\w\s-]","",line.lstrip("# ").lower()).replace(" ","-")
+            anchors.update(re.sub(r"[^\w\s-]","",line.lstrip("# ").strip().lower()).replace(" ","-")
                            for line in source.splitlines() if line.startswith("#"))
             for fragment in re.findall(r"\]\(#([^)]*)\)",source):
                 assert fragment in anchors, f"Missing Markdown anchor: {fragment}"
         elif path.suffix == ".svg":
             ET.fromstring(source)
+    chinese = (ROOT / "README_zh.md").read_text(encoding="utf-8")
+    assert "{{" not in chinese, "Unfilled placeholder in README_zh.md"
+    for url in markdown_refs(chinese):
+        check_local(ROOT, url)
     for path in (ROOT / "assets/figures/en").glob("*.svg"):
         source = path.read_text(encoding="utf-8")
         assert not CJK.search(source), f"Non-English figure: {path.name}"

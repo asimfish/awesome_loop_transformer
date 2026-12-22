@@ -1,29 +1,32 @@
+<!-- Generated from data/readme_zh.md. Do not edit README_zh.md by hand. -->
+
 <div align="center">
 
-<a href="https://github.com/asimfish/awesome_loop_transformer"><img src="assets/banner.svg" alt="Awesome Loop Transformer：循环 Transformer、循环深度与潜在推理" width="100%"></a>
+<a href="https://asimfish.github.io/awesome_loop_transformer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="Awesome Loop Transformer" width="540"></picture></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-333-0173B2)](README.md#content)
-[![Updated](https://img.shields.io/badge/updated-2026--11--06-029E73)](#最近更新)
-[![Slides](https://img.shields.io/badge/slides-online-DE8F05)](https://asimfish.github.io/awesome_loop_transformer/slides/html/)
-[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Papers](https://img.shields.io/badge/papers-646-17675d)](README.md#catalog)
+[![Updated](https://img.shields.io/badge/updated-2026--12--22-17675d)](#最近更新)
+[![Slides](https://img.shields.io/badge/slides-online-17675d)](https://asimfish.github.io/awesome_loop_transformer/slides/html/)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/asimfish/awesome_loop_transformer?style=social)](https://github.com/asimfish/awesome_loop_transformer/stargazers)
 
-[English](README.md) · **中文导读** · [综述](survey/zh/survey_zh.md) · [逐篇解读](reports/zh/) · [在线幻灯](https://asimfish.github.io/awesome_loop_transformer/slides/html/) · [参与贡献](CONTRIBUTING.md)
+[English](README.md) · **中文导读** · [论文浏览器](https://asimfish.github.io/awesome_loop_transformer/) · [综述](survey/zh/survey_zh.md) · [逐篇解读](reports/zh/) · [在线幻灯](https://asimfish.github.io/awesome_loop_transformer/slides/html/) · [参与贡献](CONTRIBUTING.md)
 
 </div>
 
-# Awesome Loop Transformer：循环 Transformer、循环深度与潜在推理
+# 循环 Transformer 中文导读
 
-论文列表（333 篇、14 个主题）以英文维护在 [README.md](README.md)，本文件是中文导读。
+论文列表（646 篇、13 个主题）以英文维护在 [README.md](README.md)，本文件是中文导读。
 
 这是一个围绕 **循环 Transformer（looped / recurrent-depth / weight-tied transformer）** 及其周边潜在推理工作的资料库，覆盖 2018 年的 Universal Transformer 到 2026 年在算力匹配下首次战胜普通 MoE 的循环模型——也就是 The Information 报道中 GPT-6 Astra 所用的 "recurrent depth" 技术路线。
 
-起点是微信文章[《刚刚，GPT-6 Astra 背后的 Loop 技术全被挖出来了》](https://mp.weixin.qq.com/s/7vEMyFVpf2O9WL4Lu4gSFQ)（PaperAgent，整理自 [@nrehiew_](https://x.com/nrehiew_/status/2095115984873062675) 的推文串）。文章串起的五篇论文在 README 中加 ⭐ 标注，每篇都有逐篇深度解读、保版式中译 PDF，并有一份含十条趋势洞察的综述。其余文献来自 2026-09-06 的 arXiv 全量检索，2026-11-06 补充了 9–11 月的新论文（README 中以 🆕 标注）。
+起点是微信文章[《刚刚，GPT-6 Astra 背后的 Loop 技术全被挖出来了》](https://mp.weixin.qq.com/s/7vEMyFVpf2O9WL4Lu4gSFQ)（PaperAgent，整理自 [@nrehiew_](https://x.com/nrehiew_/status/2095115984873062675) 的推文串）。文章串起的五篇论文列在 README 的 [Core readings](README.md#core-readings) 一节，每篇都有逐篇深度解读、保版式中译 PDF，并有一份含十条趋势洞察的综述。其余文献来自 2026-09-06 的 arXiv 全量检索，2026-11-06 补充了 9–11 月的新论文，2026-12-22 补充了 11 月 6 日以来的新论文和此前漏收的论文。
 
 ## 最近更新
 
-- **2026-11-06**：新增 211 篇论文（🆕），其中 167 篇是 2026 年 9–11 月的新论文，44 篇是首轮检索漏掉的 6–8 月论文；新增[九月以来的变化](#九月以来的变化)一节；英文 README 重排（每个主题加一句范围说明、条目压缩为一行并标注会议）；综述第 10 节、报告 PDF 和 HTML / Beamer / PPTX 幻灯片同步更新（新增一页"九月以来的六个变化"）。
+- **2026-12-22**：新增 312 篇论文，其中 175 篇首次发布于 11 月 6 日之后，137 篇是此前漏收的；新增[十一月以来的变化](#十一月以来的变化)一节；更正 10 篇论文的新标题和 12 篇的录用会议；论文浏览器可直接展开摘要，并提供 BibTeX 导出；[模型与工具目录](models.md)按模型卡和配置文件重新核对。综述、报告 PDF 和幻灯片仍为 2026-11-06 版本。
+- **2026-11-06**：新增 211 篇论文，其中 167 篇是 2026 年 9–11 月的新论文，44 篇是首轮检索漏掉的 6–8 月论文；新增[九月以来的变化](#九月以来的变化)一节；英文 README 重排（每个主题加一句范围说明、条目压缩为一行并标注会议）；综述第 10 节、报告 PDF 和 HTML / Beamer / PPTX 幻灯片同步更新（新增一页"九月以来的六个变化"）。
 - **2026-09-08**：每篇解读开头加"读前速览"和示意图、结尾加术语小词典；新增 5 分钟 / 30 分钟 / 2 小时阅读路线。
 - **2026-09-06**：可编辑 PPTX（ppt-master）与中文 README。
 - **2026-09-06**：首版：122 篇论文、五篇核心论文中英文解读、保版式中译、含十条洞察的综述、HTML 与 Beamer 幻灯。
@@ -40,7 +43,7 @@
 | HTML 演示（22 页，中文）+ PDF 导出 · [在线查看](https://asimfish.github.io/awesome_loop_transformer/slides/html/) | [`slides/html/index.html`](slides/html/index.html)、[`slides/html/awesome_loop_transformer_slides_zh.pdf`](slides/html/awesome_loop_transformer_slides_zh.pdf) |
 | 可编辑 PPTX（中文，ppt-master 原生形状导出）+ 预览 PDF | [`slides/pptx/awesome_loop_transformer_slides_zh.pptx`](slides/pptx/awesome_loop_transformer_slides_zh.pptx)（[预览](slides/pptx/awesome_loop_transformer_slides_zh.preview.pdf)） |
 | Beamer 学术幻灯（英文，16:9，含备用页） | [`slides/beamer/loop_transformer_slides.pdf`](slides/beamer/loop_transformer_slides.pdf)（[源码](slides/beamer/loop_transformer_slides.tex)） |
-| 机器可读论文表与摘要 | [`data/papers.csv`](data/papers.csv)、[`data/related_abstracts.json`](data/related_abstracts.json) |
+| 机器可读论文表与摘要 | [`data/papers.csv`](data/papers.csv)、[`data/papers.bib`](data/papers.bib)、[`data/abstracts.json`](data/abstracts.json) |
 
 ## 从哪里开始读
 
@@ -60,6 +63,17 @@
 | Training-Free Looped Transformers（2026-05） | 一层 = ODE 的一步欧拉，正确的循环是细分步长；不训练即让 Qwen3-4B MMLU-Pro +2.64 | [zh](reports/zh/03_training_free_looped.md) · [中译](papers/zh/2605.23872.zh.pdf) |
 | LoopCoder-v2（2026-06） | 并行循环 Transformer 中第二次循环几乎是全部：SWE-bench Verified 43.0 → 64.4 → 27.6 | [zh](reports/zh/04_loopcoder_v2.md) · [中译](papers/zh/2606.18023.zh.pdf) |
 | Loop the Loopies!（2026-07） | layer-loop + 实测步时匹配 + 两次循环，循环 MoE 第一次在算力匹配下反超 Qwen3-30B-A3B | [zh](reports/zh/05_loop_the_loopies.md) · [中译](papers/zh/2607.16051.zh.pdf) |
+
+## 十一月以来的变化
+
+2026-12-22 的更新。下文数字均出自所引论文的摘要或模型卡，本仓库未做复现。
+
+1. **循环结构进入了广泛使用的模型和超大模型。** Inkling 2 Mini 把 24 层中的中间 12 层重复运行 3 次（[模型卡](https://huggingface.co/thinkingmachines/Inkling-2-Mini)）；配套的研究版本可以在推理时选择循环次数（[模型卡](https://huggingface.co/thinkingmachines/TML-d24-varloop-research)）。MiMiMo 在 7000 亿参数的 MoE 中加入第二次循环，参数只增加 0.74%，在三个智能体基准上与多用 38% 参数的不共享方案持平（[2612.13385](https://arxiv.org/abs/2612.13385)）。
+2. **预算匹配下的预训练收益扩展到更大规模。** 训练 1T token 后，69B 和 51B 的循环 MoE 在四个基准上平均比同预算基线高 1.16 和 2.29 个百分点（[2611.34276](https://arxiv.org/abs/2611.34276)）。Recurloop 同时在 token 之间传递状态，在 113M 到 1.3B 规模上报告了最高 2.39 倍的 FLOP 效率（[2612.03907](https://arxiv.org/abs/2612.03907)）。
+3. **投机解码成为最活跃的系统方向。** 浅层循环可以为完整深度的模型起草。LoopMax 报告平均加速 9.9 倍（[2612.11533](https://arxiv.org/abs/2612.11533)）；LoopServe 按单次循环调度，容量达到固定深度 vLLM 的 1.69 倍（[2612.20507](https://arxiv.org/abs/2612.20507)）。
+4. **一次循环不等于一步推理。** 在预训练模型中，后面的循环多数时候只是强化已有预测，只改变 3% 到 22% 的生成 token（[2612.25599](https://arxiv.org/abs/2612.25599)）；增加循环也没有补上 Ouro 和 Huginn 的两跳推理缺口（[2612.17704](https://arxiv.org/abs/2612.17704)）。
+5. **安全性随循环深度变化。** 对齐在最浅、最便宜的深度上可能最弱（[2612.32260](https://arxiv.org/abs/2612.32260)）；只缓存最后一次循环时，模型可以在一段无关的思维链文字背后完成计算（[2612.32448](https://arxiv.org/abs/2612.32448)）。
+6. **理论开始给出循环与参数的兑换关系。** 对多阶段循环 ReLU 网络，最优的最坏情形误差取决于存储模块数与调用次数的乘积，因此可以用成比例增加的调用次数弥补更少的模块（[2612.29078](https://arxiv.org/abs/2612.29078)，ICLR 2027）。
 
 ## 九月以来的变化
 
@@ -90,7 +104,7 @@
 ## 复现
 
 ```bash
-python3 src/fetch_metadata.py && python3 src/generator.py     # 论文表 -> README
+python3 src/catalog.py refresh && python3 src/generator.py      # 更新元数据；论文表 -> README 与网页
 export PAPER_CHINA_DEEPSEEK_API_KEY=...; export SUPER_TRANSLATE_HOME=/path/to/super_translate
 bash scripts/translate_papers.sh                                # 保版式中译 + QA
 bash scripts/build_pdfs.sh                                      # 报告 PDF（pandoc + XeLaTeX）
@@ -100,7 +114,7 @@ export PPT_MASTER_HOME=/path/to/ppt-master; bash scripts/build_pptx.sh   # 可�
 
 ## 参与
 
-漏收论文或会议信息有误，欢迎提 issue 或 PR，细则见 [CONTRIBUTING.md](CONTRIBUTING.md)。简要流程：在 [`src/fetch_metadata.py`](src/fetch_metadata.py) 的 `CURATED` 里加 arXiv ID（或在 [`data/papers.csv`](data/papers.csv) 加一行），运行 `python3 src/generator.py`。多个主题用 `;` 分隔；README.md 由脚本生成，不要手改。
+漏收论文或会议信息有误，欢迎提 issue 或 PR，细则见 [CONTRIBUTING.md](CONTRIBUTING.md)。简要流程：运行 `python3 src/catalog.py add <arXiv ID> --category "<主题>"`（非 arXiv 论文直接在 [`data/papers.csv`](data/papers.csv) 加一行），再运行 `python3 src/generator.py`。README.md 和 README_zh.md 都由脚本生成，不要手改。
 
 ## 许可
 

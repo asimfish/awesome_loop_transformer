@@ -1,4 +1,4 @@
-/* Offline catalog controls. No network calls or third-party dependencies. */
+/* Offline catalog controls. No third-party dependencies; abstracts load from a local file. */
 (() => {
   "use strict";
   const data = JSON.parse(document.getElementById("catalog").textContent);
@@ -6,7 +6,7 @@
   const byId = new Map(papers.map(p => [p.id, p]));
   const nodes = new Map([...document.querySelectorAll(".paper")].map(n => [n.dataset.id, n]));
   const $ = id => document.getElementById(id);
-  const fields = ["search", "year", "kind", "sort", "core", "code", "saved"];
+  const fields = ["search", "year", "kind", "sort", "core", "recent", "code", "saved"];
   const storageKey = data.repo + ":saved:v1";
   let saved = new Set();
   let storageOK = true;
@@ -36,7 +36,7 @@
     $("kind").value = params.get("kind") || "";
     $("sort").value = params.get("sort") || "recommended";
     if (!$("sort").value) $("sort").value = "recommended";
-    for (const name of ["core", "code", "saved"]) $(name).checked = params.get(name) === "1";
+    for (const name of ["core", "recent", "code", "saved"]) $(name).checked = params.get(name) === "1";
     const candidate = params.get("category") || "";
     category = [...document.querySelectorAll("[data-category]")].some(n => n.dataset.category === candidate) ? candidate : "";
     limit = 20;
@@ -49,7 +49,7 @@
     if ($("year").value) params.set("year", $("year").value);
     if ($("kind").value) params.set("kind", $("kind").value);
     if ($("sort").value !== "recommended") params.set("sort", $("sort").value);
-    for (const name of ["core", "code", "saved"]) if ($(name).checked) params.set(name, "1");
+    for (const name of ["core", "recent", "code", "saved"]) if ($(name).checked) params.set(name, "1");
     const next = new URL(location.href);
     next.search = params.toString();
     try { history.replaceState(null, "", next); } catch { /* File previews may restrict history. */ }
@@ -62,15 +62,16 @@
       (!$("year").value || p.year === Number($("year").value)) &&
       (!$("kind").value || p.kind === $("kind").value) &&
       (!$("core").checked || p.core) &&
+      (!$("recent").checked || p.added === data.snapshot) &&
       (!$("code").checked || p.links.some(l => l.label === "Code")) &&
       (!$("saved").checked || saved.has(p.id)) &&
       terms.every(term => searchable.get(p.id).includes(term))
     );
     const mode = $("sort").value;
     if (mode === "title") current.sort((a, b) => a.title.localeCompare(b.title, "en"));
-    else if (mode === "oldest") current.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, "en"));
-    else if (mode === "newest") current.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title, "en"));
-    else current.sort((a, b) => Number(b.core) - Number(a.core) || (a.core && b.core ? papers.indexOf(a) - papers.indexOf(b) : b.year - a.year || a.title.localeCompare(b.title, "en")));
+    else if (mode === "oldest") current.sort((a, b) => a.published.localeCompare(b.published) || a.title.localeCompare(b.title, "en"));
+    else if (mode === "newest") current.sort((a, b) => b.published.localeCompare(a.published) || a.title.localeCompare(b.title, "en"));
+    // The default keeps catalog order: core readings, then newest first.
     render();
     if (updateURL) syncURL();
   }
@@ -106,7 +107,7 @@
     $("year").value = "";
     $("kind").value = "";
     $("sort").value = "recommended";
-    for (const name of ["core", "code", "saved"]) $(name).checked = false;
+    for (const name of ["core", "recent", "code", "saved"]) $(name).checked = false;
     limit = 20;
     apply();
   }
@@ -149,6 +150,31 @@
       nodes.get(id).querySelector("[data-save]").focus({ preventScroll: true });
     }
     notify(storageOK ? (wasSaved ? "Removed from your reading list." : "Saved to this browser.") : (wasSaved ? "Removed for this session." : "Saved for this session.") + " Browser storage is unavailable.");
+  });
+  // Abstracts are large, so load them once, when a reader first opens one.
+  let abstracts;
+  function loadAbstracts() {
+    abstracts ||= new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "assets/abstracts.js";
+      script.onload = () => window.LIBRARY_ABSTRACTS ? resolve(window.LIBRARY_ABSTRACTS) : reject(new Error("Empty abstracts file"));
+      script.onerror = () => { script.remove(); reject(new Error("Abstracts unavailable")); };
+      document.head.appendChild(script);
+    }).catch(error => { abstracts = undefined; throw error; });
+    return abstracts;
+  }
+  document.querySelectorAll("[data-abstract]").forEach(details => {
+    details.addEventListener("toggle", async () => {
+      const text = details.querySelector("p");
+      if (!details.open || details.dataset.loaded) return;
+      text.textContent = "Loading…";
+      try {
+        text.textContent = (await loadAbstracts())[details.dataset.abstract] || "No abstract is available.";
+        details.dataset.loaded = "true";
+      } catch {
+        text.textContent = "The abstract could not be loaded. Close and reopen to try again, or follow the paper link.";
+      }
+    });
   });
   $("share").addEventListener("click", async () => {
     apply();

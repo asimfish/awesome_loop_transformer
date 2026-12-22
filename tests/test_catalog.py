@@ -1,0 +1,150 @@
+"""Unit tests for the catalog tools and generator. Run: python3 -m unittest discover tests"""
+from pathlib import Path
+import contextlib
+import copy
+import io
+import json
+import runpy
+import sys
+import tempfile
+import unittest
+import urllib.error
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+import catalog  # noqa: E402
+
+SITE = runpy.run_path(str(ROOT / "scripts/build_site.py"))
+FEED = b"""<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+<entry><id>http://arxiv.org/abs/2612.00001v3</id><published>2026-12-01T00:00:00Z</published>
+<title>A Looped
+  Title</title><summary> An  abstract. </summary><author><name>Ada One</name></author>
+<author><name>Bo Two</name></author><arxiv:comment>Accepted at ICLR 2027</arxiv:comment></entry>
+<entry><id>http://arxiv.org/api/errors</id><title>Error</title><summary>bad id</summary></entry></feed>"""
+
+
+class FeedTests(unittest.TestCase):
+    def test_parse_strips_version_and_whitespace(self):
+        papers = catalog.parse_feed(FEED)
+        self.assertEqual(list(papers), ["2612.00001"])
+        self.assertEqual(papers["2612.00001"], {
+            "title": "A Looped Title", "authors": "Ada One, Bo Two", "published": "2026-12-01",
+            "abstract": "An abstract.", "comment": "Accepted at ICLR 2027"})
+
+    def test_venue_hint_ignores_submissions(self):
+        self.assertTrue(catalog.venue_hint("Accepted at NeurIPS 2026"))
+        self.assertFalse(catalog.venue_hint("Submitted to AAAI-27"))
+        self.assertFalse(catalog.venue_hint("Under review at ICLR 2027"))
+        self.assertFalse(catalog.venue_hint("12 pages, 3 figures"))
+
+
+class CatalogTests(unittest.TestCase):
+    def test_csv_round_trip_is_lossless(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "papers.csv"
+            catalog.save_rows(catalog.load_rows(), path)
+            self.assertEqual(path.read_bytes(), catalog.CSV_PATH.read_bytes())
+
+    def test_refresh_keeps_curated_fields(self):
+        meta = catalog.parse_feed(FEED)
+        row = catalog.make_row("2612.00001", meta["2612.00001"], ["Surveys"], code="https://github.com/a/b", added="2026-12-02")
+        row["title"], abstracts = "Old title", {}
+        changes, venues = catalog.apply_refresh([row], abstracts, meta)
+        self.assertEqual(row["title"], "A Looped Title")
+        self.assertEqual((row["code"], row["category"], row["added"]), ("https://github.com/a/b", "Surveys", "2026-12-02"))
+        self.assertEqual(abstracts, {"2612.00001": "An abstract."})
+        self.assertEqual((len(changes), len(venues)), (1, 1))
+
+    def test_refresh_leaves_rows_without_metadata(self):
+        row = {"arxiv": "2612.99999", "title": "Kept", "authors": "A", "publisher": "arXiv"}
+        changes, _ = catalog.apply_refresh([row], {}, {})
+        self.assertEqual(row["title"], "Kept")
+        self.assertIn("no metadata", changes[0])
+
+    def test_candidates_cannot_mention_users_or_break_links(self):
+        line = catalog.markdown_candidate("2612.00001", {"title": "Ask @someone [now]", "published": "2026-12-01"})
+        self.assertNotIn("@someone", line)
+        self.assertIn(r"\[now\]", line)
+
+    def test_add_rejects_unknown_category_before_any_request(self):
+        with mock.patch.object(catalog, "query", side_effect=AssertionError("network used")):
+            with self.assertRaises(SystemExit) as caught:
+                catalog.main(["add", "2612.00001", "--category", "Nonsense"])
+        self.assertIn("Unknown category", str(caught.exception))
+
+    def test_link_errors_are_confirmed_with_get(self):
+        def fake_open(request, timeout):
+            calls.append(request.get_method())
+            if request.get_method() == "HEAD" or gone:
+                raise urllib.error.HTTPError(request.full_url, 404, "", {}, None)
+            return contextlib.nullcontext(mock.Mock(status=200))
+
+        for gone, expected in ((False, 200), (True, 404)):
+            calls = []
+            with self.subTest(gone=gone), mock.patch.object(catalog.urllib.request, "urlopen", fake_open):
+                self.assertEqual(catalog.link_status("https://x/page"), expected)
+                self.assertEqual(calls, ["HEAD", "GET"])
+
+    def test_links_reports_only_missing_pages(self):
+        rows = [{"code": "https://x/404", "link": "", "arxiv": "1", "title": "Gone"},
+                {"code": "https://x/500", "link": "", "arxiv": "2", "title": "Flaky"}]
+        out = io.StringIO()
+        with mock.patch.object(catalog, "load_rows", return_value=rows), \
+                mock.patch.object(catalog, "link_status", side_effect=lambda url: 404 if url.endswith("404") else 0), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+            catalog.main(["links"])
+        self.assertIn("Gone", out.getvalue())
+        self.assertNotIn("Flaky", out.getvalue())
+
+
+class GeneratorTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.papers = SITE["load_papers"]()
+        cls.abstracts = json.loads((ROOT / "data/abstracts.json").read_text(encoding="utf-8"))
+
+    def assertInvalid(self, message, **changes):
+        papers = copy.deepcopy(self.papers)
+        papers[-1].update(changes)
+        with self.assertRaisesRegex(ValueError, message):
+            SITE["validate"](papers, self.abstracts)
+
+    def test_current_catalog_is_valid(self):
+        SITE["validate"](self.papers, self.abstracts)
+
+    def test_validation_catches_common_mistakes(self):
+        first = self.papers[0]
+        self.assertInvalid("Duplicate paper ID", id=first["id"])
+        self.assertInvalid("Duplicate title", title=first["title"].upper())
+        self.assertInvalid("Missing authors", authors="")
+        self.assertInvalid("Year precedes", year=1900)
+        self.assertInvalid("collection snapshot", added="2999-01-01")
+        paper = self.papers[-1]["links"][0]
+        self.assertInvalid("https", links=[paper, {"label": "Code", "url": "http://example.com"}])
+        self.assertInvalid("this repository", links=[paper, {"label": "Code", "url": SITE["REPO_URL"]}])
+
+    def test_readme_lists_every_paper_once(self):
+        catalog_text = SITE["build_readme"](self.papers).split("## Catalog", 1)[1].split("## Scope", 1)[0]
+        entries = [line for line in catalog_text.splitlines() if line.startswith("- ")]
+        self.assertEqual(len(entries), len(self.papers))
+        for paper in self.papers:
+            self.assertEqual(sum(f']({paper["links"][0]["url"]}) (' in line for line in entries), 1, paper["title"])
+
+    def test_readme_titles_escape_markdown(self):
+        paper = {"title": "A [b] | *c*", "links": [{"label": "Paper", "url": "https://x"}]}
+        self.assertEqual(SITE["title_link"](paper), r"[A \[b\] \| \*c\*](https://x)")
+
+    def test_bibtex_keys_are_unique(self):
+        keys = [line for line in SITE["build_bibtex"](self.papers).splitlines() if line.startswith("@misc{")]
+        self.assertEqual(len(keys), len(self.papers))
+        self.assertEqual(len(set(keys)), len(keys))
+
+    def test_plain_text(self):
+        for source, expected in [(r"$1.9\times$ faster", "1.9× faster"), ("LoopT$^3$", "LoopT³"), (r"Loop-$μ$P", "Loop-μP"),
+                                 (r"\textbf{LoopX} gains $+3\%$", "LoopX gains +3%"), (r"$\le 2$-hop", "≤ 2-hop")]:
+            self.assertEqual(SITE["plain_text"](source), expected)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If this collection helps your work, please cite it.
+title: Awesome Loop Transformer
+type: dataset
+authors:
+  - name: Repository contributors
+url: https://asimfish.github.io/awesome_loop_transformer/
+repository-code: https://github.com/asimfish/awesome_loop_transformer
+license: CC-BY-4.0
+date-released: 2026-12-22
+keywords:
+  - looped transformer
+  - recurrent depth
+  - latent reasoning

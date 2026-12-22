@@ -1,17 +1,45 @@
-# Open model directory
+# Open Models and Tools
 
 [Back to the collection](README.md) · [Browse research](https://asimfish.github.io/awesome_loop_transformer/#library)
 
-Model information retained from the November 6, 2026 collection. Consult the linked model cards and papers for current availability and configuration.
+Released models that repeat layers with shared weights. Loop counts come from the linked model cards, configuration files, or papers, last checked on December 22, 2026. Consult the linked page for current licenses and usage.
 
-| Model | Params | Tokens | Loops | Link |
-|---|---|---|---|---|
-| Huginn-0125 | 3.5B dense | 0.8T | random at train, free at test (r̄=32) | [HF](https://huggingface.co/tomg-group-umd/huginn-0125) · [code](https://github.com/seal-rg/recurrent-pretraining) |
-| Ouro 1.4B / 2.6B (+Thinking) | dense | 7.7T | 4 | [site](http://ouro-llm.github.io) |
-| LoopCoder-V2 | 7B dense PLT | 18T | 2 | [HF](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) |
-| Loopie-20B-A2B / 6B-A0.6B | MoE | 3.5T | 2 (layer-loop) | see paper [2607.16051](https://arxiv.org/abs/2607.16051) (megatron-loopie, vllm-loopie) |
-| Nanbeige4.2-3B | 3B | 28T | 2 | see paper [2607.22083](https://arxiv.org/abs/2607.22083) |
-| Mimir v1 / v1.5 | 1.78B HRM-Text (L/H stacks) | 70.5B / 103B per epoch, multi-epoch | interleaved L/H schedule | see paper [2608.13517](https://arxiv.org/abs/2608.13517) |
-| Metis-1.6 Praxis / Logos | 2.94B-A0.46B / 10.23B-A1.18B hybrid Mamba-2/attention MoE | 1.02T | 2 (whole stack) | [HF](https://huggingface.co/Lernex) · paper [2610.37903](https://arxiv.org/abs/2610.37903) |
-| Dory1.0-4B | 4B nGPT, elastic depth | 6T | variable; KV cached from the last loop only | BF16 / MXFP8 / NVFP4 / GGUF checkpoints, see paper [2611.03998](https://arxiv.org/abs/2611.03998) |
-| ARLoop 0.6B / 1.2B | attention residuals over depth | 0.5T (1.2B) | 3 | fully open, see paper [2611.05234](https://arxiv.org/abs/2611.05234) |
+## Language models
+
+| Model | Size | Loops | Training tokens | Links |
+| --- | --- | --- | --- | --- |
+| Inkling 2 Mini | 26.4B MoE, 3.4B active | middle 12 of 24 layers run 3 times | not stated | [Model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| TML-d24-varloop-research | 26.4B MoE, 3.4B active at one pass | chosen at inference | not stated | [Model](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) |
+| Loopie-20B-A2B / 6B-A0.6B | MoE | 2, applied layer by layer | 3.5T | [20B](https://huggingface.co/zitian-gao/Loopie-20B-A2B-preview) · [6B](https://huggingface.co/zitian-gao/Loopie-6B-A0.6B-preview) · [Paper](https://arxiv.org/abs/2607.16051) |
+| Metis-1.6 Praxis / Logos | 2.94B-A0.46B / 10.23B-A1.18B hybrid Mamba-2 and attention MoE | 2, whole stack | 1.02T | [Models](https://huggingface.co/Lernex) · [Paper](https://arxiv.org/abs/2610.37903) |
+| LoopCoder-V2 | 7B | 2, parallel looping | 18T | [Model](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) · [Paper](https://arxiv.org/abs/2606.18023) |
+| Dory1.0-4B | 4B | variable; caches only the last loop | 6T | [Model](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16) · [Paper](https://arxiv.org/abs/2611.03998) |
+| Huginn-0125 | 3.5B | variable; mean of 32 in training | 0.8T | [Model](https://huggingface.co/tomg-group-umd/huginn-0125) · [Code](https://github.com/seal-rg/recurrent-pretraining) · [Paper](https://arxiv.org/abs/2502.05171) |
+| Nanbeige4.3-3B | 3B non-embedding | 2 | see paper | [Model](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) · [Paper](https://arxiv.org/abs/2612.22025) |
+| Nanbeige4.2-3B | 3B | 2 | 28T | [Model](https://huggingface.co/Nanbeige/Nanbeige4.2-3B) · [Paper](https://arxiv.org/abs/2607.22083) |
+| Ouro 1.4B / 2.6B | 1.4B / 2.6B, base and Thinking variants | 4 by default | 7.7T | [Model](https://huggingface.co/ByteDance/Ouro-2.6B) · [Project](https://ouro-llm.github.io) |
+| OrbitLM-1.8B-Thinking | 1.86B | up to 4, with an exit gate | 1.5T | [Model](https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking) · [Code](https://github.com/ai-forever/OrbitLM) · [Paper](https://arxiv.org/abs/2610.00673) |
+| Mimir v1.5 / v1.8 | 1.79B HRM-Text | interleaved: 2 high-level and 3 low-level cycles | see model cards | [v1.5](https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.5) · [v1.8](https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.8) · [Paper](https://arxiv.org/abs/2608.13517) |
+| Recurloop | 113M to 1.3B | 2, plus state passed between tokens | 130B (1.3B model) | [Model](https://huggingface.co/zgcagi/Recurloop-1.3B) · [Code](https://github.com/zgcagi/Recurloop) · [Paper](https://arxiv.org/abs/2612.03907) |
+| Parcae | 140M to 1.3B | variable; mean of 8 in training (1.3B model) | see paper | [Model](https://huggingface.co/SandyResearch/parcae-1.3b) · [Code](https://github.com/SandyResearch/parcae) · [Paper](https://arxiv.org/abs/2604.12946) |
+| ARLoop | 0.6B / 1.2B | 3, with attention residuals | 0.5T (1.2B model) | [Model](https://huggingface.co/osunlp/ARLoop-1.2B) · [Paper](https://arxiv.org/abs/2611.05234) |
+| HRM-Text-1B | 1B | interleaved: 2 high-level and 3 low-level cycles | 40B unique | [Model](https://huggingface.co/sapientinc/HRM-Text-1B) · [Code](https://github.com/sapientinc/HRM-Text) · [Paper](https://arxiv.org/abs/2605.20613) |
+
+## Vision and multimodal models
+
+| Model | Task | Links |
+| --- | --- | --- |
+| LoopMap | 3D reconstruction by looping a feedforward model | [Code and weights](https://github.com/facebookresearch/loopmap) · [Paper](https://arxiv.org/abs/2612.10865) |
+| Déjà View | multi-view 3D reconstruction | [Code](https://github.com/nv-tlabs/dvlt) · [Paper](https://arxiv.org/abs/2605.30215) |
+| LoopVL | vision-language modeling with recurrent visual computation | [Model](https://huggingface.co/TierFlow/LoopVL) · [Code](https://github.com/Tier-Flow/LoopVL) |
+
+## Training and serving
+
+| Tool | Use |
+| --- | --- |
+| [vLLM-RLT](https://github.com/InferMatrixLab/vllm-rlt) | vLLM-based inference engine with loop-level scheduling |
+| [LoopTitan](https://github.com/datamllab/LoopTitan) | open research infrastructure for looped mixture-of-experts models |
+| [recurrent-pretraining](https://github.com/seal-rg/recurrent-pretraining) | training and inference code for Huginn |
+| [OrbitLM](https://github.com/ai-forever/OrbitLM) | pretraining, fine-tuning, reinforcement learning, and inference pipeline |
+
+Something missing or out of date? [Open an issue](https://github.com/asimfish/awesome_loop_transformer/issues/new/choose) with a link to the model card or paper.
