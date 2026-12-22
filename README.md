@@ -2,7 +2,7 @@
 
 Looped transformers, recurrent depth, and latent reasoning.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-596d75)](LICENSE) ![Entries](https://img.shields.io/badge/entries-333-17675d)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-596d75)](LICENSE) ![Entries](https://img.shields.io/badge/entries-334-17675d)
 
 [Browse online](https://asimfish.github.io/awesome_loop_transformer/) · [Start reading](#start-reading) · [Browse by topic](#topics) · [Core readings](#core-readings) · [Contribute](CONTRIBUTING.md)
 
@@ -34,9 +34,9 @@ Choose a subject first; use the core reading route for an introduction.
 | [Training & adaptation](#training-adaptation) | 69 | Stable optimization, retrofitting, and reinforcement learning. |
 | [Inference & efficiency](#inference-efficiency) | 82 | Adaptive halting, latency, memory, and quantization. |
 | [Analysis & applications](#analysis-applications) | 106 | Latent dynamics and applications beyond text. |
-| [Surveys & related reasoning](#surveys-related-reasoning) | 22 | Overviews and adjacent approaches to latent reasoning. |
+| [Surveys & related reasoning](#surveys-related-reasoning) | 23 | Overviews and adjacent approaches to latent reasoning. |
 
-Papers may appear in more than one topic; the catalog contains **333 unique entries**. Original fine-grained categories remain searchable in the browser.
+Papers may appear in more than one topic; the catalog contains **334 unique entries**. Original fine-grained categories remain searchable in the browser.
 
 ## Core readings
 
@@ -970,7 +970,9 @@ Latent dynamics and applications beyond text.
 Overviews and adjacent approaches to latent reasoning.
 
 <details>
-<summary>View 22 entries</summary>
+<summary>View 23 entries</summary>
+
+- **A Survey of Looped Transformers.** Figshare, 2026. [Paper](https://doi.org/10.6084/m9.figshare.35397742) · [Code](https://github.com/Hoyant-Su/Looped-Transformers)
 
 - **Assessing Adversarial Robustness of Latent Reasoning Models.** arXiv, 2026. [Paper](https://arxiv.org/abs/2609.22228) · [Code](https://github.com/PKU-ML/latent-reasoning-model-assessment)
 
