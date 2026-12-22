@@ -35,7 +35,7 @@
 
 | 交付物 | 路径 |
 |---|---|
-| 五篇核心论文原文 PDF + arXiv 全文（Markdown） | [`papers/original/`](papers/original/)、[`papers/src/`](papers/src/) |
+| 五篇核心论文的 arXiv 全文（Markdown） | [`papers/src/`](papers/src/) |
 | 保版式中译 PDF + 对象级 QA 报告（SuperTranslate） | [`papers/zh/`](papers/zh/)（[QA 记录](papers/zh/QA_SUMMARY.md)） |
 | 逐篇深度解读（中、英） | [`reports/zh/`](reports/zh/)、[`reports/en/`](reports/en/) |
 | 完整报告 PDF（综述 + 五篇解读，中、英） | [`reports/pdf/awesome_loop_transformer_report_zh.pdf`](reports/pdf/awesome_loop_transformer_report_zh.pdf)、[`…_en.pdf`](reports/pdf/awesome_loop_transformer_report_en.pdf) |

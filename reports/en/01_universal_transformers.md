@@ -6,7 +6,7 @@
 | arXiv | [1807.03819](https://arxiv.org/abs/1807.03819) (Jul 2018), ICLR 2019 |
 | Authors | Mostafa Dehghani\*, Stephan Gouws\*, Oriol Vinyals, Jakob Uszkoreit, Łukasz Kaiser (U. Amsterdam / DeepMind / Google Brain) |
 | Code | [tensor2tensor](https://github.com/tensorflow/tensor2tensor) |
-| In this repo | Original `papers/original/1807.03819.pdf` · Chinese `papers/zh/1807.03819.zh.pdf` |
+| In this repo | Original [arXiv PDF](https://arxiv.org/pdf/1807.03819) · Chinese `papers/zh/1807.03819.zh.pdf` |
 
 ## At a glance
 

@@ -331,7 +331,7 @@ Ouro 的对照实验把优势归因于知识操作而非知识容量；Huginn �
 
 # 附录 B：方法与数据来源
 
-- 五篇核心论文：arXiv 原文 PDF（`papers/original/`）与 arXiv HTML 全文（`papers/src/`），逐节核读。
+- 五篇核心论文：arXiv 原文 PDF 与 arXiv HTML 全文（`papers/src/`），逐节核读。
 - 中译：SuperTranslate 保版式翻译 + 对象级 QA（`papers/zh/`，QA 记录见 `QA_SUMMARY.md`）。
 - 相关文献：arXiv API 检索（2026-09-06），关键词组合 looped/recurrent-depth/depth-recurrent transformer、latent reasoning ∧ (loop|recurrence|recursive)、命名模型；去重后保留 60 篇摘要于 `data/related_abstracts.json`。
 - 写作规范：主张先行、必要限定只写一次、数字随处可核对；不引用无法访问的一手材料。

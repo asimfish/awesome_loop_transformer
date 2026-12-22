@@ -331,7 +331,7 @@ Two open problems in §8 have new evidence. Open problem 1 (compute-matched mult
 
 # Appendix B: Method and sources
 
-- Five core papers: arXiv PDFs (`papers/original/`) and arXiv HTML full texts (`papers/src/`), read section by section.
+- Five core papers: arXiv PDFs and arXiv HTML full texts (`papers/src/`), read section by section.
 - Chinese translations: SuperTranslate layout-preserving translation with object-level QA (`papers/zh/`; QA record in `QA_SUMMARY.md`).
 - Related literature: arXiv API searches on 2026-09-06 combining looped/recurrent-depth/depth-recurrent transformer, latent reasoning ∧ (loop|recurrence|recursive), and named models; 60 deduplicated abstracts kept in `data/related_abstracts.json`.
 - Writing rules: lead with the claim, state necessary limits once, make every number checkable; cite no primary source we could not access.

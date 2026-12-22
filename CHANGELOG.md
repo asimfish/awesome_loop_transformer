@@ -22,6 +22,7 @@ Notable changes to the collection, newest first. Dates are collection snapshots.
 
 - `data/papers.csv` is now the only place to edit papers. `src/catalog.py` replaces `src/fetch_metadata.py` and its duplicate list, and can add papers, refresh metadata, find new papers, and check links.
 - Pull requests run unit tests, a reproducible-build check, link and anchor checks, and browser tests. A weekly workflow reports new arXiv matches and missing links in one issue.
+- Removed the five original paper PDFs, which arXiv's default license does not let this repository redistribute, and corrected `LICENSE`. Links now go to arXiv.
 - Added issue forms, a pull request template, a code of conduct, and citation metadata.
 
 The survey, report PDFs, and slides still reflect the November 6 snapshot.

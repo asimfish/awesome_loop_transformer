@@ -6,7 +6,7 @@
 | arXiv | [2607.16051](https://arxiv.org/abs/2607.16051)（2026-07） |
 | 作者 | Zitian Gao、Yilong Chen、Yihao Xiao、Xinyu Yang、Ran Tao、Joey Zhou、Bryan Dai（IQuest Research） |
 | 模型 | Loopie-20B-A2B、Loopie-6B-A0.6B（Base / Thinking） |
-| 本仓库 | 原文 `papers/original/2607.16051.pdf` · 中译 `papers/zh/2607.16051.zh.pdf` |
+| 本仓库 | 原文 [arXiv PDF](https://arxiv.org/pdf/2607.16051) · 中译 `papers/zh/2607.16051.zh.pdf` |
 
 ## 读前速览
 
