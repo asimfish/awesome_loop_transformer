@@ -63,8 +63,9 @@ def load_papers():
                 {"label": "Notes", "url": "reports/en/" + note + ".md"},
                 {"label": "PDF", "url": "papers/original/" + r["arxiv"] + ".pdf"},
             ])
+        key = r["arxiv"].strip() or slug(r["title"])
         papers.append({
-            "id": "loop-" + r["arxiv"], "title": r["title"].rstrip("."),
+            "id": "loop-" + key, "title": r["title"].rstrip("."),
             "year": int(r["year"]), "venue": r["publisher"],
             "authors": r["authors"], "links": links, "core": r.get("note") == "core",
             "category": categories[0], "categories": categories, "tags": tags,
@@ -77,6 +78,8 @@ def validate(papers):
         raise ValueError("Duplicate paper IDs")
     known = {name for name, _ in CONFIG["categories"]}
     for p in papers:
+        if not p["id"] or p["id"].endswith("-"):
+            raise ValueError("Invalid paper ID: " + p["title"])
         if not p["categories"] or not set(p["categories"]) <= known:
             raise ValueError("Unknown or missing category: " + p["title"])
         if re.search(r"[\u3400-\u9fff]", json.dumps(p, ensure_ascii=False)):

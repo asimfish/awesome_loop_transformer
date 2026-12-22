@@ -47,6 +47,7 @@ def check_local(base, url):
 def main():
     papers = json.loads((ROOT / "data/library.json").read_text(encoding="utf-8"))
     assert len(papers) == len({p["id"] for p in papers}), "Duplicate IDs"
+    assert all(p["id"] and not p["id"].endswith("-") for p in papers), "Invalid paper ID"
     for name in PRIMARY:
         path = ROOT / name
         source = path.read_text(encoding="utf-8")

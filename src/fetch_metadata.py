@@ -362,6 +362,24 @@ CURATED = [
     ("2606.04438", "Scaled Pretraining", "arXiv", 2026, "", "", "2026-11-06"),
 ]
 
+# Non-arXiv entries preserved when regenerating data/papers.csv via fetch_metadata.py.
+MANUAL = [
+    {
+        "category": "Surveys",
+        "title": "A Survey of Looped Transformers",
+        "publisher": "Figshare",
+        "year": 2026,
+        "type": "paper",
+        "link": "https://doi.org/10.6084/m9.figshare.35397742",
+        "authors": "Haoyang Su",
+        "code": "https://github.com/Hoyant-Su/Looped-Transformers",
+        "arxiv": "",
+        "published": "2026-12-18",
+        "note": "",
+        "added": "2026-12-20",
+    },
+]
+
 def fetch(ids):
     out = {}
     for i in range(0, len(ids), 50):
@@ -397,6 +415,7 @@ def main():
             "code": code, "arxiv": aid, "published": m["published"], "note": note,
             "added": rest[0] if rest else "",
         })
+    rows.extend(MANUAL)
     OUT.parent.mkdir(exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["category", "title", "publisher", "year", "type", "link", "authors", "code", "arxiv", "published", "note", "added"])

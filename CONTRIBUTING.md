@@ -10,7 +10,7 @@ Contributions should help readers find, understand, and compare relevant researc
 4. Preserve existing IDs. Distinguish publication years from first-preprint dates.
 5. Support quantitative claims with the original source and its evaluation conditions.
 
-Add new references to `CURATED` in `src/fetch_metadata.py` as well, so refreshing arXiv metadata preserves them. Run `python3 src/fetch_metadata.py` only when intentionally updating source metadata.
+Add new arXiv references to `CURATED` (and non-arXiv references to `MANUAL`) in `src/fetch_metadata.py` as well, so refreshing arXiv metadata preserves them. Run `python3 src/fetch_metadata.py` only when intentionally updating source metadata.
 
 The CSV retains the original fine-grained categories, separated by semicolons. Their six broader browsing areas are mapped in `scripts/build_site.py`. The `core` note identifies the five introductory readings.
 
