@@ -2,6 +2,15 @@
 
 Notable changes to the collection, newest first. Dates are collection snapshots.
 
+## 2026-12-23
+
+- Added [Does Looping Beat a Standard Transformer?](evidence.md), which collects comparisons at equal compute, at equal size, and after adding loops to a trained model.
+- Added section 11 to the survey in English and Chinese, covering November and December.
+- Added declared licenses to the [model table](models.md).
+- Added an Atom feed of recent papers and a sitemap.
+
+The report PDFs and slides still reflect the November 6 snapshot.
+
 ## 2026-12-22
 
 ### Papers
@@ -24,8 +33,6 @@ Notable changes to the collection, newest first. Dates are collection snapshots.
 - Pull requests run unit tests, a reproducible-build check, link and anchor checks, and browser tests. A weekly workflow reports new arXiv matches and missing links in one issue.
 - Removed the five original paper PDFs, which arXiv's default license does not let this repository redistribute, and corrected `LICENSE`. Links now go to arXiv.
 - Added issue forms, a pull request template, a code of conduct, and citation metadata.
-
-The survey, report PDFs, and slides still reflect the November 6 snapshot.
 
 ## 2026-11-06
 
