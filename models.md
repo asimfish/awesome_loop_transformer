@@ -11,7 +11,7 @@ Released models that repeat layers with shared weights. Loop counts come from th
 | Inkling 2 Mini | 26.4B MoE, 3.4B active | middle 12 of 24 layers run 3 times | not stated | Apache-2.0 | [Model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | TML-d24-varloop-research | 26.4B MoE, 3.4B active at one pass | chosen at inference | not stated | Apache-2.0 | [Model](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) |
 | Loopie-20B-A2B / 6B-A0.6B | MoE | 2, applied layer by layer | 3.5T | MIT | [20B](https://huggingface.co/zitian-gao/Loopie-20B-A2B-preview) · [6B](https://huggingface.co/zitian-gao/Loopie-6B-A0.6B-preview) · [Paper](https://arxiv.org/abs/2607.16051) |
-| Metis-1.6 Praxis / Logos | 2.94B-A0.46B / 10.23B-A1.18B hybrid Mamba-2 and attention MoE | 2, whole stack | 1.02T | see model page | [Models](https://huggingface.co/Lernex) · [Paper](https://arxiv.org/abs/2610.37903) |
+| Metis-1.6 Praxis / Logos | 2.94B-A0.46B / 10.23B-A1.18B hybrid Mamba-2 and attention MoE | 2, whole stack | 1.02T | Apache-2.0 | [Models](https://huggingface.co/Lernex) · [Paper](https://arxiv.org/abs/2610.37903) |
 | LoopCoder-V2 | 7B | 2, parallel looping | 18T | Apache-2.0 | [Model](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) · [Paper](https://arxiv.org/abs/2606.18023) |
 | Dory1.0-4B | 4B | variable; caches only the last loop | 6T | OpenMDW-1.1 | [Model](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16) · [Paper](https://arxiv.org/abs/2611.03998) |
 | Huginn-0125 | 3.5B | variable; mean of 32 in training | 0.8T | Apache-2.0 | [Model](https://huggingface.co/tomg-group-umd/huginn-0125) · [Code](https://github.com/seal-rg/recurrent-pretraining) · [Paper](https://arxiv.org/abs/2502.05171) |
