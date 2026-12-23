@@ -4,9 +4,12 @@ Notable changes to the collection, newest first. Dates are collection snapshots.
 
 ## 2026-12-23
 
+- The README is now a short overview. The full paper list moved to [catalog.md](catalog.md), and each topic in the README has three papers to start with. The Chinese guide follows the same layout.
 - Added [Does Looping Beat a Standard Transformer?](evidence.md), which collects comparisons at equal compute, at equal size, and after adding loops to a trained model.
+- Checked every row of that page against the full papers and corrected 12. Truncate or Not? and Loop Scaling Laws favor standard models at equal compute, and looping results in vision are mixed. Thanks to [@limeefun](https://github.com/limeefun) for the correction that prompted this ([#13](https://github.com/asimfish/awesome_loop_transformer/pull/13)).
 - Added section 11 to the survey in English and Chinese, covering November and December.
-- Added declared licenses to the [model table](models.md).
+- Added declared licenses to the [model table](models.md), plus Dory2.0-4B and Accordion-v1.1.
+- Added official code or model links for 18 papers.
 - Added an Atom feed of recent papers and a sitemap.
 - Added one paper, on self-assessment in looped language models. The catalog now has 647 entries.
 - `src/catalog.py skip` records papers that were reviewed and left out in [data/skipped.csv](data/skipped.csv), so the weekly report lists each paper only until someone has looked at it.

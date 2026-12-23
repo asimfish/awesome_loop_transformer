@@ -162,6 +162,10 @@
         "url": "https://arxiv.org/abs/2607.16051"
       },
       {
+        "label": "Model",
+        "url": "https://huggingface.co/zitian-gao/Loopie-20B-A2B-preview"
+      },
+      {
         "label": "Notes",
         "url": "reports/en/05_loop_the_loopies.md"
       },
@@ -194,6 +198,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.36998"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ShiyuNee/LoopConf"
       }
     ],
     "core": false,
@@ -931,6 +939,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.24815"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/sdi1100041/carry-looped-diffusion"
       }
     ],
     "core": false,
@@ -1123,6 +1135,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.22025"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
       }
     ],
     "core": false,
@@ -2294,6 +2310,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.09152"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/YeyingLab/LoopHR"
       }
     ],
     "core": false,
@@ -2462,6 +2482,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.06822"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/fengxuyy/LoopMOF"
       }
     ],
     "core": false,
@@ -2820,6 +2844,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2612.01625"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Yupei-Du/sedo"
       }
     ],
     "core": false,
@@ -5380,6 +5408,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2611.03998"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16"
       }
     ],
     "core": false,
@@ -6012,6 +6044,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2610.32492"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/btzyd/Accordion-Loop"
       }
     ],
     "core": false,
@@ -7629,6 +7665,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2610.12582"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
       }
     ],
     "core": false,
@@ -8380,6 +8420,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2610.00673"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ai-forever/OrbitLM"
       }
     ],
     "core": false,
@@ -8800,6 +8844,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2609.36636"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Sphere-AI-Lab/looplm"
       }
     ],
     "core": false,
@@ -10570,6 +10618,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2608.13517"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.5"
       }
     ],
     "core": false,
@@ -11100,6 +11152,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2607.22083"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.2-3B"
       }
     ],
     "core": false,
@@ -12244,6 +12300,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2606.12689"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/darpanaswal/InterpretingLatents"
       }
     ],
     "core": false,
@@ -13659,6 +13719,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2604.25917"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/RecursiveMAS/RecursiveMAS"
       }
     ],
     "core": false,
@@ -15230,6 +15294,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2512.19941"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/KempnerInstitute/raptor"
       }
     ],
     "core": false,
@@ -15344,6 +15412,10 @@
       {
         "label": "Paper",
         "url": "https://arxiv.org/abs/2512.12880"
+      },
+      {
+        "label": "Model",
+        "url": "https://huggingface.co/nlpie/modernalbert-base-v1.0"
       }
     ],
     "core": false,

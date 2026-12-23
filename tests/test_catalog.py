@@ -152,14 +152,23 @@ class GeneratorTests(unittest.TestCase):
         self.assertInvalid("https", links=[paper, {"label": "Code", "url": "http://example.com"}])
         self.assertInvalid("this repository", links=[paper, {"label": "Code", "url": SITE["REPO_URL"]}])
 
-    def test_readme_lists_every_paper_once(self):
-        catalog_text = SITE["build_readme"](self.papers).split("## Catalog", 1)[1].split("## Scope", 1)[0]
-        entries = [line for line in catalog_text.splitlines() if line.startswith("- ")]
+    def test_paper_list_has_every_paper_once(self):
+        topics = SITE["build_catalog"](self.papers).split('<a id="', 1)[1]
+        entries = [line for line in topics.splitlines() if line.startswith("- ")]
         self.assertEqual(len(entries), len(self.papers))
         for paper in self.papers:
             self.assertEqual(sum(f']({paper["links"][0]["url"]}) (' in line for line in entries), 1, paper["title"])
 
-    def test_readme_titles_escape_markdown(self):
+    def test_starting_points_belong_to_their_topic(self):
+        tags = {p["id"].removeprefix("loop-"): p["tags"] for p in self.papers}
+        for topic in SITE["CONFIG"]["topics"]:
+            for _, key in topic["start"]:
+                self.assertIn(topic["name"], tags[key], key)
+
+    def test_guide_opens_the_website_rather_than_html_source(self):
+        self.assertNotIn("](index.html", SITE["build_guide"]()[0])
+
+    def test_titles_escape_markdown(self):
         paper = {"title": "A [b] | *c*", "links": [{"label": "Paper", "url": "https://x"}]}
         self.assertEqual(SITE["title_link"](paper), r"[A \[b\] \| \*c\*](https://x)")
 

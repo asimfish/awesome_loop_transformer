@@ -80,7 +80,7 @@
     },
     {
       "title": "Understand the taxonomy",
-      "text": "The collection has six broad reading areas divided into 13 topics. The README lists each paper once, under its primary topic; the browser also finds papers by their secondary topics. Core papers are a reading route rather than a separate research category.",
+      "text": "The collection has six broad reading areas divided into 13 topics. The full list shows each paper once, under its primary topic; the browser also finds papers by their secondary topics. Core papers are a reading route rather than a separate research category.",
       "links": [
         [
           "Training & adaptation",
@@ -111,187 +111,272 @@
     {
       "name": "Foundations & Precursors",
       "area": "Foundations & theory",
-      "scope": "Universal Transformers, adaptive computation, deep equilibrium models, and early weight sharing."
+      "scope": "Universal Transformers, adaptive computation, deep equilibrium models, and early weight sharing.",
+      "label": "Foundations",
+      "start": [
+        [
+          "Adaptive Computation Time",
+          "1603.08983"
+        ],
+        [
+          "Deep Equilibrium Models",
+          "1909.01377"
+        ],
+        [
+          "ALBERT",
+          "1909.11942"
+        ]
+      ]
     },
     {
       "name": "Theory: Expressivity, ICL & Length Generalization",
       "area": "Foundations & theory",
-      "scope": "What looped models can represent, learn in context, and extrapolate to."
+      "scope": "What looped models can represent, learn in context, and extrapolate to.",
+      "label": "Theory",
+      "start": [
+        [
+          "Programmable computers",
+          "2301.13196"
+        ],
+        [
+          "Learning algorithms",
+          "2311.12424"
+        ],
+        [
+          "Length generalization",
+          "2409.15647"
+        ]
+      ]
     },
     {
       "name": "Scaled Pretraining",
       "area": "Architectures & pretraining",
-      "scope": "Recurrent-depth language models trained from scratch, including looped mixture-of-experts."
+      "scope": "Recurrent-depth language models trained from scratch, including looped mixture-of-experts.",
+      "label": "Pretraining at scale",
+      "start": [
+        [
+          "Huginn",
+          "2502.05171"
+        ],
+        [
+          "Ouro",
+          "2510.25741"
+        ],
+        [
+          "SMELT",
+          "2609.01343"
+        ]
+      ]
     },
     {
       "name": "Tiny Recursive Reasoners",
       "area": "Architectures & pretraining",
-      "scope": "HRM, TRM, and other compact models that refine an answer recursively."
+      "scope": "HRM, TRM, and other compact models that refine an answer recursively.",
+      "label": "Tiny recursive reasoners",
+      "start": [
+        [
+          "HRM",
+          "2506.21734"
+        ],
+        [
+          "TRM",
+          "2510.04871"
+        ],
+        [
+          "Equilibrium Reasoners",
+          "2605.21488"
+        ]
+      ]
     },
     {
       "name": "Stability & Training Theory",
       "area": "Training & adaptation",
-      "scope": "Residual scaling, fixed points, optimizers, and loop schedules."
+      "scope": "Residual scaling, fixed points, optimizers, and loop schedules.",
+      "label": "Stable training",
+      "start": [
+        [
+          "Fixed-Point Reasoners",
+          "2606.18206"
+        ],
+        [
+          "Loop-μP",
+          "2606.18524"
+        ],
+        [
+          "Loop-count schedules",
+          "2611.29704"
+        ]
+      ]
     },
     {
       "name": "Retrofitting & Training-Free",
       "area": "Training & adaptation",
-      "scope": "Adding loops to, or distilling them into and out of, pretrained models."
+      "scope": "Adding loops to, or distilling them into and out of, pretrained models.",
+      "label": "Retrofitting trained models",
+      "start": [
+        [
+          "Retrofitted Recurrence",
+          "2511.07384"
+        ],
+        [
+          "LoopRes",
+          "2611.31094"
+        ],
+        [
+          "There Is No Free Loop",
+          "2610.42030"
+        ]
+      ]
     },
     {
       "name": "Post-Training & RL for Looped Models",
       "area": "Training & adaptation",
-      "scope": "Distillation, preference optimization, and reinforcement learning across depths."
+      "scope": "Distillation, preference optimization, and reinforcement learning across depths.",
+      "label": "Post-training and RL",
+      "start": [
+        [
+          "Rewarding latent trajectories",
+          "2602.10520"
+        ],
+        [
+          "LoopRPT",
+          "2603.19714"
+        ],
+        [
+          "Safety across depths",
+          "2610.10625"
+        ]
+      ]
     },
     {
       "name": "Efficiency: Latency, KV Cache & Quantization",
       "area": "Inference & efficiency",
-      "scope": "Speculative decoding, cache sharing, compression, and serving systems."
+      "scope": "Speculative decoding, cache sharing, compression, and serving systems.",
+      "label": "Fast inference",
+      "start": [
+        [
+          "Parallel samplers",
+          "2510.14961"
+        ],
+        [
+          "LoopMax",
+          "2612.11533"
+        ],
+        [
+          "LoopVQ",
+          "2611.05304"
+        ]
+      ]
     },
     {
       "name": "Adaptive Computation & Halting",
       "area": "Inference & efficiency",
-      "scope": "Choosing how many loops each token or request receives."
+      "scope": "Choosing how many loops each token or request receives.",
+      "label": "Adaptive depth",
+      "start": [
+        [
+          "Mixture-of-Recursions",
+          "2507.10524"
+        ],
+        [
+          "LoopFormer",
+          "2602.11451"
+        ],
+        [
+          "Do halting heads save compute?",
+          "2610.32246"
+        ]
+      ]
     },
     {
       "name": "Interpretability & Latent Dynamics",
       "area": "Analysis & applications",
-      "scope": "What each loop computes, and how depth affects safety and privacy."
+      "scope": "What each loop computes, and how depth affects safety and privacy.",
+      "label": "Interpretability and safety",
+      "start": [
+        [
+          "Mechanistic analysis",
+          "2604.11791"
+        ],
+        [
+          "Decoding Huginn",
+          "2507.02199"
+        ],
+        [
+          "Do loops count as steps?",
+          "2612.25599"
+        ]
+      ]
     },
     {
       "name": "Applications & Cross-Modal",
       "area": "Analysis & applications",
-      "scope": "Vision, diffusion, robotics, science, and recommendation."
+      "scope": "Vision, diffusion, robotics, science, and recommendation.",
+      "label": "Vision, robotics, and science",
+      "start": [
+        [
+          "Déjà View",
+          "2605.30215"
+        ],
+        [
+          "Looped-DiT",
+          "2609.40305"
+        ],
+        [
+          "Recurrent-Depth VLA",
+          "2602.07845"
+        ]
+      ]
     },
     {
       "name": "Surveys",
       "area": "Surveys & related reasoning",
-      "scope": "Overviews of looped transformers and latent reasoning."
+      "scope": "Overviews of looped transformers and latent reasoning.",
+      "label": "Surveys",
+      "start": [
+        [
+          "Latent chain of thought",
+          "2505.16782"
+        ],
+        [
+          "Architecture to inference",
+          "2611.35712"
+        ],
+        [
+          "A Survey of Looped Transformers",
+          "a-survey-of-looped-transformers"
+        ]
+      ]
     },
     {
       "name": "Related: Latent Reasoning Beyond Looping",
       "area": "Surveys & related reasoning",
-      "scope": "Adjacent latent-reasoning work that compares with or builds on looping."
+      "scope": "Adjacent latent-reasoning work that compares with or builds on looping.",
+      "label": "Related latent reasoning",
+      "start": [
+        [
+          "Coconut",
+          "2412.06769"
+        ],
+        [
+          "PonderLM",
+          "2505.20674"
+        ],
+        [
+          "Pause tokens",
+          "2310.02226"
+        ]
+      ]
     }
   ],
   "update": {
-    "date": "2026-12-22",
-    "summary": "312 papers added: 175 first posted since November 6 and 137 earlier papers that the collection had missed. All figures below are reported by the cited authors.",
-    "items": [
-      {
-        "title": "Looping has reached widely used and very large models.",
-        "text": "Inkling 2 Mini runs the middle 12 of its 24 layers three times, and MiMiMo adds a second pass to a 700B-parameter mixture-of-experts model for 0.74% more parameters.",
-        "links": [
-          [
-            "Inkling 2 Mini",
-            "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-          ],
-          [
-            "Variable-loop checkpoint",
-            "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
-          ],
-          [
-            "MiMiMo",
-            "https://arxiv.org/abs/2612.13385"
-          ]
-        ]
-      },
-      {
-        "title": "Pretraining gains hold under matched budgets.",
-        "text": "Looped mixture-of-experts models with 69B and 51B parameters beat budget-matched baselines by 1.16 and 2.29 points on average across four benchmarks.",
-        "links": [
-          [
-            "Looped MoE scaling",
-            "https://arxiv.org/abs/2611.34276"
-          ],
-          [
-            "Recurloop",
-            "https://arxiv.org/abs/2612.03907"
-          ],
-          [
-            "Mixture-of-Loops",
-            "https://arxiv.org/abs/2611.34923"
-          ]
-        ]
-      },
-      {
-        "title": "Early loops can draft for the full model.",
-        "text": "With this form of speculative decoding, LoopMax reports a 9.9x average speedup over autoregressive decoding.",
-        "links": [
-          [
-            "LoopMax",
-            "https://arxiv.org/abs/2612.11533"
-          ],
-          [
-            "LoopCache",
-            "https://arxiv.org/abs/2611.24301"
-          ],
-          [
-            "LoopServe",
-            "https://arxiv.org/abs/2612.20507"
-          ]
-        ]
-      },
-      {
-        "title": "A loop is not a reasoning step.",
-        "text": "In pretrained models, a later loop usually sharpens the existing prediction and replaces it for only 3% to 22% of generated tokens.",
-        "links": [
-          [
-            "Do loops count as steps?",
-            "https://arxiv.org/abs/2612.25599"
-          ],
-          [
-            "Depth without composition",
-            "https://arxiv.org/abs/2612.17704"
-          ]
-        ]
-      },
-      {
-        "title": "Safety depends on depth.",
-        "text": "Alignment can be weakest at the shallowest, cheapest loop count.",
-        "links": [
-          [
-            "Depth-shallow alignment",
-            "https://arxiv.org/abs/2612.32260"
-          ],
-          [
-            "Reasoning under a cover text",
-            "https://arxiv.org/abs/2612.32448"
-          ],
-          [
-            "Refusal recovery",
-            "https://arxiv.org/abs/2612.26922"
-          ]
-        ]
-      },
-      {
-        "title": "Theory prices loops against parameters.",
-        "text": "In multi-stage looped ReLU networks, fewer stored modules can be offset by proportionally more calls.",
-        "links": [
-          [
-            "Parameter-computation frontiers (ICLR 2027)",
-            "https://arxiv.org/abs/2612.29078"
-          ],
-          [
-            "Fixed-point training",
-            "https://arxiv.org/abs/2611.31513"
-          ]
-        ]
-      },
-      {
-        "title": "Pretrained vision models gain from looping too.",
-        "text": "LoopMap loops a 3D reconstruction model and outperforms feedforward and optimization-based baselines on average across 23 datasets.",
-        "links": [
-          [
-            "LoopMap",
-            "https://arxiv.org/abs/2612.10865"
-          ],
-          [
-            "LoopVGGT",
-            "https://arxiv.org/abs/2611.38227"
-          ]
-        ]
-      }
+    "date": "December 2026",
+    "highlights": [
+      "**Looping is in mainstream models.** [Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) runs the middle 12 of its 24 layers three times.",
+      "**It can win at equal compute, but not always.** [Looped mixture-of-experts models](https://arxiv.org/abs/2611.34276) of 69B and 51B parameters beat matched baselines, while a [scaling study of nearly 600 runs](https://arxiv.org/abs/2610.26030) narrowly favors no looping.",
+      "**Inference is catching up.** [LoopMax](https://arxiv.org/abs/2612.11533) uses early loops to draft tokens and reports a 9.9x average speedup over autoregressive decoding.",
+      "**A loop is not a reasoning step.** In open models, a later loop [replaces only 3% to 22%](https://arxiv.org/abs/2612.25599) of generated tokens.",
+      "**Safety depends on loop count.** Alignment trained only at full depth can be [weakest at a single loop](https://arxiv.org/abs/2612.32260)."
     ]
   },
   "related_lists": [
