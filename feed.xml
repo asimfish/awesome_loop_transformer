@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Awesome Loop Transformer: new papers</title>
+<subtitle>Looped transformers, recurrent depth, and latent reasoning.</subtitle>
+<id>https://asimfish.github.io/awesome_loop_transformer/feed.xml</id>
+<link rel="self" type="application/atom+xml" href="https://asimfish.github.io/awesome_loop_transformer/feed.xml"/>
+<link rel="alternate" type="text/html" href="https://asimfish.github.io/awesome_loop_transformer/"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<entry>
+<title>OmegaLoop: Towards Scalable Deep Looping in Language Models</title>
+<id>https://arxiv.org/abs/2612.35519</id>
+<link href="https://arxiv.org/abs/2612.35519"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Jingbo Zhou</name></author><author><name>Huan Ma</name></author><author><name>Xinjiang Lu</name></author><author><name>Yihao Lv</name></author><author><name>Zhenghai Chen</name></author><author><name>Peixu Wang</name></author><author><name>Hua Wu</name></author><author><name>Haifeng Wang</name></author><category term="Scaled Pretraining"/><category term="Stability &amp; Training Theory"/>
+<summary>Scaled Pretraining · Stability &amp; Training Theory</summary>
+</entry>
+<entry>
+<title>Post-Training Loops Work in Hybrid LLMs</title>
+<id>https://arxiv.org/abs/2612.35102</id>
+<link href="https://arxiv.org/abs/2612.35102"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Binghui Xie</name></author><author><name>Yangkai Wei</name></author><author><name>Peiran Dong</name></author><author><name>Tianyi Zhang</name></author><author><name>Haoxiang Yang</name></author><author><name>Qixiong Jiang</name></author><author><name>Yifan Chang</name></author><author><name>Zexi Li</name></author><author><name>Kaiwen Zhou</name></author><author><name>Yinchuan Li</name></author><category term="Retrofitting &amp; Training-Free"/><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Retrofitting &amp; Training-Free · Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>The Depth Tax: How Looped Language Models Spend Recurrence Across Languages</title>
+<id>https://arxiv.org/abs/2612.35043</id>
+<link href="https://arxiv.org/abs/2612.35043"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Harshitha Chollangi</name></author><author><name>Sri Surya Sameer Vaddhiparthy</name></author><author><name>SVSLN Surya Suhas Vaddhiparthy</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU</title>
+<id>https://arxiv.org/abs/2612.34918</id>
+<link href="https://arxiv.org/abs/2612.34918"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Stef Cuyckens</name></author><author><name>Robin Geens</name></author><author><name>Chao Fang</name></author><author><name>Marian Verhelst</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students</title>
+<id>https://arxiv.org/abs/2612.34239</id>
+<link href="https://arxiv.org/abs/2612.34239"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Da-Yi Wu</name></author><author><name>Xuyang Wu</name></author><category term="Retrofitting &amp; Training-Free"/>
+<summary>Retrofitting &amp; Training-Free</summary>
+</entry>
+<entry>
+<title>When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers</title>
+<id>https://arxiv.org/abs/2612.33405</id>
+<link href="https://arxiv.org/abs/2612.33405"/>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Haonan Xiao</name></author><author><name>Chunlin Li</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
+</entry>
+<entry>
+<title>Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.33353</id>
+<link href="https://arxiv.org/abs/2612.33353"/>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Runguo Li</name></author><author><name>Zixiang Ni</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>How Should We Loop a Video Diffusion Transformer?</title>
+<id>https://arxiv.org/abs/2612.32796</id>
+<link href="https://arxiv.org/abs/2612.32796"/>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Haomin Zuo</name></author><author><name>Qiyang Zhou</name></author><author><name>Li Shen</name></author><category term="Applications &amp; Cross-Modal"/>
+<summary>Applications &amp; Cross-Modal</summary>
+</entry>
+<entry>
+<title>Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers</title>
+<id>https://arxiv.org/abs/2612.32628</id>
+<link href="https://arxiv.org/abs/2612.32628"/>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yihao Fang</name></author><author><name>Boxing Chen</name></author><category term="Adaptive Computation &amp; Halting"/>
+<summary>Adaptive Computation &amp; Halting</summary>
+</entry>
+<entry>
+<title>Reasoning under a cover text: the &quot;last-loop&quot; memory of a looped transformer can make its chain of thought silent about its computation</title>
+<id>https://arxiv.org/abs/2612.32448</id>
+<link href="https://arxiv.org/abs/2612.32448"/>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Marine Cases-Thomas</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models</title>
+<id>https://arxiv.org/abs/2612.32260</id>
+<link href="https://arxiv.org/abs/2612.32260"/>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Zesheng Shi</name></author><author><name>Yuxuan Zhou</name></author><category term="Interpretability &amp; Latent Dynamics"/><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Interpretability &amp; Latent Dynamics · Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>DISA: A Depth-Indexed Safety Audit for Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.32176</id>
+<link href="https://arxiv.org/abs/2612.32176"/>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Zesheng Shi</name></author><author><name>Yuxuan Zhou</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs</title>
+<id>https://arxiv.org/abs/2612.32117</id>
+<link href="https://arxiv.org/abs/2612.32117"/>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Hailong Zou</name></author><author><name>Taohong Han</name></author><author><name>Maoliang Li</name></author><author><name>Yuze Lei</name></author><author><name>Jiayu Chen</name></author><author><name>Zihao Zheng</name></author><author><name>Jiawei Yang</name></author><author><name>Xiang Chen</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>A Survey of Looped Transformers</title>
+<id>https://doi.org/10.6084/m9.figshare.35397742</id>
+<link href="https://doi.org/10.6084/m9.figshare.35397742"/>
+<published>2026-12-18T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<author><name>Haoyang Su</name></author><category term="Surveys"/>
+<summary>Surveys</summary>
+</entry>
+<entry>
+<title>Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.30129</id>
+<link href="https://arxiv.org/abs/2612.30129"/>
+<published>2026-12-18T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Mingchen Li</name></author><author><name>Xufeng Yang</name></author><author><name>Zifan Peng</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling</title>
+<id>https://arxiv.org/abs/2612.29763</id>
+<link href="https://arxiv.org/abs/2612.29763"/>
+<published>2026-12-17T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Ammar Kamoona</name></author><author><name>Hui Song</name></author><author><name>Mahdi Jalili</name></author><author><name>Peter McTaggart</name></author><author><name>Xinghuo Yu</name></author><category term="Applications &amp; Cross-Modal"/>
+<summary>Applications &amp; Cross-Modal</summary>
+</entry>
+<entry>
+<title>How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks</title>
+<id>https://arxiv.org/abs/2612.29078</id>
+<link href="https://arxiv.org/abs/2612.29078"/>
+<published>2026-12-17T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Enming Liang</name></author><author><name>Minghua Chen</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
+</entry>
+<entry>
+<title>OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers</title>
+<id>https://arxiv.org/abs/2612.28420</id>
+<link href="https://arxiv.org/abs/2612.28420"/>
+<published>2026-12-17T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Jin Li</name></author><author><name>Yueye Yang</name></author><author><name>Tao Chen</name></author><author><name>Saikun Sun</name></author><author><name>Chenhui Wu</name></author><category term="Applications &amp; Cross-Modal"/><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Applications &amp; Cross-Modal · Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.28220</id>
+<link href="https://arxiv.org/abs/2612.28220"/>
+<published>2026-12-17T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Ming Xu</name></author><author><name>Yiding Sun</name></author><author><name>Lingxiang Hu</name></author><author><name>Linfang Shang</name></author><author><name>Ning Zheng</name></author><author><name>Wei Xu</name></author><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>GenLoop: Adaptive Looped Diffusion Transformer for Video Generation</title>
+<id>https://arxiv.org/abs/2612.28061</id>
+<link href="https://arxiv.org/abs/2612.28061"/>
+<published>2026-12-17T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Shuyao Shang</name></author><author><name>Qiushi Yang</name></author><author><name>Zihao Wang</name></author><author><name>Xiaoyuan Zhang</name></author><author><name>Lin Song</name></author><author><name>Haoyang Huang</name></author><author><name>Lue Fan</name></author><author><name>Zhaoxiang Zhang</name></author><category term="Applications &amp; Cross-Modal"/><category term="Adaptive Computation &amp; Halting"/>
+<summary>Applications &amp; Cross-Modal · Adaptive Computation &amp; Halting</summary>
+</entry>
+<entry>
+<title>On Second Thought: Refusal Recovery in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.26922</id>
+<link href="https://arxiv.org/abs/2612.26922"/>
+<published>2026-12-16T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Alan Đurđević</name></author><author><name>Petar Štika</name></author><author><name>Laura Majer</name></author><author><name>Jona te Lintelo</name></author><author><name>Pin-Yu Chen</name></author><author><name>Stjepan Picek</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students</title>
+<id>https://arxiv.org/abs/2612.26865</id>
+<link href="https://arxiv.org/abs/2612.26865"/>
+<published>2026-12-16T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>James O&#x27; Neill</name></author><author><name>Fergal Reid</name></author><category term="Retrofitting &amp; Training-Free"/><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Retrofitting &amp; Training-Free · Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models</title>
+<id>https://arxiv.org/abs/2612.26528</id>
+<link href="https://arxiv.org/abs/2612.26528"/>
+<published>2026-12-16T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Zuowei Zhang</name></author><author><name>Xiaotian Li</name></author><author><name>Siyuan Li</name></author><author><name>Te Sun</name></author><author><name>Shipeng Luo</name></author><author><name>Chenghao Sun</name></author><author><name>Hanbo Song</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks</title>
+<id>https://arxiv.org/abs/2612.26501</id>
+<link href="https://arxiv.org/abs/2612.26501"/>
+<published>2026-12-16T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yue Zhang</name></author><category term="Applications &amp; Cross-Modal"/>
+<summary>Applications &amp; Cross-Modal</summary>
+</entry>
+<entry>
+<title>LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.26350</id>
+<link href="https://arxiv.org/abs/2612.26350"/>
+<published>2026-12-16T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Wenshuai Yao</name></author><author><name>Yuannuo Feng</name></author><author><name>Yizhe Chen</name></author><author><name>Wenyong Zhou</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.25599</id>
+<link href="https://arxiv.org/abs/2612.25599"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Siqi Zhu</name></author><author><name>Zhanyang Jin</name></author><author><name>Suozhi Huang</name></author><author><name>Jiaxuan You</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Don&#x27;t Restart the Loop: Carrying State in Looped Diffusion Language Models</title>
+<id>https://arxiv.org/abs/2612.24815</id>
+<link href="https://arxiv.org/abs/2612.24815"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Emmanouil Angelis</name></author><author><name>Tobias Höppe</name></author><author><name>Vincent Pauline</name></author><author><name>Kalyan Varma Nadimpalli</name></author><author><name>Stefan Bauer</name></author><category term="Applications &amp; Cross-Modal"/>
+<summary>Applications &amp; Cross-Modal</summary>
+</entry>
+<entry>
+<title>HelixLoop: Scaling Looped Transformers with Loop Transition Blocks</title>
+<id>https://arxiv.org/abs/2612.24497</id>
+<link href="https://arxiv.org/abs/2612.24497"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Muhan Xiao</name></author><author><name>Shijian Li</name></author><category term="Scaled Pretraining"/>
+<summary>Scaled Pretraining</summary>
+</entry>
+<entry>
+<title>Orthogonal Looped Transformer</title>
+<id>https://arxiv.org/abs/2612.24410</id>
+<link href="https://arxiv.org/abs/2612.24410"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Zijie Yu</name></author><author><name>Teng Long</name></author><author><name>Yue Song</name></author><category term="Scaled Pretraining"/>
+<summary>Scaled Pretraining</summary>
+</entry>
+<entry>
+<title>Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers</title>
+<id>https://arxiv.org/abs/2612.23966</id>
+<link href="https://arxiv.org/abs/2612.23966"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Kaiqi Chen</name></author><author><name>Min Deng</name></author><category term="Applications &amp; Cross-Modal"/><category term="Adaptive Computation &amp; Halting"/>
+<summary>Applications &amp; Cross-Modal · Adaptive Computation &amp; Halting</summary>
+</entry>
+<entry>
+<title>Graph-Looped Transformer</title>
+<id>https://arxiv.org/abs/2612.23876</id>
+<link href="https://arxiv.org/abs/2612.23876"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Michael K. Chen</name></author><author><name>Samip Dahal</name></author><author><name>Akshay Vegesna</name></author><category term="Scaled Pretraining"/>
+<summary>Scaled Pretraining</summary>
+</entry>
+<entry>
+<title>C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis</title>
+<id>https://arxiv.org/abs/2612.23492</id>
+<link href="https://arxiv.org/abs/2612.23492"/>
+<published>2026-12-15T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Shufan Li</name></author><author><name>Akash Gokul</name></author><author><name>Konstantinos Kallidromitis</name></author><author><name>Aditya Grover</name></author><category term="Applications &amp; Cross-Modal"/><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Applications &amp; Cross-Modal · Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>DeltaLoop: Controlling Residual Writes in Looped Transformers</title>
+<id>https://arxiv.org/abs/2612.22671</id>
+<link href="https://arxiv.org/abs/2612.22671"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yunkai Chai</name></author><author><name>Jiasong Han</name></author><author><name>Tong Zhu</name></author><author><name>Dehong Zheng</name></author><author><name>Xuyang Hu</name></author><author><name>Zhe Xu</name></author><author><name>Zefeng He</name></author><author><name>Xiaoyang Chen</name></author><author><name>Xinyu Zhang</name></author><author><name>Yafu Li</name></author><author><name>Yun Luo</name></author><author><name>Yu Cheng</name></author><category term="Scaled Pretraining"/><category term="Stability &amp; Training Theory"/>
+<summary>Scaled Pretraining · Stability &amp; Training Theory</summary>
+</entry>
+<entry>
+<title>Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents</title>
+<id>https://arxiv.org/abs/2612.22025</id>
+<link href="https://arxiv.org/abs/2612.22025"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Nanbeige Lab</name></author><author><name> :</name></author><author><name>Chen Yang</name></author><author><name>Chengrui Huang</name></author><author><name>Fufeng Lan</name></author><author><name>Hanhui Chen</name></author><author><name>Hao Zhou</name></author><author><name>Haojia Lin</name></author><author><name>Jianyong Xia</name></author><author><name>Jiaying Zhu</name></author><author><name>Jinlin Niu</name></author><author><name>Kai Wang</name></author><author><name>Li Wang</name></author><author><name>Muxuan Li</name></author><author><name>Qibin Jin</name></author><author><name>Qiliang Liang</name></author><author><name>Ran Le</name></author><author><name>Tao Gu</name></author><author><name>Tao Zhang</name></author><author><name>Tianyu Luo</name></author><author><name>Weizheng Gu</name></author><author><name>Yang Song</name></author><author><name>Yun Xing</name></author><author><name>Yuntao Wen</name></author><author><name>Zetian Zhang</name></author><author><name>Ziyao Xu</name></author><author><name>Zongchao Chen</name></author><author><name>Zongqiang Li</name></author><category term="Scaled Pretraining"/><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Scaled Pretraining · Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>The Dynamics of Channel Dominance in Looped Transformers</title>
+<id>https://arxiv.org/abs/2612.21667</id>
+<link href="https://arxiv.org/abs/2612.21667"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Tianyi Wang</name></author><author><name>Shengjie Xu</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Looped Transformers: From Parameter Efficiency to Inference-Time Scaling</title>
+<id>https://arxiv.org/abs/2612.21644</id>
+<link href="https://arxiv.org/abs/2612.21644"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yulin Li</name></author><category term="Surveys"/>
+<summary>Surveys</summary>
+</entry>
+<entry>
+<title>LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs</title>
+<id>https://arxiv.org/abs/2612.21564</id>
+<link href="https://arxiv.org/abs/2612.21564"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yihan Xia</name></author><author><name>Deen Ma</name></author><author><name>Yuekun Tang</name></author><author><name>Zibin Lin</name></author><author><name>Shengli Zhang</name></author><author><name>Qing Yang</name></author><author><name>Taotao Wang</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Looped Transformers Share One Feature Space and Repair Removed Features</title>
+<id>https://arxiv.org/abs/2612.21288</id>
+<link href="https://arxiv.org/abs/2612.21288"/>
+<published>2026-12-14T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Anqi Li</name></author><author><name>Zhixuan Ge</name></author><author><name>Jiarong Qian</name></author><author><name>Wei Qiu</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin</title>
+<id>https://arxiv.org/abs/2612.23081</id>
+<link href="https://arxiv.org/abs/2612.23081"/>
+<published>2026-12-13T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Keqin Xie</name></author><category term="Scaled Pretraining"/><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Scaled Pretraining · Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Clocked HRM: A Two-Timescale Hierarchical Reasoning Model</title>
+<id>https://arxiv.org/abs/2612.20623</id>
+<link href="https://arxiv.org/abs/2612.20623"/>
+<published>2026-12-13T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Yerzhigit Issa</name></author><author><name>Alua Makpyr</name></author><author><name>Nurdana Bakytzhan</name></author><author><name>Asylnur Isagali</name></author><author><name>Arlan Baikurazov</name></author><author><name>Makhambet Aldabergenov</name></author><author><name>Sanzhar Kali</name></author><author><name>Marua Makpyr</name></author><category term="Tiny Recursive Reasoners"/><category term="Scaled Pretraining"/>
+<summary>Tiny Recursive Reasoners · Scaled Pretraining</summary>
+</entry>
+<entry>
+<title>LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity</title>
+<id>https://arxiv.org/abs/2612.20507</id>
+<link href="https://arxiv.org/abs/2612.20507"/>
+<published>2026-12-13T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Sukmin Cho</name></author><author><name>Jihoon Kim</name></author><author><name>Seungjae Moon</name></author><author><name>Sangjin Choi</name></author><author><name>Youngjin Kwon</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>The Cost of Pruning Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.20448</id>
+<link href="https://arxiv.org/abs/2612.20448"/>
+<published>2026-12-13T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Aakash Kumar Nain</name></author><author><name>Ayush Thakur</name></author><author><name>Anmol Sharma</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization · Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>ReCoIL: Recognition-Control Inertia in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.20316</id>
+<link href="https://arxiv.org/abs/2612.20316"/>
+<published>2026-12-12T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Wang Rui</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Autonomous Self-Optimization of a Variable-Loop Transformer</title>
+<id>https://arxiv.org/abs/2612.19950</id>
+<link href="https://arxiv.org/abs/2612.19950"/>
+<published>2026-12-12T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Canyon Grey Dell&#x27;Omo</name></author><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>Light the Corners: Slot-Memories Control Information Highways over Loops</title>
+<id>https://arxiv.org/abs/2612.19736</id>
+<link href="https://arxiv.org/abs/2612.19736"/>
+<published>2026-12-12T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Shan Zhang</name></author><author><name>Stephen Gould</name></author><author><name>Anton van den Hengel</name></author><category term="Scaled Pretraining"/>
+<summary>Scaled Pretraining</summary>
+</entry>
+<entry>
+<title>PoFormer: Recurrent Pointer Addressing for Length Generalization</title>
+<id>https://arxiv.org/abs/2612.19518</id>
+<link href="https://arxiv.org/abs/2612.19518"/>
+<published>2026-12-12T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Entang Wang</name></author><author><name>Tianze Chang</name></author><author><name>Michael Hahn</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
+</entry>
+<entry>
+<title>Coherent Parallel Drafting for Speculative Decoding in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.19421</id>
+<link href="https://arxiv.org/abs/2612.19421"/>
+<published>2026-12-11T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Tianyi Zhao</name></author><author><name>Chen Chen</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Adaptive Supervision Helps Tiny Recursive Models Learn Better</title>
+<id>https://arxiv.org/abs/2612.19383</id>
+<link href="https://arxiv.org/abs/2612.19383"/>
+<published>2026-12-11T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Zhe Wang</name></author><author><name>Siqi Liu</name></author><author><name>Linyi Li</name></author><category term="Tiny Recursive Reasoners"/>
+<summary>Tiny Recursive Reasoners</summary>
+</entry>
+<entry>
+<title>Diagnosing Outer Step Computation in Tiny Recursive Models</title>
+<id>https://arxiv.org/abs/2612.19236</id>
+<link href="https://arxiv.org/abs/2612.19236"/>
+<published>2026-12-11T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Christopher Banner</name></author><author><name>Yousef Nijim</name></author><category term="Tiny Recursive Reasoners"/><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Tiny Recursive Reasoners · Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.18672</id>
+<link href="https://arxiv.org/abs/2612.18672"/>
+<published>2026-12-11T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<author><name>Mohan Wang</name></author><author><name>Yanran Li</name></author><author><name>Fengshuo Liu</name></author><author><name>Jing Wang</name></author><author><name>Atsushi Suzuki</name></author><author><name>Xiaosong Yang</name></author><author><name>Jian Jun Zhang</name></author><author><name>Lu Yin</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+</feed>

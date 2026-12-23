@@ -11,7 +11,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-646-17675d)](#catalog) [![Updated](https://img.shields.io/badge/updated-2026--12--22-17675d)](CHANGELOG.md) [![Validate](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml/badge.svg)](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
 
-**[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)** · [What's new](#whats-new) · [Core readings](#core-readings) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
+**[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)** · [What's new](#whats-new) · [Core readings](#core-readings) · [Does looping win?](evidence.md) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
 
 </div>
 
@@ -28,10 +28,12 @@ A **looped transformer** applies the same layers several times to the same token
 | --- | --- |
 | Understand the field | [Reading guide](guide.md), then the [survey](survey/en/survey_en.md) |
 | Read the essentials | [Five core papers](#core-readings) with detailed notes |
+| Decide whether looping helps | [Matched comparisons](evidence.md) with standard transformers |
 | Find a specific method | [Paper browser](https://asimfish.github.io/awesome_loop_transformer/#library) with search, filters, and abstracts |
 | Run or train a looped model | [Open models and tools](models.md) |
 | Present the topic | [English slides](slides/beamer/loop_transformer_slides.pdf) |
 | Reuse the collection | [CSV](data/papers.csv) · [JSON](data/library.json) · [BibTeX](data/papers.bib) |
+| Follow new papers | [Atom feed](https://asimfish.github.io/awesome_loop_transformer/feed.xml) |
 
 The browser also works offline: clone the repository and open `index.html`.
 

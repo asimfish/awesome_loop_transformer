@@ -176,6 +176,7 @@ def document(title, body, page, scripts=""):
 <title>{esc(title)}</title>
 <link rel="canonical" href="{esc(SITE_URL + page)}">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="New papers" href="feed.xml">
 <link rel="stylesheet" href="assets/library.css">
 </head>
 <body style="--accent: {CONFIG["accent"]}">
@@ -265,7 +266,7 @@ def build_readme(papers):
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-{len(papers)}-17675d)](#catalog) [![Updated](https://img.shields.io/badge/updated-{updated}-17675d)](CHANGELOG.md) [![Validate]({REPO_URL}/actions/workflows/validate.yml/badge.svg)]({REPO_URL}/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
 
-**[Paper browser]({SITE_URL})** · [What's new](#whats-new) · [Core readings](#core-readings) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
+**[Paper browser]({SITE_URL})** · [What's new](#whats-new) · [Core readings](#core-readings) · [Does looping win?](evidence.md) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
 
 </div>
 
@@ -282,10 +283,12 @@ A **looped transformer** applies the same layers several times to the same token
 | --- | --- |
 | Understand the field | [Reading guide](guide.md), then the [survey](survey/en/survey_en.md) |
 | Read the essentials | [Five core papers](#core-readings) with detailed notes |
+| Decide whether looping helps | [Matched comparisons](evidence.md) with standard transformers |
 | Find a specific method | [Paper browser]({SITE_URL}#library) with search, filters, and abstracts |
 | Run or train a looped model | [Open models and tools](models.md) |
 | Present the topic | [English slides](slides/beamer/loop_transformer_slides.pdf) |
 | Reuse the collection | [CSV](data/papers.csv) · [JSON](data/library.json) · [BibTeX](data/papers.bib) |
+| Follow new papers | [Atom feed]({SITE_URL}feed.xml) |
 
 The browser also works offline: clone the repository and open `index.html`.
 
@@ -383,6 +386,40 @@ def build_bibtex(papers):
     return "\n".join(out)
 
 
+def build_feed(papers):
+    """Atom feed of the 50 most recently posted papers."""
+    recent = sorted(papers, key=lambda p: (p["published"], p["id"]), reverse=True)[:50]
+    out = [f'''<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>{esc(CONFIG["title"])}: new papers</title>
+<subtitle>{esc(CONFIG["short"])}</subtitle>
+<id>{SITE_URL}feed.xml</id>
+<link rel="self" type="application/atom+xml" href="{SITE_URL}feed.xml"/>
+<link rel="alternate" type="text/html" href="{SITE_URL}"/>
+<updated>{CONFIG["snapshot"]}T00:00:00Z</updated>
+''']
+    for p in recent:
+        authors = "".join(f"<author><name>{esc(name)}</name></author>" for name in p["authors"].split(", "))
+        tags = "".join(f'<category term="{esc(tag)}"/>' for tag in p["tags"])
+        out.append(f'''<entry>
+<title>{esc(p["title"])}</title>
+<id>{esc(p["links"][0]["url"])}</id>
+<link href="{esc(p["links"][0]["url"])}"/>
+<published>{p["published"]}T00:00:00Z</published>
+<updated>{max(p["published"], p["added"])}T00:00:00Z</updated>
+{authors}{tags}
+<summary>{esc(" · ".join(p["tags"]))}</summary>
+</entry>
+''')
+    return "".join(out) + "</feed>\n"
+
+
+def build_sitemap():
+    pages = ("", "guide.html", "slides/html/")
+    urls = "".join(f'<url><loc>{SITE_URL}{page}</loc></url>\n' for page in pages)
+    return f'<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'
+
+
 def build_guide():
     c = CONFIG
     md = [f'# Reading guide: {c["brand"]}\n\n[Back to the collection](README.md)\n\n']
@@ -451,6 +488,7 @@ def main():
         "assets/abstracts.js": "window.LIBRARY_ABSTRACTS = " + json.dumps(shown, ensure_ascii=False, indent=0, sort_keys=True) + ";\n",
         "data/library.json": json.dumps(papers, ensure_ascii=False, indent=2) + "\n",
         "data/papers.bib": build_bibtex(papers),
+        "feed.xml": build_feed(papers), "sitemap.xml": build_sitemap(),
         ".nojekyll": "",
     }
     for path, content in outputs.items():

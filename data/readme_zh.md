@@ -23,7 +23,7 @@
 
 ## 最近更新
 
-- **2026-12-22**：新增 312 篇论文，其中 175 篇首次发布于 11 月 6 日之后，137 篇是此前漏收的；新增[十一月以来的变化](#十一月以来的变化)一节；更正 10 篇论文的新标题和 12 篇的录用会议；论文浏览器可直接展开摘要，并提供 BibTeX 导出；[模型与工具目录](models.md)按模型卡和配置文件重新核对。综述、报告 PDF 和幻灯片仍为 2026-11-06 版本。
+- **2026-12-22**：新增 312 篇论文，其中 175 篇首次发布于 11 月 6 日之后，137 篇是此前漏收的；新增[十一月以来的变化](#十一月以来的变化)一节；更正 10 篇论文的新标题和 12 篇的录用会议；论文浏览器可直接展开摘要，并提供 BibTeX 导出；[模型与工具目录](models.md)按模型卡和配置文件重新核对。综述新增第 11 节；报告 PDF 和幻灯片仍为 2026-11-06 版本。
 - **2026-11-06**：新增 211 篇论文，其中 167 篇是 2026 年 9–11 月的新论文，44 篇是首轮检索漏掉的 6–8 月论文；新增[九月以来的变化](#九月以来的变化)一节；英文 README 重排（每个主题加一句范围说明、条目压缩为一行并标注会议）；综述第 10 节、报告 PDF 和 HTML / Beamer / PPTX 幻灯片同步更新（新增一页"九月以来的六个变化"）。
 - **2026-09-08**：每篇解读开头加"读前速览"和示意图、结尾加术语小词典；新增 5 分钟 / 30 分钟 / 2 小时阅读路线。
 - **2026-09-06**：可编辑 PPTX（ppt-master）与中文 README。
@@ -37,7 +37,7 @@
 | 保版式中译 PDF + 对象级 QA 报告（SuperTranslate） | [`papers/zh/`](papers/zh/)（[QA 记录](papers/zh/QA_SUMMARY.md)） |
 | 逐篇深度解读（中、英） | [`reports/zh/`](reports/zh/)、[`reports/en/`](reports/en/) |
 | 完整报告 PDF（综述 + 五篇解读，中、英） | [`reports/pdf/awesome_loop_transformer_report_zh.pdf`](reports/pdf/awesome_loop_transformer_report_zh.pdf)、[`…_en.pdf`](reports/pdf/awesome_loop_transformer_report_en.pdf) |
-| 趋势综述：分类、八年时间线、约 60 篇文献图谱、十条洞察、未解问题、2026 年 11 月更新（第 10 节） | [`survey/zh/survey_zh.md`](survey/zh/survey_zh.md)（[PDF](survey/zh/survey_zh.pdf)）、[`survey/en/`](survey/en/) |
+| 趋势综述：分类、八年时间线、约 60 篇文献图谱、十条洞察、未解问题、2026 年 11 月和 12 月更新（第 10、11 节） | [`survey/zh/survey_zh.md`](survey/zh/survey_zh.md)（[PDF](survey/zh/survey_zh.pdf)）、[`survey/en/`](survey/en/) |
 | HTML 演示（22 页，中文）+ PDF 导出 · [在线查看](https://asimfish.github.io/awesome_loop_transformer/slides/html/) | [`slides/html/index.html`](slides/html/index.html)、[`slides/html/awesome_loop_transformer_slides_zh.pdf`](slides/html/awesome_loop_transformer_slides_zh.pdf) |
 | 可编辑 PPTX（中文，ppt-master 原生形状导出）+ 预览 PDF | [`slides/pptx/awesome_loop_transformer_slides_zh.pptx`](slides/pptx/awesome_loop_transformer_slides_zh.pptx)（[预览](slides/pptx/awesome_loop_transformer_slides_zh.preview.pdf)） |
 | Beamer 学术幻灯（英文，16:9，含备用页） | [`slides/beamer/loop_transformer_slides.pdf`](slides/beamer/loop_transformer_slides.pdf)（[源码](slides/beamer/loop_transformer_slides.tex)） |
@@ -64,7 +64,7 @@
 
 ## 十一月以来的变化
 
-2026-12-22 的更新。下文数字均出自所引论文的摘要或模型卡，本仓库未做复现。
+2026-12-22 的更新。下文数字均出自所引论文的摘要或模型卡，本仓库未做复现。完整分析见[综述第 11 节](survey/zh/survey_zh.md)，同预算下循环模型与标准模型的对比见[证据表](evidence.md)（英文）。
 
 1. **循环结构进入了广泛使用的模型和超大模型。** Inkling 2 Mini 把 24 层中的中间 12 层重复运行 3 次（[模型卡](https://huggingface.co/thinkingmachines/Inkling-2-Mini)）；配套的研究版本可以在推理时选择循环次数（[模型卡](https://huggingface.co/thinkingmachines/TML-d24-varloop-research)）。MiMiMo 在 7000 亿参数的 MoE 中加入第二次循环，参数只增加 0.74%，在三个智能体基准上与多用 38% 参数的不共享方案持平（[2612.13385](https://arxiv.org/abs/2612.13385)）。
 2. **预算匹配下的预训练收益扩展到更大规模。** 训练 1T token 后，69B 和 51B 的循环 MoE 在四个基准上平均比同预算基线高 1.16 和 2.29 个百分点（[2611.34276](https://arxiv.org/abs/2611.34276)）。Recurloop 同时在 token 之间传递状态，在 113M 到 1.3B 规模上报告了最高 2.39 倍的 FLOP 效率（[2612.03907](https://arxiv.org/abs/2612.03907)）。

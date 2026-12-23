@@ -18,7 +18,7 @@ Read Universal Transformers for the architecture, Huginn for recurrent-depth pre
 
 A fixed pretraining budget and a variable inference budget answer different questions. Compare parameter count, training compute, inference latency, and KV-cache use separately. A result at one loop count does not establish a universal optimum.
 
-[Inference & efficiency](index.html?category=Inference+%26+efficiency#library)
+[Inference & efficiency](index.html?category=Inference+%26+efficiency#library) · [Matched comparisons](evidence.md)
 
 ## Understand the taxonomy
 

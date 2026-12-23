@@ -44,13 +44,14 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Introduction, topics, latest update, reading guide | [data/site.json](data/site.json) |
 | Chinese guide | [data/readme_zh.md](data/readme_zh.md) |
 | Models and tools | [models.md](models.md) |
+| Comparisons with standard transformers | [evidence.md](evidence.md) |
 | Browser style and behavior | [assets/library.css](assets/library.css), [assets/library.js](assets/library.js) |
 | Page structure and overview diagram | [scripts/build_site.py](scripts/build_site.py) |
 | Logo | `assets/logo.svg`, `assets/logo-dark.svg`, `assets/favicon.svg`, and `MARK` in [scripts/build_site.py](scripts/build_site.py) |
 | Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
 | English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
 
-Do not edit these generated files by hand: `README.md`, `README_zh.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`.
+Do not edit these generated files by hand: `README.md`, `README_zh.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
 
 Keep the English pages in English, and label links to Chinese material as such.
 

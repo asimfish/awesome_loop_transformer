@@ -7,8 +7,9 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIMARY = ["README.md", "guide.md", "models.md", "CONTRIBUTING.md", "CHANGELOG.md", "index.html", "guide.html", "data/library.json",
-           "assets/overview.svg", "assets/overview-mobile.svg", "assets/favicon.svg", "assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg"]
+PRIMARY = ["README.md", "guide.md", "models.md", "evidence.md", "CONTRIBUTING.md", "CHANGELOG.md", "index.html", "guide.html", "data/library.json",
+           "assets/overview.svg", "assets/overview-mobile.svg", "assets/favicon.svg", "assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg",
+           "feed.xml", "sitemap.xml"]
 CJK = re.compile(r"[\u3400-\u9fff]")
 
 class Page(HTMLParser):
@@ -75,7 +76,7 @@ def main():
                            for line in source.splitlines() if line.startswith("#"))
             for fragment in re.findall(r"\]\(#([^)]*)\)",source):
                 assert fragment in anchors, f"Missing Markdown anchor: {fragment}"
-        elif path.suffix == ".svg":
+        elif path.suffix in (".svg", ".xml"):
             ET.fromstring(source)
     chinese = (ROOT / "README_zh.md").read_text(encoding="utf-8")
     assert "{{" not in chinese, "Unfilled placeholder in README_zh.md"

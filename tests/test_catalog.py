@@ -4,11 +4,13 @@ import contextlib
 import copy
 import io
 import json
+import re
 import runpy
 import sys
 import tempfile
 import unittest
 import urllib.error
+import xml.etree.ElementTree as ET
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -134,6 +136,21 @@ class GeneratorTests(unittest.TestCase):
     def test_readme_titles_escape_markdown(self):
         paper = {"title": "A [b] | *c*", "links": [{"label": "Paper", "url": "https://x"}]}
         self.assertEqual(SITE["title_link"](paper), r"[A \[b\] \| \*c\*](https://x)")
+
+    def test_feed_lists_recent_papers_newest_first(self):
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        feed = ET.fromstring(SITE["build_feed"](self.papers).encode())
+        dates = [e.findtext("a:published", namespaces=ns) for e in feed.findall("a:entry", ns)]
+        ids = [e.findtext("a:id", namespaces=ns) for e in feed.findall("a:entry", ns)]
+        self.assertEqual(len(ids), 50)
+        self.assertEqual(len(set(ids)), 50)
+        self.assertEqual(dates, sorted(dates, reverse=True))
+        self.assertEqual(dates[0][:10], max(p["published"] for p in self.papers))
+
+    def test_evidence_papers_are_in_the_catalog(self):
+        cited = set(re.findall(r"arxiv\.org/abs/([\d.]+)", (ROOT / "evidence.md").read_text(encoding="utf-8")))
+        self.assertGreater(len(cited), 15)
+        self.assertEqual(cited - {p["arxiv"] for p in self.papers}, set())
 
     def test_bibtex_keys_are_unique(self):
         keys = [line for line in SITE["build_bibtex"](self.papers).splitlines() if line.startswith("@misc{")]
