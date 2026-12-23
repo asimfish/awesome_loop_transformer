@@ -178,6 +178,7 @@ class GeneratorTests(unittest.TestCase):
         render = SITE["render_markdown"]
         self.assertEqual(render("Use **two** `a<b>` [notes](models.md)."),
                          f'<p>Use <strong>two</strong> <code>a&lt;b&gt;</code> <a href="{SITE["REPO_URL"]}/blob/main/models.md">notes</a>.</p>')
+        self.assertIn(f'{SITE["REPO_URL"]}/blob/main/examples/tiny_loop.py', render("[code](examples/tiny_loop.py)"))
         self.assertEqual(render("- a\n- b"), "<ul><li>a</li><li>b</li></ul>")
         self.assertIn("<td>2</td>", render("| a | b |\n| --- | --- |\n| 1 | 2 |"))
         self.assertIn("**not bold**", render("```\n**not bold**\n```"))
