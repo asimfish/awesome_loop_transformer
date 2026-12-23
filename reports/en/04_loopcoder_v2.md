@@ -12,7 +12,7 @@
 
 > **Problem** · The Parallel Loop Transformer flattens the latency and memory of looping — so how many loops should be used at deployment, and why?  
 > **Method** · Train four 7B coders with R=1/2/3/4 from scratch on 18T tokens under one recipe, same SFT, then diagnose hidden states, attention and output shift per loop.  
-> **Result** · R=2 lifts SWE-bench Verified from 43.0 to 64.4; R=3 falls to 27.6, R=4 to 22.4. Effective rank peaks at loop 2; the fixed offset cost is 30–45× the marginal gain from loop 3 on.  
+> **Result** · R=2 lifts SWE-bench Verified from 43.0 to 64.4; R=3 falls to 27.6, R=4 to 22.4. Effective rank peaks at loop 2; the fixed offset cost is 30–45× the per-loop gain at every extra loop, while the gain itself collapses after loop 2.  
 > **Limits** · PLT-specific (sequential looping has no such tax); one run per R, single seed; no ablation without the offset.  
 > **Plain words** · One extra round of thinking pays; but this parallel kind of thinking charges a fixed tax per round, and from the third round the tax exceeds the gain.  
 
@@ -144,7 +144,7 @@ LiveCodeBench +26.9 far exceeds the sum of the two ingredients: explicit CoT alo
 - 7B PLT, 18T tokens, 1:1 text/code, 1M GPU hours; $R\in\{1,2,3,4\}$ each trained from scratch.
 - SWE-bench Verified: 43.0 → **64.4** → 27.6 → 22.4; Multi-SWE: 14.0 → **31.0** → 11.0 → 9.3; average 38.0 → **46.5** → 36.9 → 34.3.
 - PLT4 effective rank: 174.6 / 172.5 / 158.2 ($r=2/3/4$); $\cos\theta$: −0.72 / −0.46 / 0.04.
-- Offset cost $\Omega$ ≈ constant, 30–45× the marginal gain from loop 3 onward.
+- Offset cost $\Omega$ ≈ constant, 30–45× the per-loop gain at every extra loop (the two are measured in different units, so compare their trends rather than the ratio).
 - Thinking vs. Instruct at $R=2$: LCB +26.9, CRUX +6.6.
 
 ## Glossary

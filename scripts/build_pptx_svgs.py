@@ -389,7 +389,7 @@ t, _ = text_el(x2, y2 + 192, w2, "Table 2；SWE-V = SWE-bench Verified。R=2 的
 pg.g("lc_note", x2, y2 + 190, w2, 34, t)
 ky = yb + 230; kw = (W - 2 * MX - 32) / 3
 kpi(pg, "k1", MX, ky, kw, 104, "174.6", "有效秩在第 2 轮达峰（172.5 → 158.2 递减）：后续循环在收窄表示子空间；更新方向震荡（cos θ < 0）")
-kpi(pg, "k2", MX + kw + 16, ky, kw, 104, "30–45×", "CLP 偏移成本 Ω ≈ 常数，是第 3 轮起边际收益的 30–45 倍——收益递减 + 固定成本 → R=2 达峰", P["caution"])
+kpi(pg, "k2", MX + kw + 16, ky, kw, 104, "30–45×", "CLP 偏移成本 Ω ≈ 常数，每次循环都是收益的 30–45 倍——收益递减 + 固定成本 → R=2 达峰", P["caution"])
 kpi(pg, "k3", MX + 2 * (kw + 16), ky, kw, 104, "+26.9", "R=2 上叠加显式 CoT（Thinking）：LiveCodeBench 35.4→62.3，CRUX +6.6，超加性", P["good"])
 takeaway(pg, "**适用边界：**「两次最优」是 PLT 的性质（每次 R 单独从头训练，CLP 固定税）。顺序循环的 Huginn 到 r=32 单调上升。看有效秩曲线而不是穷举训练来选循环数。", ky + 120)
 footer(pg, "Yang et al. · 北航 / IQuest / 澜舟 / 人大 · arXiv 2606.18023", 10)

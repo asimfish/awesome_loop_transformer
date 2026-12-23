@@ -156,7 +156,7 @@ def d_plt():
     b += text(cx + 64, cy + 22, "有效精化收益", 11, BLUE)
     b += text(cx, cy - 8, "每多一次循环：收益 vs 成本（示意，非实测曲线）", 12, INK, bold=True)
     b += text(cx, cy + ch + 40, "实测：有效秩 174.6 → 172.5 → 158.2；更新方向震荡（cos θ<0）；", 11, INK)
-    b += text(cx, cy + ch + 56, "第 3 轮起 Ω 是边际收益的 30–45 倍。", 11, INK)
+    b += text(cx, cy + ch + 56, "每次额外循环，Ω 都是收益的 30–45 倍。", 11, INK)
     b += text(cx, cy + ch + 72, "SWE-bench Verified：43.0 → 64.4 → 27.6 → 22.4。", 11, INK)
     b += text(40, 310, "边界：非单调是 PLT 特有；顺序循环的 Huginn 到 r=32 单调上升。", 12, MUTED)
     b += text(40, 328, "R=2 上叠加显式 CoT 是超加的（LiveCodeBench +26.9）。", 12, MUTED)

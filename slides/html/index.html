@@ -341,7 +341,7 @@ a{color:var(--focus);text-decoration:none}
       <p class="tiny" style="margin-top:6px">Table 2；SWE-V = SWE-bench Verified。R=2 的 64.4 超过 Kimi-Dev-72B（60.4）、Qwen3-235B-A22B（45.2），接近 Qwen3-Coder-480B（67.0）。</p>
       <div class="cols c3" style="margin-top:10px;flex:0">
         <div class="card kpi"><div class="v">174.6</div><div class="l">有效秩在第 2 轮达峰（172.5 → 158.2 递减）：后续循环在收窄表示子空间</div></div>
-        <div class="card kpi"><div class="v c">30–45×</div><div class="l">CLP 偏移成本 Ω ≈ 常数，是第 3 轮起边际收益的 30–45 倍</div></div>
+        <div class="card kpi"><div class="v c">30–45×</div><div class="l">CLP 偏移成本 Ω ≈ 常数，每次额外循环都是该次收益的 30–45 倍</div></div>
         <div class="card kpi"><div class="v g">+26.9</div><div class="l">R=2 上叠加显式 CoT（Thinking）：LiveCodeBench 35.4→62.3，超加</div></div>
       </div>
     </div>
@@ -467,7 +467,7 @@ a{color:var(--focus);text-decoration:none}
     <div class="card kpi"><div class="v c">0.8B</div><div class="l">事后给已训练的 Qwen3/Qwen3.5 加循环，只在 0.8B 上胜过等参数和等 FLOPs 基线（2610.42030）</div></div>
   </div>
   <div class="takeaway"><b>怎么读：</b>洞察 2 和洞察 10 的工具链部分被修正，洞察 1、6 被细化，洞察 8、9 得到支持和扩展；后训练（洞察 7）需要覆盖模型可能运行的每个深度。</div>
-  <div class="foot"><span>数字均出自所引论文的摘要 · 全文：综述第 10 节</span><span class="n">17</span></div>
+  <div class="foot"><span>数字均出自所引论文的摘要 · 最新结论见综述第 4 节</span><span class="n">17</span></div>
 </section>
 
 <!-- 18 what November and December added -->
@@ -489,7 +489,7 @@ a{color:var(--focus);text-decoration:none}
     <div class="card kpi"><div class="v c">0.008</div><div class="l">nats：近 600 次训练中，两次循环在同等算力下与不循环的最大差距，参数少 27–32%（2610.26030）</div></div>
   </div>
   <div class="takeaway"><b>怎么读：</b>参数相同、训练算力相同、推理算力相同，是三个不同的问题，答案也不同。</div>
-  <div class="foot"><span>数字出自所引论文 · 全文：综述第 11 节</span><span class="n">18</span></div>
+  <div class="foot"><span>数字出自所引论文 · 详见综述第 4 节</span><span class="n">18</span></div>
 </section>
 
 <!-- 19 misreadings -->
