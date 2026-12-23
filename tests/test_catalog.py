@@ -165,8 +165,22 @@ class GeneratorTests(unittest.TestCase):
             for _, key in topic["start"]:
                 self.assertIn(topic["name"], tags[key], key)
 
-    def test_guide_opens_the_website_rather_than_html_source(self):
-        self.assertNotIn("](index.html", SITE["build_guide"]()[0])
+    def test_guide_code_matches_the_example(self):
+        def code(text):
+            return [line.strip() for line in text.splitlines() if line.strip()]
+        guide = (ROOT / "guide.md").read_text(encoding="utf-8")
+        example = code((ROOT / "examples/tiny_loop.py").read_text(encoding="utf-8"))
+        snippet = code(re.search(r"```python\n(.*?)```", guide, re.S)[1])
+        start = example.index(snippet[0], example.index("class Transformer(nn.Module):"))
+        self.assertEqual(example[start:start + len(snippet)], snippet)
+
+    def test_markdown_rendering(self):
+        render = SITE["render_markdown"]
+        self.assertEqual(render("Use **two** `a<b>` [notes](models.md)."),
+                         f'<p>Use <strong>two</strong> <code>a&lt;b&gt;</code> <a href="{SITE["REPO_URL"]}/blob/main/models.md">notes</a>.</p>')
+        self.assertEqual(render("- a\n- b"), "<ul><li>a</li><li>b</li></ul>")
+        self.assertIn("<td>2</td>", render("| a | b |\n| --- | --- |\n| 1 | 2 |"))
+        self.assertIn("**not bold**", render("```\n**not bold**\n```"))
 
     def test_titles_escape_markdown(self):
         paper = {"title": "A [b] | *c*", "links": [{"label": "Paper", "url": "https://x"}]}

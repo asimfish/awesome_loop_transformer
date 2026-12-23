@@ -41,7 +41,9 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | To change | Edit |
 | --- | --- |
 | Papers | [data/papers.csv](data/papers.csv) |
-| Topics and their starting points, recent findings, reading guide | [data/site.json](data/site.json) |
+| Topics and their starting points, recent findings | [data/site.json](data/site.json) |
+| Introduction | [guide.md](guide.md); its code must match [examples/tiny_loop.py](examples/tiny_loop.py) |
+| Survey | [English](survey/en/survey_en.md) and [Chinese](survey/zh/survey_zh.md); keep the two in step |
 | README layout | `build_readme` in [scripts/build_site.py](scripts/build_site.py) |
 | Chinese guide | [data/readme_zh.md](data/readme_zh.md) |
 | Models and tools | [models.md](models.md) |
@@ -52,7 +54,7 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
 | English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
 
-Do not edit these generated files by hand: `README.md`, `README_zh.md`, `catalog.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
+Do not edit these generated files by hand: `README.md`, `README_zh.md`, `catalog.md`, `index.html`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
 
 Keep the English pages in English, and label links to Chinese material as such.
 

@@ -6,7 +6,7 @@
 <meta name="description" content="Explore looped transformers, recurrent depth, and latent reasoning. A curated path from foundational ideas to training, inference, and applications.">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Reading guide · Loop Transformer">
+<meta property="og:title" content="Looped transformers: an introduction">
 <meta property="og:description" content="Explore looped transformers, recurrent depth, and latent reasoning. A curated path from foundational ideas to training, inference, and applications.">
 <meta property="og:url" content="https://asimfish.github.io/awesome_loop_transformer/guide.html">
 <meta property="og:image" content="https://asimfish.github.io/awesome_loop_transformer/assets/banner.png">
@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Awesome Loop Transformer">
 <meta name="twitter:card" content="summary_large_image">
-<title>Reading guide · Loop Transformer</title>
+<title>Looped transformers: an introduction</title>
 <link rel="canonical" href="https://asimfish.github.io/awesome_loop_transformer/guide.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="New papers" href="feed.xml">
@@ -24,9 +24,63 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M38 14.5H43A13.5 13.5 0 0 1 56.5 28V36A13.5 13.5 0 0 1 43 49.5H38"/><rect x="5" y="8.5" width="36" height="12" rx="4"/><rect x="5" y="26" width="36" height="12" rx="4"/><rect x="5" y="43.5" width="36" height="12" rx="4"/></svg>Loop Transformer</a>
-<nav aria-label="Main navigation"><a href="index.html#library">Library</a><a href="guide.html">Reading guide</a><a href="https://github.com/asimfish/awesome_loop_transformer">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Main navigation"><a href="index.html#library">Library</a><a href="guide.html">Introduction</a><a href="https://github.com/asimfish/awesome_loop_transformer">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
-<main id="main" class="guide"><p class="eyebrow">A practical reading route</p><h1>Start with the questions.</h1><p class="lead">Looped transformers, recurrent depth, and latent reasoning.</p><ol class="guide-sections"><li id="start-with-the-mechanism"><h2>Start with the mechanism</h2><p>A looped transformer applies a shared transformation repeatedly to a hidden state. Keep three choices separate: which layers repeat, how many times they repeat, and whether the loop count changes at inference.</p><div class="paper-links"><a href="https://arxiv.org/abs/1807.03819">Universal Transformers<span aria-hidden="true"> ↗</span></a><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/01_universal_transformers.md">English report<span aria-hidden="true"> ↗</span></a></div></li><li id="choose-a-reading-path"><h2>Choose a reading path</h2><p>Read Universal Transformers for the architecture, Huginn for recurrent-depth pretraining, Training-Free Looped Transformers for retrofitting, LoopCoder-v2 for parallel looping, and Loop the Loopies for compute-matched pretraining.</p><div class="paper-links"><a href="index.html?core=1#library">Five core papers<span aria-hidden="true"> ↗</span></a><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/survey/en/survey_en.md">Detailed survey<span aria-hidden="true"> ↗</span></a></div></li><li id="separate-the-compute-budgets"><h2>Separate the compute budgets</h2><p>A fixed pretraining budget and a variable inference budget answer different questions. Compare parameter count, training compute, inference latency, and KV-cache use separately. A result at one loop count does not establish a universal optimum.</p><div class="paper-links"><a href="index.html?category=Inference+%26+efficiency#library">Inference &amp; efficiency<span aria-hidden="true"> ↗</span></a><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/evidence.md">Matched comparisons<span aria-hidden="true"> ↗</span></a></div></li><li id="understand-the-taxonomy"><h2>Understand the taxonomy</h2><p>The collection has six broad reading areas divided into 13 topics. The full list shows each paper once, under its primary topic; the browser also finds papers by their secondary topics. Core papers are a reading route rather than a separate research category.</p><div class="paper-links"><a href="index.html?category=Training+%26+adaptation#library">Training &amp; adaptation<span aria-hidden="true"> ↗</span></a><a href="index.html?category=Architectures+%26+pretraining#library">Architectures &amp; pretraining<span aria-hidden="true"> ↗</span></a></div></li><li id="read-claims-with-their-conditions"><h2>Read claims with their conditions</h2><p>Check the baseline, data budget, model size, and evaluation setting before comparing results. The collection&#x27;s listed year follows the existing catalog and may be a venue year rather than the first preprint date. External articles are context, not evidence of a proprietary model&#x27;s architecture.</p><div class="paper-links"><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/data/papers.csv">Complete paper catalog<span aria-hidden="true"> ↗</span></a><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/data/papers.bib">BibTeX export<span aria-hidden="true"> ↗</span></a></div></li></ol><a class="primary-link" href="index.html#library">Explore the collection →</a></main>
+<main id="main" class="guide">
+<h1 id="looped-transformers-an-introduction">Looped transformers: an introduction</h1>
+<p>A looped transformer runs the same layers more than once. This page explains how that works, shows it in code, measures what it does on two small tasks, and helps you decide whether it fits your problem. It takes about ten minutes to read.</p>
+<h2 id="the-idea">The idea</h2>
+<p>A standard transformer passes its input through a stack of layers, and each layer runs once. To compute more, it needs more layers, and so more parameters.</p>
+<p>A looped transformer reuses its layers instead. The output of the stack goes back in as input, and the same weights run again.</p>
+<p><img src="assets/overview.svg" alt="Input passes through the same three layers r times, feeding the hidden state back each time, before the output."></p>
+<p>Two layers run four times do as much work as eight layers, but store a quarter of the weights. The number of loops can also change after training, so one model can spend more effort on harder inputs.</p>
+<p>The computation is not free. Eight layer runs cost the same whether or not the weights repeat. Looping saves <strong>parameters</strong>, not <strong>compute</strong>, and most confusion about it comes from mixing up the two.</p>
+<h2 id="in-code">In code</h2>
+<p>This is the core of the model in <a href="examples/tiny_loop.py">examples/tiny_loop.py</a>:</p>
+<pre tabindex="0"><code>def forward(self, tokens, passes):
+    # A pointer to place 3 and place 3 itself share an embedding,
+    # which makes lookups easy to learn.
+    inputs = self.embed(tokens) + self.position(self.embed(self.places))
+    h = torch.zeros_like(inputs)
+    for i in range(passes):
+        # With one stored block, this picks the same weights every time.
+        block = self.blocks[i % len(self.blocks)]
+        # Show the input again on every pass.
+        h = block(h + inputs)
+    return self.head(self.norm(h))</code></pre>
+<p>A looped model and a standard one differ in a single place. The looped model stores one block and uses it on every pass. The standard model stores a separate block for each pass. Everything else is the same.</p>
+<p>Larger models usually need two more things:</p>
+<ul><li><strong>The input again on every pass,</strong> so that the hidden state does not drift away from the question. In this tiny model, one test without it scored about the same.</li><li><strong>Smaller updates.</strong> A shared layer pushes the state in a similar direction every time, so updates pile up as loops are added. Dividing each update by the number of loops is a common remedy (<a href="https://arxiv.org/abs/2606.18524">why</a>). With only four passes, the example does not need it.</li></ul>
+<h2 id="what-looping-does-measured">What looping does, measured</h2>
+<p>We trained both models on two small tasks. Each runs a block of two layers up to four times, or eight layers in all. The looped model stores one block, with 60,544 parameters on the first task. The standard model stores four, with 230,176.</p>
+<p><strong>Following a chain.</strong> Each of 16 places points to another place. On every pass, the model must follow one more pointer. Training uses one to four passes.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Pointers followed</th><th scope="col">Looped, 2 stored layers</th><th scope="col">Standard, 8 stored layers</th></tr></thead><tbody><tr><td>1 to 4, as in training</td><td>100%</td><td>100%</td></tr><tr><td>5</td><td>100%</td><td>no layers left</td></tr><tr><td>6</td><td>97% (91 to 100)</td><td>no layers left</td></tr><tr><td>7</td><td>85% (64 to 95)</td><td>no layers left</td></tr><tr><td>8</td><td>67% (38 to 82)</td><td>no layers left</td></tr></tbody></table></div>
+<p>The looped model does as well with about a quarter of the parameters. It can also keep going past its training, because it learned a step that can be repeated. That only goes so far: accuracy falls the further it runs, and one of the three training runs fell much faster than the others.</p>
+<p><strong>Memorizing facts.</strong> Both models see the same random table of 25,600 facts for the same number of training steps.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col"></th><th scope="col">Looped, 2 stored layers</th><th scope="col">Standard, 8 stored layers</th></tr></thead><tbody><tr><td>Facts recalled</td><td>28% (27 to 29)</td><td>74% (72 to 76)</td></tr></tbody></table></div>
+<p>Here looping does not help. Running a layer again gives it no more room to store things.</p>
+<p>These numbers are averages of three training runs, with the range in brackets where runs differ by a point or more. Guessing would score about 7% on the first task and 2% on the second. The first task is close to the best case for looping, since every pass does the same job. Language needs both kinds of work, which may be one reason results there are less clear-cut.</p>
+<p>To run it yourself, install PyTorch and use a CPU:</p>
+<pre tabindex="0"><code>python examples/tiny_loop.py chain
+python examples/tiny_loop.py facts</code></pre>
+<p>Each takes a few minutes for one training run of both models.</p>
+<h2 id="choosing-a-design">Choosing a design</h2>
+<p>These are sensible starting points from published results. The <a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/survey/en/survey_en.md">survey</a> explains the evidence for each.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Decision</th><th scope="col">Start with</th><th scope="col">Because</th></tr></thead><tbody><tr><td>Which layers to loop</td><td>The middle ones, if compute is the limit; the whole stack, if size is</td><td>The first and last layers do specialized work and are harder to reuse</td></tr><tr><td>How many loops</td><td>2 for a fixed training budget</td><td>Most large models chose 2; some better designs gain from 3 to 5</td></tr><tr><td>Loop count at inference</td><td>Fixed, unless you train for more</td><td>Quality is only reliable at depths the model was trained on</td></tr><tr><td>Update size</td><td>Divide by the number of loops</td><td>Repeated updates from shared layers add up</td></tr><tr><td>Gradients</td><td>Through every loop, if memory allows</td><td>It beats cutting them off early at equal compute</td></tr><tr><td>Type of model</td><td>Mixture of experts</td><td>This is where looping has won at equal training compute</td></tr></tbody></table></div>
+<h2 id="when-to-use-looping">When to use looping</h2>
+<p>It is a good fit when:</p>
+<ul><li><strong>the number of parameters is the limit</strong>, as on a phone or a small device</li><li><strong>the task refines one answer or repeats one step</strong>, such as 3D reconstruction or following a chain of references</li><li><strong>you want one model with adjustable effort</strong> at inference</li></ul>
+<p>It is a poor fit when:</p>
+<ul><li><strong>you need more knowledge.</strong> Shared layers store no extra facts. Use a larger model, experts, or retrieval.</li><li><strong>latency is the limit.</strong> Every loop takes time. Speculative decoding helps, but measure it on your hardware.</li><li><strong>you want a cheaper dense language model.</strong> At equal training compute, standard models still tend to be better.</li></ul>
+<h2 id="comparing-fairly">Comparing fairly</h2>
+<p>Most wrong conclusions about looping come from one of these mistakes:</p>
+<ol><li><strong>Comparing only at equal size.</strong> The looped model did more work. Also compare it with a standard model that costs the same to train, and with one that costs the same to run.</li><li><strong>Leaving out the unlooped control.</strong> If you fine-tune a model and add loops, fine-tune it without loops too. Otherwise you cannot tell which change helped.</li><li><strong>Counting FLOPs but not time.</strong> Equal FLOPs can mean different training times and different latency.</li><li><strong>Reading a loop as a reasoning step.</strong> In open language models, later loops mostly sharpen a prediction the model already had.</li><li><strong>Testing at one depth.</strong> Accuracy and safety both change with the loop count. Test every depth you will allow.</li></ol>
+<p>The <a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/evidence.md">comparison page</a> applies these checks to 30 published results.</p>
+<h2 id="where-to-go-next">Where to go next</h2>
+<p>Read the five core papers in this order. Each has notes in this repository:</p>
+<ol><li><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/01_universal_transformers.md">Universal Transformers</a> introduced the idea.</li><li><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/02_recurrent_depth_huginn.md">Huginn</a> trained it at modern scale, with a loop count you choose at inference.</li><li><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/03_training_free_looped.md">Training-Free Looped Transformers</a> loop existing models without any training.</li><li><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/04_loopcoder_v2.md">LoopCoder-v2</a> runs loops in parallel to keep latency low.</li><li><a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/reports/en/05_loop_the_loopies.md">Loop the Loopies!</a> beats a standard model given the same training time.</li></ol>
+<p>Then read the <a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/survey/en/survey_en.md">survey</a> for the wider picture, try one of the <a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/models.md">open models</a>, or <a href="index.html">search all the papers</a>.</p>
+</main>
 <footer class="site-footer"><span>Awesome Loop Transformer<br><small>Collection snapshot: 2026-12-23 · <a href="LICENSE">CC BY 4.0</a></small></span><a href="#main">Back to top ↑</a></footer>
 
 </body>
