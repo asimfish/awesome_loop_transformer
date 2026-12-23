@@ -22,7 +22,7 @@
 
 ## One sentence
 
-Train four 7B Parallel Loop Transformer (PLT) coders with loop counts $R\in\{1,2,3,4\}$ from scratch on 18T tokens under one recipe, then instruction-tune them identically: $R=2$ lifts SWE-bench Verified from 43.0 to 64.4 and Multi-SWE from 14.0 to 31.0, while $R=3$ falls to 27.6 and $R=4$ to 22.4. Per-loop diagnostics show that the second loop carries nearly all productive refinement; after it, marginal gains collapse while the cross-loop position offset (CLP) that PLT introduces for parallelism charges a fixed "positional tax" 30–45× larger than the gain from loop 3 onward.
+Train four 7B Parallel Loop Transformer (PLT) coders with loop counts $R\in\{1,2,3,4\}$ from scratch on 18T tokens under one recipe, then instruction-tune them identically: $R=2$ lifts SWE-bench Verified from 43.0 to 64.4 and Multi-SWE from 14.0 to 31.0, while $R=3$ falls to 27.6 and $R=4$ to 22.4. Per-loop diagnostics show that the second loop carries nearly all productive refinement; after it, marginal gains collapse while the cross-loop position offset (CLP) that PLT introduces for parallelism charges a fixed "positional tax" 30–45× larger than the gain at every extra loop.
 
 ## 2. Background: why PLT
 
