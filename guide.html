@@ -36,7 +36,7 @@
 <p>Two layers run four times do as much work as eight layers, but store a quarter of the weights. The number of loops can also change after training, so one model can spend more effort on harder inputs.</p>
 <p>The computation is not free. Eight layer runs cost the same whether or not the weights repeat. Looping saves <strong>parameters</strong>, not <strong>compute</strong>, and most confusion about it comes from mixing up the two.</p>
 <h2 id="in-code">In code</h2>
-<p>This is the core of the model in <a href="examples/tiny_loop.py">examples/tiny_loop.py</a>:</p>
+<p>This is the core of the model in <a href="https://github.com/asimfish/awesome_loop_transformer/blob/main/examples/tiny_loop.py">examples/tiny_loop.py</a>:</p>
 <pre tabindex="0"><code>def forward(self, tokens, passes):
     # A pointer to place 3 and place 3 itself share an embedding,
     # which makes lookups easy to learn.

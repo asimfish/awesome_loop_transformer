@@ -114,7 +114,7 @@ def validate(papers, abstracts):
 
 
 def site_url(url):
-    if not url.startswith(("https://", "http://")) and url.endswith((".md", ".csv", ".bib")):
+    if not url.startswith(("https://", "http://")) and url.endswith((".md", ".csv", ".bib", ".py")):
         return REPO_URL + "/blob/main/" + url
     return url
 
