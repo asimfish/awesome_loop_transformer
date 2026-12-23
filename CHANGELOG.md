@@ -2,6 +2,12 @@
 
 Notable changes to the collection, newest first. Dates are collection snapshots.
 
+## 2026-12-23.2
+
+- **New [introduction](guide.md).** It replaces the short reading guide and explains how looping works, how to choose a design, and how to compare fairly. It includes a small experiment of our own, with [code](examples/tiny_loop.py) that runs on a CPU: a looped model with a quarter of the parameters matches a standard one at following a chain, and recalls far fewer facts.
+- **Second edition of the survey**, in [English](survey/en/survey_en.md) and [Chinese](survey/zh/survey_zh.md). One current text replaces the September survey and its two updates. It has ten updated takeaways, links to 94 papers, and a list of common misreadings. Appendix B lists what changed.
+- Corrected older claims along the way. Gated looping of Qwen3-4B still gains at four loops. Loopie passes its baseline after about 600B tokens, not 800B. In LoopCoder-v2, the position offset outweighs the gain on every extra loop, not only from the third.
+
 ## 2026-12-23
 
 - The README is now a short overview. The full paper list moved to [catalog.md](catalog.md), and each topic in the README has three papers to start with. The Chinese guide follows the same layout.

@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://asimfish.github.io/awesome_loop_transformer/"><b>Search the papers</b></a> · <a href="guide.md">Reading guide</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README_zh.md">Chinese guide</a>
+  <a href="https://asimfish.github.io/awesome_loop_transformer/"><b>Search the papers</b></a> · <a href="guide.md">Introduction</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README_zh.md">Chinese guide</a>
 </p>
 
 A **looped transformer** applies the same layers several times to the same tokens. Depth, and therefore computation, can grow without adding parameters, and some models let you choose the number of loops at inference. The idea is also called recurrent depth, a universal transformer, or recursive reasoning.
@@ -27,9 +27,10 @@ A **looped transformer** applies the same layers several times to the same token
 
 ## What's inside
 
+- **[Introduction](guide.md)**: the idea in ten minutes, with a small experiment you can run.
 - **[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)**: search 647 papers by title, author, or topic, and read the abstracts. There is also a [plain list](catalog.md).
 - **[Does looping win?](evidence.md)** 30 comparisons with standard transformers, with what each one holds equal.
-- **[Survey](survey/en/survey_en.md)**: how the field developed, ten takeaways, and open problems.
+- **[Survey](survey/en/survey_en.md)**: what the research shows so far, in ten takeaways, and what is still open.
 - **[Open models and tools](models.md)**: 25 releases, with loop counts and licenses.
 - **[Slides](slides/beamer/loop_transformer_slides.pdf)**: a ready-made talk.
 - **Data**: [CSV](data/papers.csv), [JSON](data/library.json), [BibTeX](data/papers.bib), and an [Atom feed](https://asimfish.github.io/awesome_loop_transformer/feed.xml) of new papers.

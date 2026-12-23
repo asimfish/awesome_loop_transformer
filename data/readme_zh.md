@@ -20,14 +20,15 @@
 ## 内容
 
 - **[论文浏览器](https://asimfish.github.io/awesome_loop_transformer/)**：按标题、作者或主题搜索 {{N_PAPERS}} 篇论文并查看摘要，也可以看[完整列表](catalog.md)（英文）。
-- **[综述](survey/zh/survey_zh.md)**：分类、发展脉络、十条洞察、未解问题，以及 2026 年 11 月和 12 月的更新（[PDF](survey/zh/survey_zh.pdf)）。
+- **[综述](survey/zh/survey_zh.md)**：发展脉络、十条结论、常见误读和未解问题（[PDF](survey/zh/survey_zh.pdf)）。
+- **[入门介绍](guide.md)**：十分钟讲清原理，附一个可以自己运行的小例子（英文）。
 - **[逐篇解读](reports/zh/)**：五篇核心论文，每篇开头有速览和示意图，结尾有术语小词典（[合订 PDF](reports/pdf/awesome_loop_transformer_report_zh.pdf)）。
 - **[循环真的更好吗](evidence.md)**：循环模型与标准 Transformer 的对比，逐条注明匹配条件（英文）。
 - **[开源模型与工具](models.md)**：循环次数、训练量和许可证（英文）。
 - **幻灯片**：[在线版](https://asimfish.github.io/awesome_loop_transformer/slides/html/)、[可编辑 PPTX](slides/pptx/awesome_loop_transformer_slides_zh.pptx)、[英文 Beamer](slides/beamer/loop_transformer_slides.pdf)。
 - **数据**：[CSV](data/papers.csv)、[JSON](data/library.json)、[BibTeX](data/papers.bib)、[Atom 订阅](https://asimfish.github.io/awesome_loop_transformer/feed.xml)。
 
-时间有限时，5 分钟读下面的十条洞察，30 分钟读综述第 2–4 节和第 6 节，2 小时读五篇逐篇解读。
+时间有限时，5 分钟读下面的十条结论，30 分钟读综述第 1、4 节，2 小时读五篇逐篇解读。
 
 ## 近期发现
 
@@ -39,7 +40,7 @@
 - **一次循环不等于一步推理。** 在开源模型中，后面的循环只[改变 3%–22%](https://arxiv.org/abs/2612.25599) 的生成 token。
 - **安全性随循环次数变化。** 只在最大深度上做对齐时，[一次循环](https://arxiv.org/abs/2612.32260)可能最缺乏保护。
 
-详见综述[第 10、11 节](survey/zh/survey_zh.md)。
+详见[综述](survey/zh/survey_zh.md)。
 
 ## 先读这五篇
 
@@ -51,20 +52,20 @@
 | LoopCoder-v2（2026-06） | 并行循环 Transformer 中第二次循环几乎是全部：SWE-bench Verified 43.0 → 64.4 → 27.6 | [zh](reports/zh/04_loopcoder_v2.md) · [中译](papers/zh/2606.18023.zh.pdf) |
 | Loop the Loopies!（2026-07） | layer-loop + 实测步时匹配 + 两次循环，循环 MoE 第一次在算力匹配下反超 Qwen3-30B-A3B | [zh](reports/zh/05_loop_the_loopies.md) · [中译](papers/zh/2607.16051.zh.pdf) |
 
-## 十条趋势洞察（简版，截至 2026-09-06）
+## 十条结论（简版）
 
-1. **循环深度已跨过"算力匹配"这道门，但门很窄。** Loopie（实测步时匹配）与 SMELT（FLOPs / 参数 / KV 三重匹配）第一次战胜普通 MoE；胜利需要 MoE + 逐层或中段循环 + 两次循环，而且来自把省下的激活内存换成宽度，不是用循环替代参数（一次循环只值 r^0.46 份独立参数）。
-2. **"循环几次"分裂成两个 regime。** 预训练算力受限 → 2（Loopie、LoopCoder-v2、SMELT、Nanbeige4.2）；推理算力可变 → 自适应且更深（Huginn 到 32–64）。LoopCoder-v2 的"三次以上回退"是 PLT 位置偏移的代价，不是循环的普适规律。
-3. **循环粒度在变细、位置向中段收敛**（相对深度约 0.5）；MoE 必须 layer-mode。
-4. **两种哲学**：把已训练模型的中段当 ODE 流（细分步长、保持终点）vs. 从头把循环训成不动点（STARS、Fixed-Point Reasoners、Attractor Models）。
-5. **训练稳定性从经验教训变成定理**（残差缩放 1/N、DeepLoop 指数 1/2、学习率可跨循环数迁移）。
-6. **推理成本被拆成延迟、KV 内存、量化三个子问题**，各有 2025–2026 年的方案（PLT、扩散式采样器、MELT、Looped Latent Attention 32×、LoopQ）。训练算力匹配 ≠ 推理成本匹配。
-7. **隐式循环与显式 CoT 互补而非替代**：LoopCoder-v2 超加、LOTUS 弥合差距；标准 GRPO 与循环模型错配（RLTT、LoopRPT）。
-8. **循环擅长"操作"知识，不擅长"存储"知识**——搭配检索、长上下文或 MoE 专家库。
-9. **应用从数学谜题扩展到 agent 与具身智能**（SWE-bench、工具调用、VLA）。
-10. **生产化已开始，工具链还没跟上。**
+1. **训练算力相同时循环可以胜出，主要是在 MoE 模型中。** 普通稠密模型往往小幅落后。
+2. **两次循环是常见选择，不是定律。** 更好的设计在三到五次时仍有收益。
+3. **算力受限时，循环中间的层。** 首尾各层分工专门，中间的层更容易复用。
+4. **给已训练的模型加循环有用，但要把算力算进去。** 计入算力后，收益会缩小甚至消失。
+5. **稳定训练的方法已经清楚得多。** 最基本的一条是把每次更新除以循环次数。
+6. **代价主要在推理。** 用浅层循环做投机解码是目前加速最大的办法。
+7. **循环和写出来的推理各有分工。** 一次循环不等于一步推理。
+8. **循环处理知识，但不会存下更多知识。** 适合与专家、检索或长上下文搭配。
+9. **任务是反复修正同一个答案时，循环可能最有效。** 例如三维重建。
+10. **安全性取决于循环次数。** 模型可能运行的每个深度都要测试。
 
-完整论证与出处见 [`survey/zh/survey_zh.md`](survey/zh/survey_zh.md)；被二次传播放大的五处说法与原文对照见综述附录 A。
+依据和出处见[综述](survey/zh/survey_zh.md)第 4 节，常见误读见附录 A。
 
 ## 参与
 

@@ -1,4 +1,4 @@
-"""Build the README files, reading guide, exports, and offline paper browser.
+"""Build the README files, introduction page, exports, and offline paper browser.
 
 Uses only the Python standard library. Edit data/site.json, data/papers.csv, or
 data/readme_zh.md, then run src/generator.py. Repeated builds produce identical files.
@@ -119,21 +119,12 @@ def site_url(url):
     return url
 
 
-def as_links(pairs):
-    return [{"label": label, "url": url} for label, url in pairs]
-
-
 def html_links(links):
     return "".join(f'<a href="{esc(site_url(l["url"]))}">{esc(l["label"])}<span aria-hidden="true"> ↗</span></a>' for l in links)
 
 
 def md_links(links):
     return " · ".join(f'[{l["label"]}]({l["url"]})' for l in links)
-
-
-def github_links(links):
-    """Point browser pages at the website, because GitHub shows the source of HTML files."""
-    return [{**l, "url": SITE_URL + l["url"] if l["url"].startswith("index.html") else l["url"]} for l in links]
 
 
 def when(p):
@@ -189,7 +180,7 @@ def document(title, body, page, scripts=""):
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="index.html">{MARK}{esc(CONFIG["brand"])}</a>
-<nav aria-label="Main navigation"><a href="index.html#library">Library</a><a href="guide.html">Reading guide</a><a href="{REPO_URL}">GitHub <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Main navigation"><a href="index.html#library">Library</a><a href="guide.html">Introduction</a><a href="{REPO_URL}">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 {body}
 <footer class="site-footer"><span>{esc(CONFIG["title"])}<br><small>Collection snapshot: {esc(CONFIG["snapshot"])} · <a href="LICENSE">CC BY 4.0</a></small></span><a href="#main">Back to top ↑</a></footer>
@@ -285,7 +276,7 @@ def build_readme(papers):
 </p>
 
 <p align="center">
-  <a href="{SITE_URL}"><b>Search the papers</b></a> · <a href="guide.md">Reading guide</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README_zh.md">Chinese guide</a>
+  <a href="{SITE_URL}"><b>Search the papers</b></a> · <a href="guide.md">Introduction</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README_zh.md">Chinese guide</a>
 </p>
 
 A **looped transformer** applies the same layers several times to the same tokens. Depth, and therefore computation, can grow without adding parameters, and some models let you choose the number of loops at inference. The idea is also called recurrent depth, a universal transformer, or recursive reasoning.
@@ -297,9 +288,10 @@ A **looped transformer** applies the same layers several times to the same token
 
 ## What's inside
 
+- **[Introduction](guide.md)**: the idea in ten minutes, with a small experiment you can run.
 - **[Paper browser]({SITE_URL})**: search {len(papers)} papers by title, author, or topic, and read the abstracts. There is also a [plain list](catalog.md).
 - **[Does looping win?](evidence.md)** {count_rows("evidence.md")} comparisons with standard transformers, with what each one holds equal.
-- **[Survey](survey/en/survey_en.md)**: how the field developed, ten takeaways, and open problems.
+- **[Survey](survey/en/survey_en.md)**: what the research shows so far, in ten takeaways, and what is still open.
 - **[Open models and tools](models.md)**: {count_rows("models.md")} releases, with loop counts and licenses.
 - **[Slides](slides/beamer/loop_transformer_slides.pdf)**: a ready-made talk.
 - **Data**: [CSV](data/papers.csv), [JSON](data/library.json), [BibTeX](data/papers.bib), and an [Atom feed]({SITE_URL}feed.xml) of new papers.
@@ -427,17 +419,56 @@ def build_sitemap():
     return f'<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'
 
 
+def inline(text):
+    """Render bold, italics, code, images, and links from Markdown."""
+    def link(m):
+        url = m[2].removeprefix(SITE_URL)
+        # Pages in this repository open on GitHub; pages of this website stay on it.
+        return f'<a href="{esc(site_url(url or "index.html"))}">{m[1]}</a>'
+    parts = re.split(r"(`[^`]+`)", text)
+    for n, part in enumerate(parts):
+        if part.startswith("`"):
+            parts[n] = f"<code>{esc(part[1:-1])}</code>"
+            continue
+        part = esc(part).replace("&#x27;", "'").replace("&quot;", '"')
+        part = re.sub(r"!\[([^]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1">', part)
+        part = re.sub(r"\[([^]]+)\]\(([^)]+)\)", link, part)
+        part = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", part)
+        parts[n] = re.sub(r"(?<![*\w])\*([^*]+)\*(?![*\w])", r"<em>\1</em>", part)
+    return "".join(parts)
+
+
+def render_markdown(source):
+    """Convert the Markdown used in guide.md: headings, paragraphs, lists, tables, and code blocks."""
+    out = []
+    for block in re.findall(r"```.*?```|(?:(?!```)[^\n]+\n?)+", source, re.S):
+        block = block.strip("\n")
+        lines = block.split("\n")
+        if block.startswith("```"):
+            out.append(f"<pre tabindex=\"0\"><code>{esc(chr(10).join(lines[1:-1]))}</code></pre>")
+        elif heading := re.match(r"(#{1,3}) (.+)", block):
+            level, text = len(heading[1]), heading[2]
+            out.append(f'<h{level} id="{slug(text)}">{inline(text)}</h{level}>')
+        elif lines[0].startswith("|"):
+            rows = [[inline(cell.strip()) for cell in line.strip("|").split("|")] for line in lines]
+            head = "".join(f'<th scope="col">{cell}</th>' for cell in rows[0])
+            body = "".join("<tr>" + "".join(f"<td>{cell}</td>" for cell in row) + "</tr>" for row in rows[2:])
+            out.append(f'<div class="table-wrap" tabindex="0"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+        elif marker := re.match(r"(- |\d+\. )", block):
+            tag = "ul" if marker[1] == "- " else "ol"
+            items = "".join(f"<li>{inline(re.sub(r'^(- |[0-9]+[.] )', '', line))}</li>" for line in lines)
+            out.append(f"<{tag}>{items}</{tag}>")
+        else:
+            out.append(f"<p>{inline(' '.join(lines))}</p>")
+    return "\n".join(out)
+
+
 def build_guide():
-    c = CONFIG
-    md = [f'# Reading guide: {c["brand"]}\n\n[Back to the collection](README.md)\n\n']
-    body = [f'<main id="main" class="guide"><p class="eyebrow">A practical reading route</p><h1>Start with the questions.</h1>'
-            f'<p class="lead">{esc(c["short"])}</p><ol class="guide-sections">']
-    for item in c["guide"]:
-        links = as_links(item["links"])
-        md.append(f'## {item["title"]}\n\n{item["text"]}\n\n{md_links(github_links(links))}\n\n')
-        body.append(f'<li id="{slug(item["title"])}"><h2>{esc(item["title"])}</h2><p>{esc(item["text"])}</p><div class="paper-links">{html_links(links)}</div></li>')
-    body.append('</ol><a class="primary-link" href="index.html#library">Explore the collection →</a></main>')
-    return "".join(md), document("Reading guide · " + c["brand"], "".join(body), "guide.html")
+    """guide.md is written by hand; this renders it for the website."""
+    source = (ROOT / "guide.md").read_text(encoding="utf-8")
+    body = render_markdown(source.replace("[Back to the overview](README.md)\n\n", ""))
+    title = source.split("\n", 1)[0].lstrip("# ")
+    return document(title, f'<main id="main" class="guide">\n{body}\n</main>', "guide.html")
 
 
 def build_index(papers):
@@ -455,7 +486,7 @@ def build_index(papers):
 </section>
 <figure class="overview"><picture><source media="(max-width: 540px)" srcset="assets/overview-mobile.svg"><img src="assets/overview.svg" width="1100" height="310" alt="{OVERVIEW_ALT}"></picture></figure>
 <section class="library" id="library" aria-labelledby="library-title">
-<aside class="topic-panel js-only"><p class="eyebrow">Browse by topic</p><div class="categories" role="group" aria-label="Research topics">{sidebar}</div><p class="sidebar-note">One collection, several ways in.<br><a href="guide.html">Find your reading route →</a></p></aside>
+<aside class="topic-panel js-only"><p class="eyebrow">Browse by topic</p><div class="categories" role="group" aria-label="Research topics">{sidebar}</div><p class="sidebar-note">One collection, several ways in.<br><a href="guide.html">Start with the introduction →</a></p></aside>
 <div class="library-main">
 <div class="section-heading"><div><p class="eyebrow">The collection</p><h2 id="library-title">Research library</h2></div><button id="share" class="text-button js-only" type="button">Copy filter link ↗</button></div>
 <div class="controls js-only">
@@ -485,11 +516,10 @@ def main():
     papers = load_papers()
     abstracts = json.loads((ROOT / "data/abstracts.json").read_text(encoding="utf-8"))
     validate(papers, abstracts)
-    guide_md, guide_html = build_guide()
     shown = {p["arxiv"]: plain_text(abstracts[p["arxiv"]]) for p in papers if p["arxiv"]}
     outputs = {
         "README.md": build_readme(papers), "catalog.md": build_catalog(papers), "README_zh.md": build_readme_zh(papers),
-        "index.html": build_index(papers), "guide.md": guide_md, "guide.html": guide_html,
+        "index.html": build_index(papers), "guide.html": build_guide(),
         "assets/overview.svg": overview(), "assets/overview-mobile.svg": mobile_overview(),
         # A script rather than JSON, because browsers block fetch() for pages opened from disk.
         "assets/abstracts.js": "window.LIBRARY_ABSTRACTS = " + json.dumps(shown, ensure_ascii=False, indent=0, sort_keys=True) + ";\n",

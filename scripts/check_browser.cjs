@@ -146,7 +146,9 @@ async function main() {
       await page.screenshot({path:path.join(output,config.repo+"-desktop-library.png")});
       await page.goto(origin+"/guide.html",{waitUntil:"networkidle"});
       assert.equal(await page.locator("h1").count(),1);
-      assert.equal(await page.locator(".guide-sections li").count(),5);
+      assert(await page.locator(".guide h2").count()>=6 && await page.locator(".guide pre").count()>=1 && await page.locator(".guide table").count()>=1,"Introduction did not render");
+      assert(await page.locator(".guide img").evaluate(n=>n.complete && n.naturalWidth>0),"Introduction image did not load");
+      for (const width of [320,390,1440]) { await page.setViewportSize({width,height:900}); assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Introduction overflows at "+width); }
       assert.equal(await page.evaluate(()=>/[\u3400-\u9fff]/.test(document.body.innerText)),false);
       assert.deepEqual(errors,[]);
       await context.close();

@@ -92,7 +92,7 @@ build() {  # lang out title subtitle files...
 
 build zh "$OUT/awesome_loop_transformer_report_zh.pdf" \
   "循环 Transformer 与循环深度：完整解读报告" \
-  "GPT-6 Astra 背后的 Loop 技术 · 五篇核心论文深度解读与趋势洞察（2018–2026）" \
+  "综述与五篇核心论文解读" \
   "$ROOT/survey/zh/survey_zh.md" \
   "$ROOT/reports/zh/01_universal_transformers.md" \
   "$ROOT/reports/zh/02_recurrent_depth_huginn.md" \
@@ -102,7 +102,7 @@ build zh "$OUT/awesome_loop_transformer_report_zh.pdf" \
 
 build en "$OUT/awesome_loop_transformer_report_en.pdf" \
   "Looped Transformers and Recurrent Depth: The Full Report" \
-  "The Loop technology behind GPT-6 Astra · five core papers in depth and trend insights (2018–2026)" \
+  "A survey, and detailed notes on five core papers" \
   "$ROOT/survey/en/survey_en.md" \
   "$ROOT/reports/en/01_universal_transformers.md" \
   "$ROOT/reports/en/02_recurrent_depth_huginn.md" \
@@ -111,13 +111,13 @@ build en "$OUT/awesome_loop_transformer_report_en.pdf" \
   "$ROOT/reports/en/05_loop_the_loopies.md"
 
 build zh "$ROOT/survey/zh/survey_zh.pdf" \
-  "循环 Transformer 与循环深度：从 Universal Transformer 到 GPT-6 Astra 的八年" \
-  "五篇核心论文速览 · 六十余篇相关文献图谱 · 十条趋势洞察" \
+  "循环 Transformer 与循环深度：综述" \
+  "复用层的 Transformer 如何工作、何时胜出、代价是什么" \
   "$ROOT/survey/zh/survey_zh.md"
 
 build en "$ROOT/survey/en/survey_en.pdf" \
-  "Looped Transformers and Recurrent Depth: Eight Years from Universal Transformers to GPT-6 Astra" \
-  "Five core papers · a map of sixty related works · ten trend insights" \
+  "Looped Transformers and Recurrent Depth: A Survey" \
+  "How transformers that reuse their layers work, when they win, and what they cost" \
   "$ROOT/survey/en/survey_en.md"
 
 rm -f "$pagebreak" "$ROOT"/scripts/_meta_*.md
