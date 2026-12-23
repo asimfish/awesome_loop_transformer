@@ -67,8 +67,9 @@ Changes to the browser also need `node scripts/check_browser.cjs`, which require
 ## For maintainers
 
 - `python3 src/catalog.py refresh` updates titles, authors, and abstracts from arXiv and lists papers whose comments mention a venue.
-- `python3 src/catalog.py discover --days 14` lists recent arXiv papers that are not in the catalog.
+- `python3 src/catalog.py discover --days 14` lists recent arXiv papers that nobody has reviewed.
+- `python3 src/catalog.py skip 2612.00001 --reason "Agent loops"` records an out-of-scope paper in [data/skipped.csv](data/skipped.csv) so it is not listed again.
 - `python3 src/catalog.py links` finds code links that no longer resolve.
-- For each collection update, move `snapshot` in [data/site.json](data/site.json) forward, rewrite its `update` section from the sources, and add an entry to the [changelog](CHANGELOG.md).
+- Move `snapshot` in [data/site.json](data/site.json) forward whenever you add papers. For a larger update, also rewrite the `update` section from the sources, set its `date`, and add an entry to the [changelog](CHANGELOG.md).
 
-The weekly maintenance workflow runs the last two commands and keeps the results in one open issue.
+The weekly maintenance workflow runs `discover` and `links` and keeps the results in one open issue.

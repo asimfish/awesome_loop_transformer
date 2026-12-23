@@ -5,8 +5,8 @@
 <a href="https://asimfish.github.io/awesome_loop_transformer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><img src="assets/logo.svg" alt="Awesome Loop Transformer" width="540"></picture></a>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-646-17675d)](README.md#catalog)
-[![Updated](https://img.shields.io/badge/updated-2026--12--22-17675d)](#最近更新)
+[![Papers](https://img.shields.io/badge/papers-647-17675d)](README.md#catalog)
+[![Updated](https://img.shields.io/badge/updated-2026--12--23-17675d)](#最近更新)
 [![Slides](https://img.shields.io/badge/slides-online-17675d)](https://asimfish.github.io/awesome_loop_transformer/slides/html/)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/asimfish/awesome_loop_transformer?style=social)](https://github.com/asimfish/awesome_loop_transformer/stargazers)
@@ -17,7 +17,7 @@
 
 # 循环 Transformer 中文导读
 
-论文列表（646 篇、13 个主题）以英文维护在 [README.md](README.md)，本文件是中文导读。
+论文列表（647 篇、13 个主题）以英文维护在 [README.md](README.md)，本文件是中文导读。
 
 这是一个围绕 **循环 Transformer（looped / recurrent-depth / weight-tied transformer）** 及其周边潜在推理工作的资料库，覆盖 2018 年的 Universal Transformer 到 2026 年在算力匹配下首次战胜普通 MoE 的循环模型——也就是 The Information 报道中 GPT-6 Astra 所用的 "recurrent depth" 技术路线。
 

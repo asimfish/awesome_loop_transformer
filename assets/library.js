@@ -62,7 +62,7 @@
       (!$("year").value || p.year === Number($("year").value)) &&
       (!$("kind").value || p.kind === $("kind").value) &&
       (!$("core").checked || p.core) &&
-      (!$("recent").checked || p.added === data.snapshot) &&
+      (!$("recent").checked || p.added >= data.recentSince) &&
       (!$("code").checked || p.links.some(l => l.label === "Code")) &&
       (!$("saved").checked || saved.has(p.id)) &&
       terms.every(term => searchable.get(p.id).includes(term))

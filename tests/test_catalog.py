@@ -75,6 +75,32 @@ class CatalogTests(unittest.TestCase):
                 catalog.main(["add", "2612.00001", "--category", "Nonsense"])
         self.assertIn("Unknown category", str(caught.exception))
 
+    def test_skipped_papers_are_not_reported_or_added(self):
+        meta = catalog.parse_feed(FEED)
+        with tempfile.TemporaryDirectory() as folder:
+            skipped = Path(folder) / "skipped.csv"
+            catalog.save_rows([], skipped, catalog.SKIPPED_FIELDS)
+            with mock.patch.object(catalog, "SKIPPED_PATH", skipped), mock.patch.object(catalog, "query", return_value=meta):
+                def run(*args):
+                    out = io.StringIO()
+                    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+                        catalog.main(args)
+                    return out.getvalue()
+
+                self.assertIn("2612.00001", run("discover"))
+                run("skip", "2612.00001", "--reason", "Agent loops")
+                self.assertEqual(run("discover"), "")
+                with self.assertRaises(SystemExit) as caught:
+                    run("add", "2612.00001", "--category", "Surveys")
+                self.assertIn("Agent loops", str(caught.exception))
+
+    def test_skipped_list_does_not_overlap_the_catalog(self):
+        skipped = catalog.load_rows(catalog.SKIPPED_PATH)
+        ids = [row["arxiv"] for row in skipped]
+        self.assertEqual(len(set(ids)), len(ids))
+        self.assertEqual(set(ids) & {row["arxiv"] for row in catalog.load_rows()}, set())
+        self.assertTrue(all(row["reason"] for row in skipped))
+
     def test_link_errors_are_confirmed_with_get(self):
         def fake_open(request, timeout):
             calls.append(request.get_method())

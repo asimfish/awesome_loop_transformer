@@ -4,7 +4,7 @@ Uses only the Python standard library. Edit data/site.json, data/papers.csv, or
 data/readme_zh.md, then run src/generator.py. Repeated builds produce identical files.
 """
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 import csv
 import html
@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
 REPO_URL = "https://github.com/asimfish/" + CONFIG["repo"]
 SITE_URL = "https://asimfish.github.io/" + CONFIG["repo"] + "/"
+RECENT_SINCE = (date.fromisoformat(CONFIG["snapshot"]) - timedelta(days=30)).isoformat()
 AREA = {topic["name"]: topic["area"] for topic in CONFIG["topics"]}
 CJK = re.compile(r"[\u3400-\u9fff]")
 CORE_NOTES = {
@@ -294,7 +295,7 @@ The browser also works offline: clone the repository and open `index.html`.
 
 ## What's new
 
-**{c["snapshot"]}.** {c["update"]["summary"]}
+**{c["update"]["date"]}.** {c["update"]["summary"]}
 
 ''']
     for item in c["update"]["items"]:
@@ -336,7 +337,7 @@ Start with these five, in order.
 
 The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints, and reported results have not been reproduced here.
 
-Related lists with a different focus: {" · ".join(f"[{label}]({url})" for label, url in c["related_lists"])}. Their public reference lists were used to check coverage for the {c["snapshot"]} update.
+Related lists with a different focus: {" · ".join(f"[{label}]({url})" for label, url in c["related_lists"])}. Their public reference lists were used to check coverage for the {c["update"]["date"]} update.
 
 ## Contributing
 
@@ -454,7 +455,7 @@ def build_index(papers):
 <div class="controls js-only">
 <label class="search-label" for="search">Search the collection</label><div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search titles, authors, topics…" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></div>
 <div class="filter-row"><label>Year<select id="year"><option value="">All years</option>{years}</select></label><label>Resource<select id="kind"><option value="">All resources</option>{kinds}</select></label><label>Sort<select id="sort"><option value="recommended">Reading order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
-<div class="toggle-row"><label><input type="checkbox" id="core"> Core readings <span>{sum(p["core"] for p in papers)}</span></label><label><input type="checkbox" id="recent"> New in this update <span>{sum(p["added"] == c["snapshot"] for p in papers)}</span></label><label><input type="checkbox" id="code"> With code</label><label><input type="checkbox" id="saved"> Saved <span id="saved-count">0</span></label><button id="reset" type="button" class="text-button">Reset filters</button></div>
+<div class="toggle-row"><label><input type="checkbox" id="core"> Core readings <span>{sum(p["core"] for p in papers)}</span></label><label><input type="checkbox" id="recent"> Recently added <span>{sum(p["added"] >= RECENT_SINCE for p in papers)}</span></label><label><input type="checkbox" id="code"> With code</label><label><input type="checkbox" id="saved"> Saved <span id="saved-count">0</span></label><button id="reset" type="button" class="text-button">Reset filters</button></div>
 </div>
 <div class="results-bar"><p id="result-count" role="status" aria-live="polite">{total} references</p><p id="active-topic">All topics</p></div>
 <noscript><p>All references are listed below. Enable JavaScript for search, filters, abstracts, and saved readings.</p></noscript>
@@ -468,7 +469,7 @@ def build_index(papers):
 <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
 <dialog id="share-dialog"><form method="dialog"><h2>Share this view</h2><p>Copy this link to keep your search and filters.</p><label for="share-url">Filter link</label><input id="share-url" readonly><button type="submit" class="primary-link">Done</button></form></dialog>'''
     keys = ("id", "title", "year", "venue", "authors", "published", "added", "links", "core", "categories", "tags", "summary", "kind")
-    payload = json.dumps({"repo": c["repo"], "snapshot": c["snapshot"], "papers": [{k: p[k] for k in keys} for p in papers]}, ensure_ascii=False).replace("<", "\\u003c")
+    payload = json.dumps({"repo": c["repo"], "recentSince": RECENT_SINCE, "papers": [{k: p[k] for k in keys} for p in papers]}, ensure_ascii=False).replace("<", "\\u003c")
     scripts = f'<script type="application/json" id="catalog">{payload}</script><script src="assets/library.js" defer></script>'
     return document(c["title"], body, "", scripts)
 
