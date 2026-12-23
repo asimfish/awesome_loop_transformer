@@ -1,7 +1,6 @@
 /* Browser verification with Playwright. Artifacts go to a temporary folder.
  * Usage: PLAYWRIGHT_MODULE=/path/to/playwright CHROME_BIN=/path/to/chrome node scripts/check_browser.cjs
  * Without overrides, uses a locally installed playwright package and its Chromium.
- * --virtual accepts an in-memory map of repository files on stdin for draft QA.
  */
 "use strict";
 const fs = require("node:fs");
@@ -12,12 +11,9 @@ const assert = require("node:assert/strict");
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 
 async function main() {
-  const virtual = process.argv.includes("--virtual");
-  const overlay = virtual ? JSON.parse(fs.readFileSync(0, "utf8")) : null;
-  const root = virtual ? process.cwd() : path.resolve(__dirname, "..");
-  const repos = virtual ? ["awesome_loop_transformer", "awesome_rsi"] : [""];
+  const root = path.resolve(__dirname, "..");
   const output = fs.mkdtempSync(path.join(os.tmpdir(), "awesome-library-qa-"));
-  const get = relative => overlay && Object.hasOwn(overlay, relative) ? Buffer.from(overlay[relative]) : fs.readFileSync(path.join(root, relative));
+  const get = relative => fs.readFileSync(path.join(root, relative));
   const server = http.createServer((req, res) => {
     let relative;
     try {
@@ -36,11 +32,10 @@ async function main() {
   const reports = [];
   try {
     browser = await chromium.launch({headless:true, ...(process.env.CHROME_BIN ? {executablePath:process.env.CHROME_BIN} : {})});
-    for (const repo of repos) {
-      const prefix = repo ? repo + "/" : "";
-      const config = JSON.parse(get(prefix + "data/site.json"));
-      const papers = JSON.parse(get(prefix + "data/library.json"));
-      const base = origin + "/" + prefix + "index.html";
+    {
+      const config = JSON.parse(get("data/site.json"));
+      const papers = JSON.parse(get("data/library.json"));
+      const base = origin + "/index.html";
       const context = await browser.newContext({viewport:{width:1440,height:1000}, reducedMotion:"reduce"});
       await context.route("**/*", route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
       const page = await context.newPage();
@@ -50,7 +45,7 @@ async function main() {
       await page.waitForSelector("body.enhanced");
       const visible = () => page.locator(".paper:not([hidden])");
       const reset = async () => { await page.locator("#reset").click(); };
-      const search = config.repo === "awesome_loop_transformer" ? "2502.05171" : "WikiSkill";
+      const search = "2502.05171";
       const waitResult = async expected => {
         await page.waitForFunction(n => document.querySelectorAll(".paper:not([hidden])").length === n, expected);
       };
@@ -81,11 +76,20 @@ async function main() {
       const codeIds = await visible().evaluateAll(nodes=>nodes.map(n=>n.id));
       assert(codeIds.length>0 && codeIds.every(id=>papers.find(p=>p.id===id).links.some(l=>l.label==="Code")));
       await reset();
-      if (config.repo === "awesome_rsi") {
-        await page.locator("#kind").selectOption("Tool");
-        assert.equal(await visible().count(),2);
-        await reset();
-      }
+      await page.locator("#recent").check();
+      const recentIds = await visible().evaluateAll(nodes=>nodes.map(n=>n.id));
+      assert(recentIds.length>0 && recentIds.every(id=>papers.find(p=>p.id===id).added===config.snapshot));
+      await reset();
+      await page.locator("#sort").selectOption("newest");
+      const dates = await visible().evaluateAll(nodes=>nodes.map(n=>n.id)).then(ids=>ids.map(id=>papers.find(p=>p.id===id).published));
+      assert.deepEqual(dates, [...dates].sort().reverse());
+      await reset();
+      assert.equal(await page.evaluate(()=>typeof window.LIBRARY_ABSTRACTS), "undefined", "Abstracts should load only on request");
+      const abstract = visible().first().locator("details.abstract");
+      await abstract.locator("summary").click();
+      await page.waitForFunction(()=>document.querySelector(".paper:not([hidden]) details.abstract p").textContent.length>200);
+      await page.screenshot({path:path.join(output, config.repo+"-abstract.png")});
+      await abstract.locator("summary").click();
       await page.locator("#sort").selectOption("title");
       const titles = await visible().locator("h3").allTextContents();
       assert.deepEqual(titles, [...titles].sort((a,b)=>a.localeCompare(b,"en")));
@@ -136,7 +140,7 @@ async function main() {
       await page.setViewportSize({width:1440,height:1000});
       await page.locator("#library-title").scrollIntoViewIfNeeded();
       await page.screenshot({path:path.join(output,config.repo+"-desktop-library.png")});
-      await page.goto(origin+"/"+prefix+"guide.html",{waitUntil:"networkidle"});
+      await page.goto(origin+"/guide.html",{waitUntil:"networkidle"});
       assert.equal(await page.locator("h1").count(),1);
       assert.equal(await page.locator(".guide-sections li").count(),5);
       assert.equal(await page.evaluate(()=>/[\u3400-\u9fff]/.test(document.body.innerText)),false);
@@ -159,7 +163,7 @@ async function main() {
       assert.equal(await fallback.locator(".paper").count(),papers.length);
       assert.equal(await fallback.locator("#search").isVisible(),false);
       await noJS.close();
-      reports.push({repo:config.repo,entries:papers.length,status:"passed",checks:["search","empty state","category/year/resource/code filters","sorting","pagination","saved state and focus","URL restoration","clipboard fallback","keyboard shortcuts","320/390/768/1440px overflow","images","reading guide","blocked storage","no-JavaScript fallback","no page errors"]});
+      reports.push({repo:config.repo,entries:papers.length,status:"passed",checks:["search","empty state","category/year/recent/code filters","abstracts load on request","sorting","pagination","saved state and focus","URL restoration","clipboard fallback","keyboard shortcuts","320/390/768/1440px overflow","images","reading guide","blocked storage","no-JavaScript fallback","no page errors"]});
       console.log("PASS "+config.repo);
     }
     fs.writeFileSync(path.join(output,"report.json"),JSON.stringify(reports,null,2));

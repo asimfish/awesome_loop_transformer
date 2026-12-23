@@ -6,7 +6,7 @@
 | arXiv | [2502.05171](https://arxiv.org/abs/2502.05171) (Feb 2025) |
 | Authors | Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein (ELLIS Tübingen / MPI-IS / U. Maryland / LLNL) |
 | Model / code | [huginn-0125](https://huggingface.co/tomg-group-umd/huginn-0125) · [recurrent-pretraining](https://github.com/seal-rg/recurrent-pretraining) |
-| In this repo | Original `papers/original/2502.05171.pdf` · Chinese `papers/zh/2502.05171.zh.pdf` |
+| In this repo | Original [arXiv PDF](https://arxiv.org/pdf/2502.05171) · Chinese `papers/zh/2502.05171.zh.pdf` |
 
 ## At a glance
 

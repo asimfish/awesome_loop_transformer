@@ -1,54 +1,73 @@
 # Contributing
 
-Contributions should help readers find, understand, and compare relevant research.
+Contributions should help readers find, understand, and compare research on looped transformers. You can [open an issue](https://github.com/asimfish/awesome_loop_transformer/issues/new/choose) without touching any code, or send a pull request as described below. Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
 
-## Add or correct a reference
+## What belongs here
 
-1. Edit [data/papers.csv](data/papers.csv); keep titles, authors, and source links accurate.
-2. Select the closest existing topic. Use a short English summary that describes the method and its scope.
-3. Include the original paper or project link. Add code and a local original-language PDF when available.
-4. Preserve existing IDs. Distinguish publication years from first-preprint dates.
-5. Support quantitative claims with the original source and its evaluation conditions.
+- Models that repeat layers with shared weights in depth, including universal, recurrent-depth, and recursive transformers.
+- Compact recursive reasoners such as HRM and TRM.
+- Methods for training, retrofitting, serving, or analyzing these models, and their applications.
+- Latent chain-of-thought work only when it compares with or builds on looping.
 
-Add new arXiv references to `CURATED` (and non-arXiv references to `MANUAL`) in `src/fetch_metadata.py` as well, so refreshing arXiv metadata preserves them. Run `python3 src/fetch_metadata.py` only when intentionally updating source metadata.
+Closed-loop control, agent loops, and recursion over prompts are out of scope, even when the title says "loop".
 
-The CSV retains the original fine-grained categories, separated by semicolons. Their six broader browsing areas are mapped in `scripts/build_site.py`. The `core` note identifies the five introductory readings.
+## Add a paper
 
-## Keep the public entry pages in English
-
-Use English for README text, reading guides, interface labels, catalog summaries, alt text, and new diagrams. Keep archival research materials separate from the entry pages. Do not link readers to a translated document under an English-resource label.
-
-## Rebuild
+You need Python 3.10 or later and no other packages.
 
 ```bash
+python3 src/catalog.py add 2502.05171 \
+  --category "Scaled Pretraining" \
+  --code https://github.com/seal-rg/recurrent-pretraining
 python3 src/generator.py
 ```
 
-The build uses only the Python standard library. It validates IDs, categories, English catalog text, and local source links before producing the README and browser.
+The first command fetches the title, authors, date, and abstract from arXiv. The second rebuilds the README, browser, and exports. Commit all changed files.
 
-- Edit `data/site.json` for the introduction, topic descriptions, and reading guide.
-- Edit `assets/library.css` and `assets/library.js` for the browser.
-- Edit `scripts/build_site.py` for generated page markup and overview diagrams.
-- Edit `scripts/build_english_figures.py` for the English report diagrams.
+- Choose a topic from `topics` in [data/site.json](data/site.json). Repeat `--category` for secondary topics, with the primary topic first.
+- Add `--venue ICLR --year 2027` for accepted papers. Use the main conference name, or a form such as `ICLR Workshop` or `EMNLP Findings`.
+- Link only to code or models released by the authors.
+- `--note` is optional: one factual sentence about the method and its scope, in English.
+- For papers hosted outside arXiv, add a row to [data/papers.csv](data/papers.csv) by hand and leave the `arxiv` column empty.
 
-Do not hand-edit generated README, HTML, or `data/library.json` files.
+`added` must not be later than `snapshot` in [data/site.json](data/site.json); move the snapshot forward when needed.
 
-## Review before submitting
+## Correct a paper
 
-- Rebuild twice and confirm that the second build produces no further changes.
-- Open `index.html` directly and test search, topic/year filters, sorting, saving, and reset.
-- Check both desktop and mobile widths and keyboard navigation.
-- Test a query with no matches and unavailable browser storage.
-- Confirm that local links resolve and diagrams have readable English labels.
-- Use the original collection date unless a new literature search was actually performed.
+Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support corrections with a link to the source, and state the conditions for any numbers you quote.
 
-The browser has no external scripts, fonts, or runtime dependencies. Saved readings stay in the current browser; they are not included in shared links.
+## Which file to edit
 
-## Automated checks
+| To change | Edit |
+| --- | --- |
+| Papers | [data/papers.csv](data/papers.csv) |
+| Introduction, topics, latest update, reading guide | [data/site.json](data/site.json) |
+| Chinese guide | [data/readme_zh.md](data/readme_zh.md) |
+| Models and tools | [models.md](models.md) |
+| Browser style and behavior | [assets/library.css](assets/library.css), [assets/library.js](assets/library.js) |
+| Page structure and overview diagram | [scripts/build_site.py](scripts/build_site.py) |
+| Logo | `assets/logo.svg`, `assets/logo-dark.svg`, `assets/favicon.svg`, and `MARK` in [scripts/build_site.py](scripts/build_site.py) |
+| Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
+| English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
+
+Do not edit these generated files by hand: `README.md`, `README_zh.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`.
+
+Keep the English pages in English, and label links to Chinese material as such.
+
+## Check your change
 
 ```bash
+python3 -m unittest discover tests
 python3 scripts/check_library.py
-node scripts/check_browser.cjs
 ```
 
-The browser check requires Playwright and Chromium. Set `PLAYWRIGHT_MODULE` to an existing Playwright module and `CHROME_BIN` to an installed Chrome executable if needed. It checks desktop and mobile layouts, filters, persistence, keyboard focus, storage failures, and the no-JavaScript fallback. Screenshots and its report are written to a temporary directory.
+Changes to the browser also need `node scripts/check_browser.cjs`, which requires Playwright and Chromium. Set `PLAYWRIGHT_MODULE` or `CHROME_BIN` to use existing installations. Pull requests run all of these checks and confirm that the generated files are up to date.
+
+## For maintainers
+
+- `python3 src/catalog.py refresh` updates titles, authors, and abstracts from arXiv and lists papers whose comments mention a venue.
+- `python3 src/catalog.py discover --days 14` lists recent arXiv papers that are not in the catalog.
+- `python3 src/catalog.py links` finds code links that no longer resolve.
+- For each collection update, move `snapshot` in [data/site.json](data/site.json) forward, rewrite its `update` section from the sources, and add an entry to the [changelog](CHANGELOG.md).
+
+The weekly maintenance workflow runs the last two commands and keeps the results in one open issue.

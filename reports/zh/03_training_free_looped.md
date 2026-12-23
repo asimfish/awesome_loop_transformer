@@ -5,7 +5,7 @@
 | 论文 | Training-Free Looped Transformers |
 | arXiv | [2605.23872](https://arxiv.org/abs/2605.23872)（2026-05） |
 | 作者 | Lizhang Chen\*、Jonathan Li\*、Chen Liang、Ni Lao、Qiang Liu（德州大学奥斯汀分校） |
-| 本仓库 | 原文 `papers/original/2605.23872.pdf` · 中译 `papers/zh/2605.23872.zh.pdf` |
+| 本仓库 | 原文 [arXiv PDF](https://arxiv.org/pdf/2605.23872) · 中译 `papers/zh/2605.23872.zh.pdf` |
 
 ## 读前速览
 

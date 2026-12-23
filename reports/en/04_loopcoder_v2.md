@@ -6,7 +6,7 @@
 | arXiv | [2606.18023](https://arxiv.org/abs/2606.18023) (Jun 2026) |
 | Authors | Jian Yang, Shawn Guo, Wei Zhang, Tianyu Zheng, Yaxin Du, Haau-Sing Li, Jiajun Wu, Yue Song, Yan Xing, Qingsong Cai, Zelong Huang, Chuan Hao, Ran Tao, Xianglong Liu, Wayne Xin Zhao, Mingjie Tang, Weifeng Lv, Ming Zhou, Bryan Dai (Beihang U. / IQuest Research / Langboat / Renmin U.) |
 | Model | [Multilingual-Multimodal-NLP/LoopCoder-V2](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) |
-| In this repo | Original `papers/original/2606.18023.pdf` · Chinese `papers/zh/2606.18023.zh.pdf` |
+| In this repo | Original [arXiv PDF](https://arxiv.org/pdf/2606.18023) · Chinese `papers/zh/2606.18023.zh.pdf` |
 
 ## At a glance
 

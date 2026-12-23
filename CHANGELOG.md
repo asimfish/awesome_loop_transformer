@@ -1,0 +1,42 @@
+# Changelog
+
+Notable changes to the collection, newest first. Dates are collection snapshots.
+
+## 2026-12-22
+
+### Papers
+
+- Added 312 papers: 175 first posted since November 6 and 137 earlier papers that the collection had missed. The catalog now has 646 entries.
+- Updated 10 titles that changed on arXiv and 12 venues for papers accepted since they were listed.
+- Added code links for 71 existing entries, each checked against the repository's own README or the paper's abstract, and removed four links that no longer resolve.
+
+### Reading and search
+
+- The paper browser now shows abstracts, sorts by posting date, and can filter to papers added in the latest update.
+- New logo, browser icon, and social card: three layers whose output feeds back to the input.
+- The README opens with a short definition and routes for different readers, summarizes recent developments with sources, and lists each paper once under one of 13 topics.
+- Added a BibTeX export and expanded the [model directory](models.md) from 9 to 23 entries, including serving and training tools.
+- The Chinese guide is generated with the rest of the site, so its counts stay current.
+
+### Maintenance
+
+- `data/papers.csv` is now the only place to edit papers. `src/catalog.py` replaces `src/fetch_metadata.py` and its duplicate list, and can add papers, refresh metadata, find new papers, and check links.
+- Pull requests run unit tests, a reproducible-build check, link and anchor checks, and browser tests. A weekly workflow reports new arXiv matches and missing links in one issue.
+- Removed the five original paper PDFs, which arXiv's default license does not let this repository redistribute, and corrected `LICENSE`. Links now go to arXiv.
+- Added issue forms, a pull request template, a code of conduct, and citation metadata.
+
+The survey, report PDFs, and slides still reflect the November 6 snapshot.
+
+## 2026-11-06
+
+- Added 211 papers: 167 first posted from September to November and 44 earlier papers.
+- Updated the survey (section 10), report PDFs, and slides.
+- Redesigned the README and introduced the searchable English library.
+
+## 2026-09-08
+
+- Added at-a-glance boxes, diagrams, and glossaries to the core paper notes, plus timed reading routes.
+
+## 2026-09-06
+
+- First release: 122 papers, notes on five core papers in English and Chinese, a survey, and slides.

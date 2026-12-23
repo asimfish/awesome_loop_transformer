@@ -1,0 +1,23 @@
+name: Report a mistake
+description: Wrong title, venue, topic, link, or claim
+title: "[correction] "
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: A paper title, file name, or page link.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link that supports the correction.

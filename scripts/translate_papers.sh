@@ -15,7 +15,7 @@ ST_HOME="${SUPER_TRANSLATE_HOME:-/tmp/skills/super_translate}"
 PY="$ST_HOME/.venv/bin/python"
 IN_DIR="$ROOT/papers/original"
 OUT_DIR="$ROOT/papers/zh"
-mkdir -p "$OUT_DIR"
+mkdir -p "$IN_DIR" "$OUT_DIR"
 
 if [ ! -x "$PY" ]; then
   echo "SuperTranslate venv not found at $PY. Run 'uv sync' inside $ST_HOME first." >&2
@@ -37,6 +37,11 @@ for id in "${IDS[@]}"; do
   out="$OUT_DIR/$id.zh.pdf"
   cache="$OUT_DIR/$id.zh.translation-cache.jsonl"
   report="$OUT_DIR/$id.zh.inspect.json"
+  if [ ! -s "$in" ]; then
+    echo "=== download $id from arXiv"
+    curl -fsSL --retry 3 -o "$in.part" "https://arxiv.org/pdf/$id"
+    mv "$in.part" "$in"
+  fi
   echo "=== [$(date +%H:%M:%S)] translate $id"
   "$PY" -m pdf_zh_translator translate "$in" "$out" \
     --api-mode deepseek \

@@ -16,3 +16,5 @@
 scripts/_meta_*.md
 scripts/_pagebreak.md
 __pycache__/
+# arXiv PDFs downloaded by scripts/translate_papers.sh; not ours to redistribute
+papers/original/

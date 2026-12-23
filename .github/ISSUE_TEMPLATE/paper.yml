@@ -1,0 +1,52 @@
+name: Suggest a paper or model
+description: Point us to work that is missing from the collection
+title: "[paper] "
+labels: [paper]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: An arXiv, publisher, or model page.
+      placeholder: https://arxiv.org/abs/2502.05171
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Primary topic
+      options:
+        - "Foundations & Precursors"
+        - "Theory: Expressivity, ICL & Length Generalization"
+        - "Scaled Pretraining"
+        - "Tiny Recursive Reasoners"
+        - "Stability & Training Theory"
+        - "Retrofitting & Training-Free"
+        - "Post-Training & RL for Looped Models"
+        - "Efficiency: Latency, KV Cache & Quantization"
+        - "Adaptive Computation & Halting"
+        - "Interpretability & Latent Dynamics"
+        - "Applications & Cross-Modal"
+        - "Surveys"
+        - "Related: Latent Reasoning Beyond Looping"
+        - Open model or tool
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Why it fits
+      description: One or two sentences. Which layers or steps repeat, and do they share weights?
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code or model link
+      description: The authors' own release only.
+  - type: input
+    id: venue
+    attributes:
+      label: Accepted venue
+      placeholder: ICLR 2027

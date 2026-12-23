@@ -26,6 +26,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Papers under papers/original/ are redistributed from arXiv under their authors'
-licenses (arXiv non-exclusive license or CC BY 4.0, as indicated on each paper's arXiv page).
-Chinese translations under papers/zh/ are derivative works of those papers provided for study.
+The licenses above do not cover third-party material:
+
+- Paper titles, authors, and abstracts in data/ come from arXiv, which provides
+  its descriptive metadata under CC0 1.0.
+- papers/src/ (extracted paper text) and papers/zh/ (Chinese translations) are
+  derived from papers that belong to their authors. They are included for study;
+  this repository grants no license to reuse or redistribute them.
+- The original papers are available from arXiv under the license shown on each
+  paper's arXiv page.
