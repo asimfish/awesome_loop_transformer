@@ -1,0 +1,6 @@
+arxiv,title,reason
+2612.19642,Keep in mind: Can LLMs imagine object relations without speaking?,Spatial reasoning benchmark; looped transformers are only among the 15 models tested
+2612.35476,When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space,Alignment attacks on standard models; looped transformers appear only in a closing experiment
+2612.35771,From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer,Diffusion theory primer; mentions looped diffusion transformers only in passing
+2612.36244,Post-Training Loops Do Work in Hybrid LLMs,Duplicate arXiv submission of 2612.35102
+2612.36551,Unifying Latent Denoiser with Decoder Makes Robust Image Generation,Diffusion denoiser with a shared decoder; not a looped transformer

@@ -182,6 +182,32 @@
     "kind": "Paper"
   },
   {
+    "id": "loop-2612.36998",
+    "title": "Looping Can Improve LLM Self-Assessment",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi",
+    "published": "2026-12-22",
+    "added": "2026-12-23",
+    "arxiv": "2612.36998",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.36998"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Interpretability & Latent Dynamics"
+    ],
+    "summary": "",
+    "kind": "Paper"
+  },
+  {
     "id": "loop-2612.35519",
     "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
     "year": 2026,

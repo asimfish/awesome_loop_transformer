@@ -5,7 +5,8 @@ the arXiv API; categories, venues, code links, and notes are curated by hand.
 
     python3 src/catalog.py add 2502.05171 --category "Scaled Pretraining" --code https://...
     python3 src/catalog.py refresh          # update titles, authors, and abstracts from arXiv
-    python3 src/catalog.py discover --days 14   # list recent papers that are not in the catalog
+    python3 src/catalog.py discover --days 14   # list recent papers that nobody has reviewed
+    python3 src/catalog.py skip 2612.00001 --reason "Agent loops"   # stop discover from listing a paper
     python3 src/catalog.py links            # find code and project links that no longer resolve
 
 Run `python3 src/generator.py` after any change to the catalog.
@@ -27,8 +28,10 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data/papers.csv"
 ABSTRACTS_PATH = ROOT / "data/abstracts.json"
+SKIPPED_PATH = ROOT / "data/skipped.csv"
 FIELDS = ["category", "title", "publisher", "year", "type", "link", "authors", "code",
           "arxiv", "published", "note", "added"]
+SKIPPED_FIELDS = ["arxiv", "title", "reason"]
 API = "https://export.arxiv.org/api/query?"
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV = "{http://arxiv.org/schemas/atom}"
@@ -53,9 +56,9 @@ def load_rows(path=CSV_PATH):
         return list(csv.DictReader(stream))
 
 
-def save_rows(rows, path=CSV_PATH):
+def save_rows(rows, path=CSV_PATH, fields=FIELDS):
     with path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, FIELDS)
+        writer = csv.DictWriter(stream, fields)
         writer.writeheader()
         writer.writerows(rows)
 
@@ -130,20 +133,25 @@ def make_row(arxiv_id, meta, categories, venue="arXiv", year=None, code="", note
     }
 
 
+def new_paper(arxiv_id):
+    """Fetch a paper that is in neither the catalog nor the skipped list."""
+    if any(row["arxiv"] == arxiv_id for row in load_rows()):
+        sys.exit(arxiv_id + " is already in the catalog.")
+    for row in load_rows(SKIPPED_PATH):
+        if row["arxiv"] == arxiv_id:
+            sys.exit(f'{arxiv_id} was skipped: {row["reason"]}\n'
+                     "To reconsider it, remove its row from data/skipped.csv first.")
+    meta = fetch([arxiv_id]).get(arxiv_id)
+    return meta or sys.exit("arXiv returned no metadata for " + arxiv_id)
+
+
 def command_add(args):
-    if not ARXIV_ID.fullmatch(args.arxiv):
-        sys.exit("Expected a version-free arXiv ID such as 2502.05171. "
-                 "Add papers hosted elsewhere directly to data/papers.csv.")
     known = topics()
     unknown = [name for name in args.category if name not in known]
     if unknown:
         sys.exit("Unknown category: " + ", ".join(unknown) + "\nChoose from:\n  " + "\n  ".join(known))
+    meta = new_paper(args.arxiv)
     rows = load_rows()
-    if any(row["arxiv"] == args.arxiv for row in rows):
-        sys.exit(args.arxiv + " is already in the catalog.")
-    meta = fetch([args.arxiv]).get(args.arxiv)
-    if not meta:
-        sys.exit("arXiv returned no metadata for " + args.arxiv)
     rows.append(make_row(args.arxiv, meta, args.category, args.venue, args.year, args.code, args.note))
     abstracts = load_abstracts()
     abstracts[args.arxiv] = meta["abstract"]
@@ -153,6 +161,14 @@ def command_add(args):
     if args.venue == "arXiv" and venue_hint(meta["comment"]):
         print("The arXiv comment may name a venue: " + meta["comment"])
     print("Next: python3 src/generator.py")
+
+
+def command_skip(args):
+    meta = new_paper(args.arxiv)
+    rows = load_rows(SKIPPED_PATH)
+    rows.append({"arxiv": args.arxiv, "title": meta["title"], "reason": args.reason})
+    save_rows(sorted(rows, key=lambda row: row["arxiv"]), SKIPPED_PATH, SKIPPED_FIELDS)
+    print("Skipped: " + meta["title"])
 
 
 def apply_refresh(rows, abstracts, papers):
@@ -196,7 +212,7 @@ def command_discover(args):
     since = date.today() - timedelta(days=args.days)
     window = f'submittedDate:[{since:%Y%m%d}0000 TO {date.today():%Y%m%d}2359]'
     phrases = " OR ".join(f'abs:"{phrase}"' for phrase in PHRASES)
-    known = {row["arxiv"] for row in load_rows()}
+    known = {row["arxiv"] for row in load_rows() + load_rows(SKIPPED_PATH)}
     found, start, size = {}, 0, 200
     while True:
         page = query({"search_query": f"({phrases}) AND {window}", "start": start,
@@ -209,7 +225,7 @@ def command_discover(args):
     fresh = {key: meta for key, meta in found.items() if key not in known}
     for key in sorted(fresh, key=lambda k: (fresh[k]["published"], k), reverse=True):
         print(markdown_candidate(key, fresh[key]))
-    print(f"{len(found)} matches since {since}; {len(fresh)} not in the catalog.", file=sys.stderr)
+    print(f"{len(found)} matches since {since}; {len(fresh)} not yet reviewed.", file=sys.stderr)
 
 
 def link_status(url):
@@ -248,21 +264,32 @@ def command_links(args):
     print(f"{len(urls)} links checked; {len(dead)} missing, {len(unclear)} unverified.", file=sys.stderr)
 
 
+def arxiv_id(text):
+    if not ARXIV_ID.fullmatch(text):
+        raise argparse.ArgumentTypeError("expected a version-free arXiv ID such as 2502.05171; "
+                                         "add papers hosted elsewhere directly to data/papers.csv")
+    return text
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
     add = commands.add_parser("add", help="add an arXiv paper")
-    add.add_argument("arxiv", help="version-free arXiv ID")
+    add.add_argument("arxiv", type=arxiv_id, help="version-free arXiv ID")
     add.add_argument("--category", action="append", required=True, help="repeat for secondary topics; put the primary topic first")
     add.add_argument("--venue", default="arXiv")
     add.add_argument("--year", type=int, help="venue year; defaults to the first-preprint year")
     add.add_argument("--code", default="")
     add.add_argument("--note", default="", help="one factual sentence about the method")
     add.set_defaults(run=command_add)
+    skip = commands.add_parser("skip", help="record a paper that does not belong in the catalog")
+    skip.add_argument("arxiv", type=arxiv_id, help="version-free arXiv ID")
+    skip.add_argument("--reason", required=True, help="one short phrase")
+    skip.set_defaults(run=command_skip)
     refresh = commands.add_parser("refresh", help="update titles, authors, and abstracts")
     refresh.add_argument("--dry-run", action="store_true")
     refresh.set_defaults(run=command_refresh)
-    discover = commands.add_parser("discover", help="list recent papers that are not in the catalog")
+    discover = commands.add_parser("discover", help="list recent papers that nobody has reviewed")
     discover.add_argument("--days", type=int, default=14)
     discover.set_defaults(run=command_discover)
     links = commands.add_parser("links", help="report links that return 404 or 410")

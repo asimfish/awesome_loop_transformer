@@ -8,6 +8,9 @@ Notable changes to the collection, newest first. Dates are collection snapshots.
 - Added section 11 to the survey in English and Chinese, covering November and December.
 - Added declared licenses to the [model table](models.md).
 - Added an Atom feed of recent papers and a sitemap.
+- Added one paper, on self-assessment in looped language models. The catalog now has 647 entries.
+- `src/catalog.py skip` records papers that were reviewed and left out in [data/skipped.csv](data/skipped.csv), so the weekly report lists each paper only until someone has looked at it.
+- The browser's update filter is now "Recently added" and covers the 30 days before the snapshot.
 
 The report PDFs and slides still reflect the November 6 snapshot.
 

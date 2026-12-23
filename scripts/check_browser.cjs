@@ -78,7 +78,9 @@ async function main() {
       await reset();
       await page.locator("#recent").check();
       const recentIds = await visible().evaluateAll(nodes=>nodes.map(n=>n.id));
-      assert(recentIds.length>0 && recentIds.every(id=>papers.find(p=>p.id===id).added===config.snapshot));
+      const recentSince = new Date(Date.parse(config.snapshot)-30*864e5).toISOString().slice(0,10);
+      assert(recentIds.length>0 && recentIds.every(id=>papers.find(p=>p.id===id).added>=recentSince));
+      assert.match(await page.locator("label",{has:page.locator("#recent")}).textContent(), new RegExp(` ${papers.filter(p=>p.added>=recentSince).length}$`));
       await reset();
       await page.locator("#sort").selectOption("newest");
       const dates = await visible().evaluateAll(nodes=>nodes.map(n=>n.id)).then(ids=>ids.map(id=>papers.find(p=>p.id===id).published));

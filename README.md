@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-646-17675d)](#catalog) [![Updated](https://img.shields.io/badge/updated-2026--12--22-17675d)](CHANGELOG.md) [![Validate](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml/badge.svg)](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-647-17675d)](#catalog) [![Updated](https://img.shields.io/badge/updated-2026--12--23-17675d)](CHANGELOG.md) [![Validate](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml/badge.svg)](https://github.com/asimfish/awesome_loop_transformer/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
 
 **[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)** · [What's new](#whats-new) · [Core readings](#core-readings) · [Does looping win?](evidence.md) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
 
@@ -65,7 +65,7 @@ Start with these five, in order.
 
 ## Catalog
 
-646 unique entries, each listed once under its primary topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
+647 unique entries, each listed once under its primary topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
 
 | Area | Entries | Topics |
 | --- | ---: | --- |
@@ -73,7 +73,7 @@ Start with these five, in order.
 | [Architectures & pretraining](#architectures-pretraining) | 162 | [Scaled Pretraining](#scaled-pretraining) (79), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83) |
 | [Training & adaptation](#training-adaptation) | 83 | [Stability & Training Theory](#stability-training-theory) (28), [Retrofitting & Training-Free](#retrofitting-training-free) (33), [Post-Training & RL for Looped Models](#post-training-rl-for-looped-models) (22) |
 | [Inference & efficiency](#inference-efficiency) | 105 | [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (74), [Adaptive Computation & Halting](#adaptive-computation-halting) (31) |
-| [Analysis & applications](#analysis-applications) | 167 | [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (42), [Applications & Cross-Modal](#applications-cross-modal) (125) |
+| [Analysis & applications](#analysis-applications) | 168 | [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (43), [Applications & Cross-Modal](#applications-cross-modal) (125) |
 | [Surveys & related reasoning](#surveys-related-reasoning) | 37 | [Surveys](#surveys) (7), [Related: Latent Reasoning Beyond Looping](#related-latent-reasoning-beyond-looping) (30) |
 
 <a id="foundations-theory"></a>
@@ -671,8 +671,9 @@ Latent dynamics and applications beyond text.
 What each loop computes, and how depth affects safety and privacy.
 
 <details>
-<summary>View 42 entries</summary>
+<summary>View 43 entries</summary>
 
+- [Looping Can Improve LLM Self-Assessment](https://arxiv.org/abs/2612.36998) (arXiv, 2026-12)
 - [The Depth Tax: How Looped Language Models Spend Recurrence Across Languages](https://arxiv.org/abs/2612.35043) (arXiv, 2026-12)
 - [Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation](https://arxiv.org/abs/2612.32448) (arXiv, 2026-12)
 - [Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models](https://arxiv.org/abs/2612.32260) (arXiv, 2026-12)

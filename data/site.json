@@ -34,7 +34,7 @@
     ]
   ],
   "coreLabel": "Five core papers",
-  "snapshot": "2026-12-22",
+  "snapshot": "2026-12-23",
   "guide": [
     {
       "title": "Start with the mechanism",
@@ -175,6 +175,7 @@
     }
   ],
   "update": {
+    "date": "2026-12-22",
     "summary": "312 papers added: 175 first posted since November 6 and 137 earlier papers that the collection had missed. All figures below are reported by the cited authors.",
     "items": [
       {
