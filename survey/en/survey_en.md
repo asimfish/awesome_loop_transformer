@@ -321,7 +321,7 @@ Two open problems in §8 have new evidence. Open problem 1 (compute-matched mult
 
 # 11. Update (2026-12-22): what November and December 2026 changed
 
-This update adds 175 papers first posted between 2026-11-06 and 2026-12-22, plus 137 older papers the earlier searches missed. By primary topic, 50 of the 175 are applications and 36 concern inference efficiency. As in §10, every number below appears in the abstract of the cited paper unless a model card is linked, and none has been reproduced here. Earlier sections are left as written.
+This update adds 175 papers first posted between 2026-11-06 and 2026-12-22, plus 137 older papers the earlier searches missed. By primary topic, 50 of the 175 are applications and 36 concern inference efficiency. Every number below comes from the abstract or full text of the cited paper unless a model card is linked, and none has been reproduced here. Earlier sections are left as written, apart from a correction to §10, item 1.
 
 | Insight | Status after the update |
 |---|---|

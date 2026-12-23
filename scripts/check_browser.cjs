@@ -132,7 +132,9 @@ async function main() {
         await page.setViewportSize({width,height:900});
         await page.evaluate(()=>window.scrollTo(0,0));
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Horizontal page overflow at "+width);
-        assert(await page.locator(".overview img").evaluate(n=>n.complete && n.naturalWidth>0),"Overview image did not load");
+        // Resizing can switch to the mobile image, which then has to load.
+        await page.waitForFunction(()=>{const n=document.querySelector(".overview img");return n.complete && n.naturalWidth>0;},null,{timeout:15000})
+          .catch(()=>assert.fail("Overview image did not load at "+width));
         if(width===390) {
           await page.screenshot({path:path.join(output,config.repo+"-mobile.png")});
           await page.locator("#library-title").scrollIntoViewIfNeeded();

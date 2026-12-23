@@ -554,7 +554,7 @@ pg = Page("ending"); yb = title_block(pg, "仓库导航", "awesome_loop_transfor
 (x1, y1, w1, h1), (x2, y2, w2, h2) = cols2(yb, 400)
 card(pg, "dirs", x1, y1, w1, h1, "目录", [
     "- README.md — awesome 列表（14 个主题、333 篇，五篇核心论文加星）",
-    "- papers/original/ — 五篇原文 PDF；papers/zh/ — 保版式中译 + QA 报告；papers/src/ — arXiv 全文",
+    "- 原文 PDF 见 arXiv；papers/zh/ — 保版式中译 + QA 报告；papers/src/ — arXiv 全文",
     "- reports/zh | en/ — 五篇逐篇深度解读；reports/pdf/ — 中、英文完整报告 PDF",
     "- survey/zh | en/ — 趋势综述（Markdown + PDF）",
     "- slides/html/ — HTML 演示（含 PDF 导出）；slides/beamer/ — Beamer PDF；slides/pptx/ — 本 PPTX",

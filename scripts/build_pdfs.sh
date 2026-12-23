@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Build the Chinese and English report PDFs (survey + five paper reports) with pandoc + XeLaTeX.
-# Requires: pandoc >= 3, TeX Live with xelatex (xeCJK), macOS CJK fonts (or set CJK_FONT / CJK_SANS).
+# Requires: pandoc >= 3, TeX Live with xelatex (xeCJK), Chromium (for the English figures), and macOS fonts
+# (or set CJK_FONT, CJK_SANS, MAIN_FONT, SANS_FONT, and MONO_FONT).
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="$ROOT/reports/pdf"
@@ -22,7 +23,10 @@ pagebreak="$ROOT/scripts/_pagebreak.md"
 # in-place sed that works with both GNU (Linux) and BSD (macOS) sed
 sedi() { if sed --version >/dev/null 2>&1; then sed -i "$@"; else sed -i '' "$@"; fi; }
 
-EDITION_DATE="${EDITION_DATE:-2026-11-06}"   # cover date; first edition 2026-09-06
+# Cover date: the collection snapshot, unless set
+EDITION_DATE="${EDITION_DATE:-$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['snapshot'])" "$ROOT/data/site.json")}"
+FIGURES="$(mktemp -d)"; trap 'rm -rf "$FIGURES"' EXIT
+python3 "$ROOT/scripts/svg_to_pdf.py" "$FIGURES"
 printf '\n\\newpage\n\n' > "$pagebreak"
 
 strip_yaml() {  # copy a markdown file without its leading YAML block
@@ -69,7 +73,9 @@ build() {  # lang out title subtitle files...
   pandoc "${inputs[@]}" "${common[@]}" "${langopts[@]}" --resource-path="$ROOT/reports/$lang:$ROOT/survey/$lang:$ROOT" -s -t latex -o "$tmpdir/$texname.tex"
   sedi 's/\\noalign{}//g' "$tmpdir/$texname.tex"
   # image links are relative to the markdown files; make them absolute for the temp build dir
+  sedi "s#\\\\includesvg\(.*\){[^}]*/\([^/}]*\)\.svg}#\\\\includegraphics\1{$FIGURES/\2.pdf}#g" "$tmpdir/$texname.tex"
   sedi "s#{\.\./\.\./assets/#{$ROOT/assets/#g" "$tmpdir/$texname.tex"
+  sedi 's/\\usepackage{svg}//' "$tmpdir/$texname.tex"
   # Run in non-stop mode: MiKTeX's longtable 4.24 raises a recoverable "Infinite glue shrinkage"
   # error whenever a table spans a page (TeX itself reports it is safe to proceed). Any other
   # LaTeX error ("!" lines not about that glue) is treated as fatal.

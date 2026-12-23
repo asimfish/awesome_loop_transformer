@@ -81,7 +81,7 @@ These files are built separately from the README and website.
 
 | To rebuild | Run | Needs |
 | --- | --- | --- |
-| Survey and report PDFs | `bash scripts/build_pdfs.sh` | pandoc 3, XeLaTeX, and Chinese fonts; set `CJK_FONT` outside macOS |
+| Survey and report PDFs | `bash scripts/build_pdfs.sh` | pandoc 3, XeLaTeX, Chromium, and Chinese fonts; set `CJK_FONT` and `MAIN_FONT` outside macOS |
 | English slides | `xelatex loop_transformer_slides.tex`, twice, in `slides/beamer` | XeLaTeX |
 | PDF of the Chinese HTML slides | `python3 scripts/export_slides.py` | Playwright and Chromium |
 | Chinese PowerPoint | `bash scripts/build_pptx.sh` | `PPT_MASTER_HOME` |
