@@ -23,7 +23,7 @@ The tables are a selection of papers from this repository, last checked on Decem
 | [Loopback](https://arxiv.org/abs/2611.07226) | 191M to 3B | tokens and executed depth | Lower loss with 40% to 75% of the baseline's Transformer parameters | Looping wins with fewer parameters |
 | [LatentLoop](https://arxiv.org/abs/2610.19975) | MoE, 1.3B to 7B | training compute | Lower loss at every size; a fitted 19.0% compute saving over a standard MoE | Looping wins |
 | [MoRE](https://arxiv.org/abs/2609.18176) | MoE, 114M to 1.15B | compute and parameters | Lower perplexity than standard MoEs; adjacent layers share only their experts | Looping wins |
-| [RINS](https://arxiv.org/abs/2502.07503) | language and multimodal | training compute and parameters | Better language modeling, and +2% zero-shot ImageNet accuracy for SigLIP-B/16 | Looping wins |
+| [RINS](https://arxiv.org/abs/2502.07503v4) | 300M–1B LMs and SigLIP-B/16 | parameters and training FLOPs (fewer tokens/examples for recursive models) | Lower LM loss; 600M Table 1 BoolQ 53.1% → 59.5%; Table 2 equal-compute SigLIP ImageNet 73.4% → 74.1% (+0.7 pp) with AAB | Looping wins after sufficient training compute |
 | [Loop Scaling Laws](https://arxiv.org/abs/2609.40316) | MoE, trillion-token training | training compute | Matches a non-looped MoE about twice its size on reasoning benchmarks | Tie, at half the size |
 | [Looped Models Done Right](https://arxiv.org/abs/2610.23036) | MoE, 8B (32B unrolled) | training and inference FLOPs | Better on DROP and GSM8K, equal on MATH500, and competitive elsewhere, with 75% fewer parameters | About even, at a quarter of the size |
 | [Truncate or Not?](https://arxiv.org/abs/2610.26030) | nearly 600 runs | training compute, within 8% | Two loops reach lower loss than the compute-optimal standard model, with 27% fewer non-embedding parameters and 8% more compute | Looping wins, at 8% more compute |
@@ -33,6 +33,8 @@ The tables are a selection of papers from this repository, last checked on Decem
 | [Loo-P](https://arxiv.org/abs/2611.36567) | language and vision | compute | Narrows but does not close the gap in language; in 3D reconstruction, better results with 34.6% fewer parameters | Standard wins in language, looping in vision |
 | [CHASE](https://arxiv.org/abs/2607.10110) | looped Mamba, not a transformer | FLOPs | Competitive on downstream benchmarks with far fewer parameters, but deeper standard models have better perplexity | Standard wins on perplexity |
 | [How Much Is One Recurrence Worth?](https://arxiv.org/abs/2604.21106) | about 50x range of training compute | training compute | Replacing unique layers with loops raises loss; a 410M model at 4 loops performs like a 580M model but costs as much to train as a 1B one | Standard wins |
+
+**RINS comparison detail:** [Sections 3–6, Tables 1–3 and Figure 6 (v4)](https://arxiv.org/html/2502.07503v4) distinguish training compute from inference cost. AAB uses approximately 1.5× the baseline inference compute in the Table 2 SigLIP experiment. The larger ImageNet gain (77.3% → 79.6%, +2.3 pp) is from Table 3: both models see 40B examples, with the same parameter count, but the recursive model uses A³B with a 0.25 training skip probability. This is not an equal-training-FLOP result. The paper also investigates sharing the first A block's KV cache in subsequent recursions (Figure 6), reporting reduced gains but retained quality improvement. It does not provide measured inference latency or peak device-memory benchmarks.
 
 ## Equal parameters
 
