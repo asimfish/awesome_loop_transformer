@@ -131,6 +131,11 @@ def md_links(links):
     return " · ".join(f'[{l["label"]}]({l["url"]})' for l in links)
 
 
+def github_links(links):
+    """Point browser pages at the website, because GitHub shows the source of HTML files."""
+    return [{**l, "url": SITE_URL + l["url"] if l["url"].startswith("index.html") else l["url"]} for l in links]
+
+
 def when(p):
     """Show the month for preprints and the venue year for published work."""
     return p["published"][:7] if p["venue"] in ("arXiv", "Figshare", "Preprints.org") else p["year"]
@@ -249,27 +254,39 @@ def entry(p):
     return " · ".join([f'- {title_link(p)} ({p["venue"]}, {when(p)})'] + [md_links([l]) for l in p["links"][1:]]) + "\n"
 
 
+def count_rows(name, pattern=r"\| \S.*https://"):
+    """Count the table rows that link to a source in a hand-written page."""
+    return len(re.findall("^" + pattern, (ROOT / name).read_text(encoding="utf-8"), re.M))
+
+
 def build_readme(papers):
     c = CONFIG
     primary = Counter(p["tags"][0] for p in papers)
-    by_area = Counter(p["category"] for p in papers)
-    updated = c["snapshot"].replace("-", "--")
-    out = [f'''<h1 align="center">
+    url = {p["id"].removeprefix("loop-"): p["links"][0]["url"] for p in papers}
+    core = "".join(f'{i}. **{title_link(p)}** ({p["venue"]}, {when(p)}). {p["summary"]} '
+                   f'{md_links(l for l in p["links"][1:] if l["label"] != "PDF")}\n' for i, p in enumerate((p for p in papers if p["core"]), 1))
+    topics = "".join(f'| [{t["label"]}](catalog.md#{slug(t["name"])}) | {primary[t["name"]]} | '
+                     f'{" · ".join(f"[{label}]({url[key]})" for label, key in t["start"])} |\n' for t in c["topics"])
+    highlights = "".join(f"- {item}\n" for item in c["update"]["highlights"])
+    return f'''<p align="center">
   <a href="{SITE_URL}"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
     <img src="assets/logo.svg" alt="{c["title"]}" width="540">
   </picture></a>
-</h1>
+</p>
 
 <p align="center">Papers, open models, and guides on transformers that run the same layers more than once.</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-{len(papers)}-17675d" alt="{len(papers)} papers"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-{c["snapshot"].replace("-", "--")}-17675d" alt="Updated {c["snapshot"]}"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_4.0-596d75" alt="License: CC BY 4.0"></a>
+</p>
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-{len(papers)}-17675d)](#catalog) [![Updated](https://img.shields.io/badge/updated-{updated}-17675d)](CHANGELOG.md) [![Validate]({REPO_URL}/actions/workflows/validate.yml/badge.svg)]({REPO_URL}/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-596d75)](LICENSE)
-
-**[Paper browser]({SITE_URL})** · [What's new](#whats-new) · [Core readings](#core-readings) · [Does looping win?](evidence.md) · [Catalog](#catalog) · [Open models](models.md) · [Contribute](CONTRIBUTING.md) · [Chinese guide](README_zh.md)
-
-</div>
+<p align="center">
+  <a href="{SITE_URL}"><b>Search the papers</b></a> · <a href="guide.md">Reading guide</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README_zh.md">Chinese guide</a>
+</p>
 
 A **looped transformer** applies the same layers several times to the same tokens. Depth, and therefore computation, can grow without adding parameters, and some models let you choose the number of loops at inference. The idea is also called recurrent depth, a universal transformer, or recursive reasoning.
 
@@ -278,70 +295,35 @@ A **looped transformer** applies the same layers several times to the same token
   <img src="assets/overview.svg" alt="{OVERVIEW_ALT}" width="100%">
 </picture>
 
-## Start here
+## What's inside
 
-| Your goal | Resource |
-| --- | --- |
-| Understand the field | [Reading guide](guide.md), then the [survey](survey/en/survey_en.md) |
-| Read the essentials | [Five core papers](#core-readings) with detailed notes |
-| Decide whether looping helps | [Matched comparisons](evidence.md) with standard transformers |
-| Find a specific method | [Paper browser]({SITE_URL}#library) with search, filters, and abstracts |
-| Run or train a looped model | [Open models and tools](models.md) |
-| Present the topic | [English slides](slides/beamer/loop_transformer_slides.pdf) |
-| Reuse the collection | [CSV](data/papers.csv) · [JSON](data/library.json) · [BibTeX](data/papers.bib) |
-| Follow new papers | [Atom feed]({SITE_URL}feed.xml) |
+- **[Paper browser]({SITE_URL})**: search {len(papers)} papers by title, author, or topic, and read the abstracts. There is also a [plain list](catalog.md).
+- **[Does looping win?](evidence.md)** {count_rows("evidence.md")} comparisons with standard transformers, with what each one holds equal.
+- **[Survey](survey/en/survey_en.md)**: how the field developed, ten takeaways, and open problems.
+- **[Open models and tools](models.md)**: {count_rows("models.md")} releases, with loop counts and licenses.
+- **[Slides](slides/beamer/loop_transformer_slides.pdf)**: a ready-made talk.
+- **Data**: [CSV](data/papers.csv), [JSON](data/library.json), [BibTeX](data/papers.bib), and an [Atom feed]({SITE_URL}feed.xml) of new papers.
 
-The browser also works offline: clone the repository and open `index.html`.
+## Recent findings
 
-## What's new
+As of {c["update"]["date"]}. Figures are the authors' own.
 
-**{c["update"]["date"]}.** {c["update"]["summary"]}
+{highlights}
+The [survey](survey/en/survey_en.md) has the details, and the [changelog](CHANGELOG.md) lists what was added.
 
-''']
-    for item in c["update"]["items"]:
-        out.append(f'- **{item["title"]}** {item["text"]} {md_links(as_links(item["links"]))}\n')
-    out.append('''
-See the [changelog](CHANGELOG.md) for earlier updates.
+## Five papers to read first
 
-## Core readings
+{core}
+## Papers by topic
 
-Start with these five, in order.
+Each topic links to its full list. The papers on the right are good starting points.
 
-| | Paper | Why read it | Links |
-| ---: | --- | --- | --- |
-''')
-    for i, p in enumerate((p for p in papers if p["core"]), 1):
-        out.append(f'| {i} | **{title_link(p)}**<br>{p["venue"]}, {when(p)} | {p["summary"]} | {md_links(p["links"][1:])} |\n')
-    out.append("\n")
-    out.append(f'''## Catalog
-
-{len(papers)} unique entries, each listed once under its primary topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
-
-| Area | Entries | Topics |
+| Topic | Papers | Start with |
 | --- | ---: | --- |
-''')
-    for name, _ in c["categories"]:
-        names = ", ".join(f'[{t["name"]}](#{slug(t["name"])}) ({primary[t["name"]]})' for t in c["topics"] if t["area"] == name)
-        out.append(f"| [{name}](#{slug(name)}) | {by_area[name]} | {names} |\n")
-    for name, scope in c["categories"]:
-        out.append(f'\n<a id="{slug(name)}"></a>\n\n### {name}\n\n{scope}\n')
-        for topic in (t for t in c["topics"] if t["area"] == name):
-            group = [p for p in papers if p["tags"][0] == topic["name"]]
-            out.append(f'\n<a id="{slug(topic["name"])}"></a>\n\n#### {topic["name"]}\n\n{topic["scope"]}\n\n'
-                       f'<details>\n<summary>View {len(group)} entries</summary>\n\n')
-            out += [entry(p) for p in group]
-            out.append("\n</details>\n")
-        out.append("\n[Back to the catalog](#catalog)\n")
-    out.append(f'''
-## Scope
-
-The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints, and reported results have not been reproduced here.
-
-Related lists with a different focus: {" · ".join(f"[{label}]({url})" for label, url in c["related_lists"])}. Their public reference lists were used to check coverage for the {c["update"]["date"]} update.
-
+{topics}
 ## Contributing
 
-Corrections and missing papers are welcome. [Suggest a paper]({REPO_URL}/issues/new/choose) or follow the [contribution guide](CONTRIBUTING.md) to open a pull request. This README is generated from [data/papers.csv](data/papers.csv) and [data/site.json](data/site.json); please do not edit it by hand.
+Know a missing paper, or found a mistake? [Open an issue]({REPO_URL}/issues/new/choose), or send a pull request: one command adds a paper from its arXiv ID. The [contribution guide](CONTRIBUTING.md) explains how, and [starter tasks]({REPO_URL}/contribute) are a good way in.
 
 ## Citation
 
@@ -354,9 +336,33 @@ Corrections and missing papers are welcome. [Suggest a paper]({REPO_URL}/issues/
 }}
 ```
 
-## License
+Text and data are available under [CC BY 4.0](LICENSE), and code under the MIT License. Papers and third-party software keep their own licenses.
+'''
 
-Repository text and data are available under [CC BY 4.0](LICENSE), and code under the MIT License. Papers and third-party software retain their own licenses.
+
+def build_catalog(papers):
+    """The full paper list, grouped by topic. Nothing is collapsed, so the browser's page search works."""
+    c = CONFIG
+    groups = {t["name"]: [p for p in papers if p["tags"][0] == t["name"]] for t in c["topics"]}
+    out = [f'''# All papers
+
+[Back to the overview](README.md) · [Search with abstracts and filters]({SITE_URL}#library)
+
+{len(papers)} papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
+
+The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints.
+
+''']
+    for area, _ in c["categories"]:
+        out.append(f"- **{area}:** " + ", ".join(f'[{name}](#{slug(name)}) ({len(group)})' for name, group in groups.items() if AREA[name] == area) + "\n")
+    for topic in c["topics"]:
+        out.append(f'\n<a id="{slug(topic["name"])}"></a>\n\n## {topic["name"]}\n\n{topic["scope"]}\n\n')
+        out += [entry(p) for p in groups[topic["name"]]]
+        out.append("\n[Back to the topics](#all-papers)\n")
+    out.append(f'''
+## Related lists
+
+{" · ".join(f"[{label}]({url})" for label, url in c["related_lists"])}
 ''')
     return "".join(out)
 
@@ -428,7 +434,7 @@ def build_guide():
             f'<p class="lead">{esc(c["short"])}</p><ol class="guide-sections">']
     for item in c["guide"]:
         links = as_links(item["links"])
-        md.append(f'## {item["title"]}\n\n{item["text"]}\n\n{md_links(links)}\n\n')
+        md.append(f'## {item["title"]}\n\n{item["text"]}\n\n{md_links(github_links(links))}\n\n')
         body.append(f'<li id="{slug(item["title"])}"><h2>{esc(item["title"])}</h2><p>{esc(item["text"])}</p><div class="paper-links">{html_links(links)}</div></li>')
     body.append('</ol><a class="primary-link" href="index.html#library">Explore the collection →</a></main>')
     return "".join(md), document("Reading guide · " + c["brand"], "".join(body), "guide.html")
@@ -482,7 +488,7 @@ def main():
     guide_md, guide_html = build_guide()
     shown = {p["arxiv"]: plain_text(abstracts[p["arxiv"]]) for p in papers if p["arxiv"]}
     outputs = {
-        "README.md": build_readme(papers), "README_zh.md": build_readme_zh(papers),
+        "README.md": build_readme(papers), "catalog.md": build_catalog(papers), "README_zh.md": build_readme_zh(papers),
         "index.html": build_index(papers), "guide.md": guide_md, "guide.html": guide_html,
         "assets/overview.svg": overview(), "assets/overview-mobile.svg": mobile_overview(),
         # A script rather than JSON, because browsers block fetch() for pages opened from disk.

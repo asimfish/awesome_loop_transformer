@@ -22,7 +22,7 @@ python3 src/catalog.py add 2502.05171 \
 python3 src/generator.py
 ```
 
-The first command fetches the title, authors, date, and abstract from arXiv. The second rebuilds the README, browser, and exports. Commit all changed files.
+The first command fetches the title, authors, date, and abstract from arXiv. The second rebuilds the paper list, browser, and exports. Commit all changed files.
 
 - Choose a topic from `topics` in [data/site.json](data/site.json). Repeat `--category` for secondary topics, with the primary topic first.
 - Add `--venue ICLR --year 2027` for accepted papers. Use the main conference name, or a form such as `ICLR Workshop` or `EMNLP Findings`.
@@ -41,7 +41,8 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | To change | Edit |
 | --- | --- |
 | Papers | [data/papers.csv](data/papers.csv) |
-| Introduction, topics, latest update, reading guide | [data/site.json](data/site.json) |
+| Topics and their starting points, recent findings, reading guide | [data/site.json](data/site.json) |
+| README layout | `build_readme` in [scripts/build_site.py](scripts/build_site.py) |
 | Chinese guide | [data/readme_zh.md](data/readme_zh.md) |
 | Models and tools | [models.md](models.md) |
 | Comparisons with standard transformers | [evidence.md](evidence.md) |
@@ -51,7 +52,7 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
 | English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
 
-Do not edit these generated files by hand: `README.md`, `README_zh.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
+Do not edit these generated files by hand: `README.md`, `README_zh.md`, `catalog.md`, `index.html`, `guide.md`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
 
 Keep the English pages in English, and label links to Chinese material as such.
 
@@ -70,6 +71,18 @@ Changes to the browser also need `node scripts/check_browser.cjs`, which require
 - `python3 src/catalog.py discover --days 14` lists recent arXiv papers that nobody has reviewed.
 - `python3 src/catalog.py skip 2612.00001 --reason "Agent loops"` records an out-of-scope paper in [data/skipped.csv](data/skipped.csv) so it is not listed again.
 - `python3 src/catalog.py links` finds code links that no longer resolve.
-- Move `snapshot` in [data/site.json](data/site.json) forward whenever you add papers. For a larger update, also rewrite the `update` section from the sources, set its `date`, and add an entry to the [changelog](CHANGELOG.md).
+- Move `snapshot` in [data/site.json](data/site.json) forward whenever you add papers. For a larger update, also refresh `highlights` and `date` in its `update` section, and add an entry to the [changelog](CHANGELOG.md).
 
 The weekly maintenance workflow runs `discover` and `links` and keeps the results in one open issue.
+
+### Rebuild the reports and slides
+
+These files are built separately from the README and website.
+
+| To rebuild | Run | Needs |
+| --- | --- | --- |
+| Survey and report PDFs | `bash scripts/build_pdfs.sh` | pandoc 3, XeLaTeX, Chromium, and Chinese fonts; set `CJK_FONT` and `MAIN_FONT` outside macOS |
+| English slides | `xelatex loop_transformer_slides.tex`, twice, in `slides/beamer` | XeLaTeX |
+| PDF of the Chinese HTML slides | `python3 scripts/export_slides.py` | Playwright and Chromium |
+| Chinese PowerPoint | `bash scripts/build_pptx.sh` | `PPT_MASTER_HOME` |
+| Chinese translations | `bash scripts/translate_papers.sh` | `SUPER_TRANSLATE_HOME` and a DeepSeek API key |
