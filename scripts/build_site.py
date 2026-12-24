@@ -3,7 +3,7 @@
 Uses only the Python standard library. Edit data/site.json, data/papers.csv, or
 data/readme_zh.md, then run src/generator.py. Repeated builds produce identical files.
 """
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 import csv
@@ -18,6 +18,8 @@ CONFIG = json.loads((ROOT / "data/site.json").read_text(encoding="utf-8"))
 REPO_URL = "https://github.com/asimfish/" + CONFIG["repo"]
 SITE_URL = "https://asimfish.github.io/" + CONFIG["repo"] + "/"
 RECENT_SINCE = (date.fromisoformat(CONFIG["snapshot"]) - timedelta(days=30)).isoformat()
+CITATIONS = json.loads((ROOT / "data/citations.json").read_text(encoding="utf-8"))
+COUNTED = date.fromisoformat(CITATIONS["date"])
 AREA = {topic["name"]: topic["area"] for topic in CONFIG["topics"]}
 CJK = re.compile(r"[\u3400-\u9fff]")
 CORE_NOTES = {
@@ -79,9 +81,31 @@ def load_papers():
             "links": links, "core": core, "category": areas[0], "categories": areas, "tags": tags,
             "summary": summary, "kind": "Survey" if "Surveys" in tags else "Paper",
         })
+    add_citations(papers)
     # Core readings keep their catalog order; everything else is newest first.
     core = [p for p in papers if p["core"]]
     return core + sorted((p for p in papers if not p["core"]), key=lambda p: (p["published"], p["id"]), reverse=True)
+
+
+def add_citations(papers):
+    """Count citations in total, from this collection, and from its papers of the past 90 days."""
+    cited_by, published = defaultdict(set), {p["arxiv"]: p["published"] for p in papers if p["arxiv"]}
+    for source, info in CITATIONS["papers"].items():
+        for target in info["cites"]:
+            cited_by[target].add(source)
+    since = (COUNTED - timedelta(days=90)).isoformat()
+    for p in papers:
+        sources = cited_by[p["arxiv"]] & published.keys() if p["arxiv"] else set()
+        p["cited_here"] = len(sources)
+        p["cited_recently"] = sum(published[s] >= since for s in sources)
+        p["cited_total"] = CITATIONS["papers"].get(p["arxiv"], {}).get("total", 0)
+
+
+def popular(papers, days=None, key="cited_here", count=10):
+    """The most cited papers, optionally only those posted in the past `days` days."""
+    since = (COUNTED - timedelta(days=days)).isoformat() if days else ""
+    group = [p for p in papers if p["published"] >= since and p[key]]
+    return sorted(group, key=lambda p: (-p[key], -p["cited_here"], -p["cited_total"], p["title"]))[:count]
 
 
 def validate(papers, abstracts):
@@ -137,6 +161,7 @@ def article(p):
     summary = f'\n  <p class="summary">{esc(p["summary"])}</p>' if p["summary"] else ""
     abstract = (f'\n  <details class="abstract js-only" data-abstract="{esc(p["arxiv"])}"><summary>Abstract</summary><p></p></details>'
                 if p["arxiv"] else "")
+    cited = f' · Cited by {p["cited_here"]} here, {p["cited_total"]:,} in total' if p["cited_total"] else ""
     return f'''<article class="paper" id="{esc(p["id"])}" data-id="{esc(p["id"])}">
   <div class="paper-top"><span class="paper-meta">{esc(when(p))} / {esc(p["venue"])} / {esc(p["kind"])}</span>
   {core}</div>
@@ -144,7 +169,7 @@ def article(p):
   <p class="authors">{esc(p["authors"])}</p>{summary}{abstract}
   <div class="paper-bottom"><div class="paper-links">{html_links(p["links"])}</div>
   <button class="save js-only" type="button" data-save="{esc(p["id"])}" aria-pressed="false" aria-label="Save: {esc(p["title"])}">Save</button></div>
-  <p class="tags">{esc(" · ".join(p["tags"]))}</p>
+  <p class="tags">{esc(" · ".join(p["tags"]))}{cited}</p>
 </article>'''
 
 
@@ -259,6 +284,8 @@ def build_readme(papers):
     topics = "".join(f'| [{t["label"]}](catalog.md#{slug(t["name"])}) | {primary[t["name"]]} | '
                      f'{" · ".join(f"[{label}]({url[key]})" for label, key in t["start"])} |\n' for t in c["topics"])
     highlights = "".join(f"- {item}\n" for item in c["update"]["highlights"])
+    lists = (popular(papers, count=5), popular(papers, 365, "cited_recently", 5), popular(papers, 90, count=5))
+    ranks = "".join("| " + " | ".join(f'[{short_name(p)}]({p["links"][0]["url"]})' for p in row) + " |\n" for row in zip(*lists))
     return f'''<p align="center">
   <a href="{SITE_URL}"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
@@ -306,6 +333,13 @@ The [survey](survey/en/survey_en.md) has the details, and the [changelog](CHANGE
 ## Five papers to read first
 
 {core}
+## Popular papers
+
+Ranked by citations from the other papers in this collection, which shows influence in this field better than total counts do. See the [full rankings](popular.md), including the top papers in each topic.
+
+| Most cited in the field | Rising this year | New and noticed |
+| --- | --- | --- |
+{ranks}
 ## Papers by topic
 
 Each topic links to its full list. The papers on the right are good starting points.
@@ -357,6 +391,58 @@ The collection covers models that repeat layers with shared weights, compact rec
 {" · ".join(f"[{label}]({url})" for label, url in c["related_lists"])}
 ''')
     return "".join(out)
+
+
+def short_name(p):
+    """A name for tight spaces: the label used in the topic table, or the title up to its first colon or question mark."""
+    labels = {key: label for topic in CONFIG["topics"] for label, key in topic["start"]}
+    return labels.get(p["arxiv"]) or re.match(r"[^:?]+\??", p["title"])[0]
+
+
+def build_popular(papers):
+    """Rankings by citations from other papers in the collection."""
+    def table(group, column="Cited here", key="cited_here"):
+        rows = "".join(f'| {n} | {title_link(p)} ({p["published"][:7]}) | {p[key]:,} | {p["cited_total"]:,} |\n' for n, p in enumerate(group, 1))
+        return f"| | Paper | {column} | All citations |\n| ---: | --- | ---: | ---: |\n{rows}"
+    total = max(papers, key=lambda p: p["cited_total"])
+    unlisted = sum(not info["has_references"] for info in CITATIONS["papers"].values())
+    topics = "".join(f'| [{t["label"]}](catalog.md#{slug(t["name"])}) | '
+                     + "<br>".join(f'{title_link(p)} ({p["cited_here"]})' for p in popular([p for p in papers if p["tags"][0] == t["name"]], count=3)) + " |\n"
+                     for t in CONFIG["topics"])
+    return f'''# Popular papers
+
+[Back to the overview](README.md) · [Sort all papers by citations]({SITE_URL}?sort=cited#library)
+
+Which papers matter most to research on looped transformers? Total citations can mislead. {title_link(total)} has {total["cited_total"]:,}, but only {total["cited_here"]} come from papers in this collection. These lists count **citations from the other papers here**, and show the total next to it.
+
+Counted on {COUNTED:%B} {COUNTED.day}, {COUNTED.year}, with data from [Semantic Scholar](https://www.semanticscholar.org).
+
+## Most cited in the field
+
+{table(popular(papers, count=15))}
+## Rising
+
+Posted in the past 12 months, ranked by citations from papers of the past 90 days.
+
+{table(popular(papers, 365, "cited_recently"), "Cited in the past 90 days", "cited_recently")}
+## New and noticed
+
+Posted in the past 90 days.
+
+{table(popular(papers, 90))}
+## Most cited in each topic
+
+The number is citations from papers in this collection.
+
+| Topic | Papers |
+| --- | --- |
+{topics}
+## Reading these lists
+
+- **Citations show attention, not quality.** The [comparison page](evidence.md) covers what the results support.
+- **New papers have had less time to be cited.** The second and third lists allow for that.
+- **Counts are slightly low.** Semantic Scholar has no reference list for {unlisted} of these papers, so whatever they cite is missing. Papers published outside arXiv are not counted.
+'''
 
 
 def build_readme_zh(papers):
@@ -491,7 +577,7 @@ def build_index(papers):
 <div class="section-heading"><div><p class="eyebrow">The collection</p><h2 id="library-title">Research library</h2></div><button id="share" class="text-button js-only" type="button">Copy filter link ↗</button></div>
 <div class="controls js-only">
 <label class="search-label" for="search">Search the collection</label><div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search titles, authors, topics…" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></div>
-<div class="filter-row"><label>Year<select id="year"><option value="">All years</option>{years}</select></label><label>Resource<select id="kind"><option value="">All resources</option>{kinds}</select></label><label>Sort<select id="sort"><option value="recommended">Reading order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
+<div class="filter-row"><label>Year<select id="year"><option value="">All years</option>{years}</select></label><label>Resource<select id="kind"><option value="">All resources</option>{kinds}</select></label><label>Sort<select id="sort"><option value="recommended">Reading order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="cited">Most cited in the field</option><option value="rising">Rising this year</option><option value="title">Title A–Z</option></select></label></div>
 <div class="toggle-row"><label><input type="checkbox" id="core"> Core readings <span>{sum(p["core"] for p in papers)}</span></label><label><input type="checkbox" id="recent"> Recently added <span>{sum(p["added"] >= RECENT_SINCE for p in papers)}</span></label><label><input type="checkbox" id="code"> With code</label><label><input type="checkbox" id="saved"> Saved <span id="saved-count">0</span></label><button id="reset" type="button" class="text-button">Reset filters</button></div>
 </div>
 <div class="results-bar"><p id="result-count" role="status" aria-live="polite">{total} references</p><p id="active-topic">All topics</p></div>
@@ -505,8 +591,8 @@ def build_index(papers):
 </main>
 <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
 <dialog id="share-dialog"><form method="dialog"><h2>Share this view</h2><p>Copy this link to keep your search and filters.</p><label for="share-url">Filter link</label><input id="share-url" readonly><button type="submit" class="primary-link">Done</button></form></dialog>'''
-    keys = ("id", "title", "year", "venue", "authors", "published", "added", "links", "core", "categories", "tags", "summary", "kind")
-    payload = json.dumps({"repo": c["repo"], "recentSince": RECENT_SINCE, "papers": [{k: p[k] for k in keys} for p in papers]}, ensure_ascii=False).replace("<", "\\u003c")
+    keys = ("id", "title", "year", "venue", "authors", "published", "added", "links", "core", "categories", "tags", "summary", "kind", "cited_here", "cited_recently", "cited_total")
+    payload = json.dumps({"repo": c["repo"], "recentSince": RECENT_SINCE, "yearAgo": (COUNTED - timedelta(days=365)).isoformat(), "papers": [{k: p[k] for k in keys} for p in papers]}, ensure_ascii=False).replace("<", "\\u003c")
     scripts = f'<script type="application/json" id="catalog">{payload}</script><script src="assets/library.js" defer></script>'
     return document(c["title"], body, "", scripts)
 
@@ -518,7 +604,7 @@ def main():
     validate(papers, abstracts)
     shown = {p["arxiv"]: plain_text(abstracts[p["arxiv"]]) for p in papers if p["arxiv"]}
     outputs = {
-        "README.md": build_readme(papers), "catalog.md": build_catalog(papers), "README_zh.md": build_readme_zh(papers),
+        "README.md": build_readme(papers), "catalog.md": build_catalog(papers), "popular.md": build_popular(papers), "README_zh.md": build_readme_zh(papers),
         "index.html": build_index(papers), "guide.html": build_guide(),
         "assets/overview.svg": overview(), "assets/overview-mobile.svg": mobile_overview(),
         # A script rather than JSON, because browsers block fetch() for pages opened from disk.

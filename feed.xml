@@ -5,7 +5,7 @@
 <id>https://asimfish.github.io/awesome_loop_transformer/feed.xml</id>
 <link rel="self" type="application/atom+xml" href="https://asimfish.github.io/awesome_loop_transformer/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://asimfish.github.io/awesome_loop_transformer/"/>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-24T00:00:00Z</updated>
 <entry>
 <title>Looping Can Improve LLM Self-Assessment</title>
 <id>https://arxiv.org/abs/2612.36998</id>
@@ -59,6 +59,15 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>Da-Yi Wu</name></author><author><name>Xuyang Wu</name></author><category term="Retrofitting &amp; Training-Free"/>
 <summary>Retrofitting &amp; Training-Free</summary>
+</entry>
+<entry>
+<title>Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology</title>
+<id>https://arxiv.org/abs/2612.33832</id>
+<link href="https://arxiv.org/abs/2612.33832"/>
+<published>2026-12-21T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<author><name>Koushik Howlader</name></author><author><name>Tirtho Roy</name></author><author><name>Md Tauhidul Islam</name></author><author><name>Wei Le</name></author><category term="Applications &amp; Cross-Modal"/><category term="Adaptive Computation &amp; Halting"/>
+<summary>Applications &amp; Cross-Modal · Adaptive Computation &amp; Halting</summary>
 </entry>
 <entry>
 <title>When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers</title>
@@ -149,6 +158,15 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>Mingchen Li</name></author><author><name>Xufeng Yang</name></author><author><name>Zifan Peng</name></author><category term="Interpretability &amp; Latent Dynamics"/>
 <summary>Interpretability &amp; Latent Dynamics</summary>
+</entry>
+<entry>
+<title>Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences</title>
+<id>https://arxiv.org/abs/2612.30035</id>
+<link href="https://arxiv.org/abs/2612.30035"/>
+<published>2026-12-18T00:00:00Z</published>
+<updated>2026-12-24T00:00:00Z</updated>
+<author><name>Lei Huang</name></author><author><name>Lingyou Pang</name></author><author><name>Chenglong Ye</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
 </entry>
 <entry>
 <title>Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling</title>
@@ -437,23 +455,5 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>Tianyi Zhao</name></author><author><name>Chen Chen</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
 <summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
-</entry>
-<entry>
-<title>Adaptive Supervision Helps Tiny Recursive Models Learn Better</title>
-<id>https://arxiv.org/abs/2612.19383</id>
-<link href="https://arxiv.org/abs/2612.19383"/>
-<published>2026-12-11T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Zhe Wang</name></author><author><name>Siqi Liu</name></author><author><name>Linyi Li</name></author><category term="Tiny Recursive Reasoners"/>
-<summary>Tiny Recursive Reasoners</summary>
-</entry>
-<entry>
-<title>Diagnosing Outer Step Computation in Tiny Recursive Models</title>
-<id>https://arxiv.org/abs/2612.19236</id>
-<link href="https://arxiv.org/abs/2612.19236"/>
-<published>2026-12-11T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Christopher Banner</name></author><author><name>Yousef Nijim</name></author><category term="Tiny Recursive Reasoners"/><category term="Interpretability &amp; Latent Dynamics"/>
-<summary>Tiny Recursive Reasoners · Interpretability &amp; Latent Dynamics</summary>
 </entry>
 </feed>

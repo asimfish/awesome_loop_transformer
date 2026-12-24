@@ -54,7 +54,7 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
 | English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
 
-Do not edit these generated files by hand: `README.md`, `README_zh.md`, `catalog.md`, `index.html`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
+Do not edit these generated files by hand: `README.md`, `README_zh.md`, `catalog.md`, `popular.md`, `index.html`, `guide.html`, `assets/abstracts.js`, `data/library.json`, `data/papers.bib`, `feed.xml`, `sitemap.xml`.
 
 Keep the English pages in English, and label links to Chinese material as such.
 
@@ -73,6 +73,7 @@ Changes to the browser also need `node scripts/check_browser.cjs`, which require
 - `python3 src/catalog.py discover --days 14` lists recent arXiv papers that nobody has reviewed.
 - `python3 src/catalog.py skip 2612.00001 --reason "Agent loops"` records an out-of-scope paper in [data/skipped.csv](data/skipped.csv) so it is not listed again.
 - `python3 src/catalog.py links` finds code links that no longer resolve.
+- `python3 src/catalog.py citations` updates the counts behind [popular.md](popular.md). It takes several minutes, because Semantic Scholar limits anonymous requests. Run it about once a month, and after a large update.
 - Move `snapshot` in [data/site.json](data/site.json) forward whenever you add papers. For a larger update, also refresh `highlights` and `date` in its `update` section, and add an entry to the [changelog](CHANGELOG.md).
 
 The weekly maintenance workflow runs `discover` and `links` and keeps the results in one open issue.

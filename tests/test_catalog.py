@@ -202,6 +202,33 @@ class GeneratorTests(unittest.TestCase):
         self.assertGreater(len(cited), 15)
         self.assertEqual(cited - {p["arxiv"] for p in self.papers}, set())
 
+    def test_citation_data_matches_the_catalog(self):
+        data = json.loads(catalog.CITATIONS_PATH.read_text(encoding="utf-8"))
+        ids = {p["arxiv"] for p in self.papers if p["arxiv"]}
+        self.assertLessEqual(data["date"], SITE["CONFIG"]["snapshot"])
+        self.assertGreater(len(data["papers"]) / len(ids), 0.95)
+        for key, info in data["papers"].items():
+            self.assertIn(key, ids)
+            self.assertLessEqual(set(info["cites"]), ids - {key})
+
+    def test_rankings_follow_their_rules(self):
+        popular, counted = SITE["popular"], SITE["COUNTED"].isoformat()
+        for p in self.papers:
+            self.assertLessEqual(p["cited_recently"], p["cited_here"])
+        for days, key in ((None, "cited_here"), (365, "cited_recently"), (90, "cited_here")):
+            group = popular(self.papers, days, key)
+            self.assertEqual([p[key] for p in group], sorted((p[key] for p in group), reverse=True))
+            self.assertEqual(len(group), 10)
+            if days:
+                self.assertTrue(all((SITE["date"].fromisoformat(counted) - SITE["date"].fromisoformat(p["published"])).days <= days for p in group))
+
+    def test_citations_count_only_catalog_papers(self):
+        reply = json.dumps([{"citationCount": 9, "references": [{"externalIds": {"ArXiv": "1"}}, {"externalIds": {"ArXiv": "2"}},
+                                                               {"externalIds": {"ArXiv": "77"}}, {"externalIds": None}]}, None]).encode()
+        with mock.patch.object(catalog.urllib.request, "urlopen", return_value=contextlib.nullcontext(io.BytesIO(reply))):
+            found = catalog.fetch_citations(["1", "2"], {"1", "2", "3"})
+        self.assertEqual(found, {"1": {"total": 9, "has_references": True, "cites": ["2"]}})
+
     def test_bibtex_keys_are_unique(self):
         keys = [line for line in SITE["build_bibtex"](self.papers).splitlines() if line.startswith("@misc{")]
         self.assertEqual(len(keys), len(self.papers))

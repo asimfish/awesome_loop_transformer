@@ -92,6 +92,15 @@ async function main() {
       await page.waitForFunction(()=>document.querySelector(".paper:not([hidden]) details.abstract p").textContent.length>200);
       await page.screenshot({path:path.join(output, config.repo+"-abstract.png")});
       await abstract.locator("summary").click();
+      await page.locator("#sort").selectOption("cited");
+      const counts = await visible().evaluateAll(nodes=>nodes.map(n=>n.id)).then(ids=>ids.map(id=>papers.find(p=>p.id===id).cited_here));
+      assert(counts[0]>50, "Citation counts are missing");
+      assert.deepEqual(counts, [...counts].sort((a,b)=>b-a));
+      await page.locator("#sort").selectOption("rising");
+      const rising = await visible().evaluateAll(nodes=>nodes.map(n=>n.id)).then(ids=>ids.map(id=>papers.find(p=>p.id===id)));
+      assert.deepEqual(rising.map(p=>p.cited_recently), rising.map(p=>p.cited_recently).sort((a,b)=>b-a));
+      assert(rising[0].cited_recently>0 && rising.every(p=>Date.parse(config.snapshot)-Date.parse(p.published)<=400*864e5));
+      await reset();
       await page.locator("#sort").selectOption("title");
       const titles = await visible().locator("h3").allTextContents();
       assert.deepEqual(titles, [...titles].sort((a,b)=>a.localeCompare(b,"en")));

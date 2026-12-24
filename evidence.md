@@ -4,11 +4,11 @@
 
 It depends on what you hold equal. A looped model has more computation per parameter, so comparing at equal size favors looping, and comparing at equal compute is the harder test.
 
-- **Equal compute:** mixed. Most recent mixture-of-experts recipes win, often with two loops, and so do a few redesigned dense models. Plain looping of dense language models tends to lose, and both dense scaling-law studies here favor no looping.
+- **Equal compute:** mixed. Most recent mixture-of-experts recipes win, often with two loops, and so do a few redesigned dense models. One [controlled study](https://arxiv.org/abs/2611.34821) finds that the network's shape explains such a win, not the reuse of weights. Plain looping of dense language models tends to lose, and both dense scaling-law studies here favor no looping.
 - **Equal parameters:** looping usually wins, but it spends more compute to do so.
 - **Loops added to a trained model:** contested. Results depend on the method and on whether the extra inference compute is counted.
 
-The tables are a selection of papers from this repository, last checked on December 23, 2026. Each row was checked against the full paper, because abstracts often leave out what was matched. The results have not been reproduced here. Most papers propose a looped method, so expect some bias toward positive results.
+The tables are a selection of papers from this repository, last checked on December 24, 2026. Each row was checked against the full paper, because abstracts often leave out what was matched. The results have not been reproduced here. Most papers propose a looped method, so expect some bias toward positive results.
 
 ## Equal training compute
 
@@ -25,6 +25,7 @@ The tables are a selection of papers from this repository, last checked on Decem
 | [RINS](https://arxiv.org/abs/2502.07503) | 300M to 1B, and SigLIP-B/16 | parameters, training FLOPs | Ahead on all six commonsense benchmarks at 600M; ImageNet 74.1% against 73.4% for SigLIP | Looping wins, at higher inference cost |
 | [Loop Scaling Laws](https://arxiv.org/abs/2609.40316) | MoE, 1.3B against 2.9B | training compute | Ties on BBH and GSM8K, but trails over 14 benchmarks (46.9% against 50.2%) with 1.8x the inference compute | Standard wins overall |
 | [Looped Models Done Right](https://arxiv.org/abs/2610.23036) | MoE, 8B (32B unrolled) | training and inference FLOPs | Better on DROP and GSM8K, equal on MATH500, and competitive elsewhere, with 75% fewer parameters | About even, at a quarter of the size |
+| [LoopTitan](https://arxiv.org/abs/2611.34821) | MoE, 1.3B and 3B | parameters, FLOPs, KV cache | The looped recipe beats the standard model, but an unlooped model of the same deeper, narrower shape keeps all of the gain | Tie: the shape wins, not the looping |
 | [Truncate or Not?](https://arxiv.org/abs/2610.26030) | nearly 600 runs | training compute | Two loops trail the standard model by 0.001 to 0.008 nats with 27% to 32% fewer non-embedding parameters; ahead only with 8% more compute | Standard wins narrowly |
 | [Gated Recurrent Transformer](https://arxiv.org/abs/2608.15062) | GPT-2 Small to Large range | FLOPs | Matches the small baseline and approaches the larger ones; overtakes the medium one when both train on twice the tokens | Mixed |
 | [Mixture-of-Recursions](https://arxiv.org/abs/2507.10524) | 135M to 1.7B | training FLOPs | Two loops win at 360M; three lose at 135M; both trail at 1.7B on the largest budget. Behind in a [later study's](https://arxiv.org/abs/2608.15062) rerun | Mixed |
@@ -63,6 +64,7 @@ Looping reuses layers, so at equal size the looped model generally does more com
 - **Check the scale.** Gains can shrink or grow with size: There Is No Free Loop finds a gain only at 0.8B, while LoopMoE's advantage grows from 3B to 9B. The scaling studies above are the best guide.
 - **Check the loop count.** SMELT wins with two loops, and LOOM does best with four or five. In Truncate or Not?, two is the best looped setting, but no looping is slightly better at equal compute.
 - **Check the domain.** Vision results depend on the task. At equal compute, Loo-P gains in 3D reconstruction but loses in class-to-image generation, and RINS gains in language but not in image classification.
+- **Look for a control of the same shape.** Matching budgets forces a looped model to be deeper and narrower. Without an unlooped model of that shape, the gain cannot be credited to looping.
 - **Check which experiment a number comes from.** RINS's largest ImageNet gain (77.3% to 79.6%) matches training examples, not compute. At equal compute, the gain is 0.7 points.
 - **Expect slower inference.** At equal FLOPs, LoopMoE takes about 9% longer per token than its baseline. In TaH2, two loops take about 2.2 to 2.4 times as long, and adaptive looping about 1.3 times.
 
