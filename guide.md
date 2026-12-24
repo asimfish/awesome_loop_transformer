@@ -10,7 +10,7 @@ A standard transformer passes its input through a stack of layers, and each laye
 
 A looped transformer reuses its layers instead. The output of the stack goes back in as input, and the same weights run again.
 
-![Input passes through the same three layers r times, feeding the hidden state back each time, before the output.](assets/overview.svg)
+![Animation: the input passes through the same three layers several times. The hidden state loops back each time, and the next-word prediction becomes more certain.](assets/overview.svg)
 
 Two layers run four times do as much work as eight layers, but store a quarter of the weights. The number of loops can also change after training, so one model can spend more effort on harder inputs.
 

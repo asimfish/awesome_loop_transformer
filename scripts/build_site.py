@@ -215,50 +215,8 @@ def document(title, body, page, scripts=""):
 '''
 
 
-OVERVIEW_ALT = "Input passes through the same three layers r times, feeding the hidden state back each time, before the output."
-
-
-def overview():
-    """Horizontal diagram: the logo's three layers with their output fed back to the input."""
-    slabs = "".join(f'<rect x="{x}" y="112" width="84" height="116" rx="12" fill="#f6f5ed"/>'
-                    f'<text x="{x + 42}" y="164" font-size="17">Layer</text><text x="{x + 42}" y="194" font-size="24" font-weight="700">{n}</text>'
-                    for n, x in enumerate((406, 508, 610), 1))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title">
-<title id="title">{esc(OVERVIEW_ALT)}</title>
-<rect width="1100" height="310" rx="16" fill="#132d35"/>
-<g font-family="Lato, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-<g fill="none" stroke-width="3" stroke="#9bb8bf"><path d="M256 170H384M716 170H828"/></g>
-<g fill="none" stroke-width="7" stroke="#63c7b2"><path d="M694 170H720A20 20 0 0 0 740 150V98A20 20 0 0 0 720 78H380A20 20 0 0 0 360 98V150A20 20 0 0 0 380 170H392"/></g>
-<path d="M390 159L404 170L390 181Z" fill="#63c7b2" stroke="#63c7b2" stroke-width="2" stroke-linejoin="round"/>
-<path d="M828 160L842 170L828 180Z" fill="#9bb8bf"/>
-<g fill="#1e3b44" stroke="#5d8588" stroke-width="1.5"><rect x="66" y="122" width="190" height="96" rx="12"/><rect x="844" y="122" width="190" height="96" rx="12"/></g>
-<g fill="#f6f5ed"><text x="161" y="166" font-size="24" font-weight="700">Input</text><text x="939" y="166" font-size="24" font-weight="700">Output</text></g>
-<g fill="#c7d8da" font-size="17"><text x="161" y="194">token embeddings</text><text x="939" y="194">next-token scores</text></g>
-<g fill="#182c33">{slabs}</g>
-<text x="550" y="54" fill="#8fd6c6" font-size="21" font-weight="700">Loop r times with the same weights</text>
-<text x="550" y="276" fill="#c7d8da" font-size="19">3 stored layers × r loops = 3r layers of computation</text>
-</g></svg>
-'''
-
-
-def mobile_overview():
-    """Vertical version for narrow screens."""
-    bars = "".join(f'<rect x="70" y="{y}" width="230" height="56" rx="12" fill="#f6f5ed"/>'
-                   f'<text x="185" y="{y + 36}" fill="#182c33" font-size="23" font-weight="700">Layer {n}</text>' for n, y in enumerate((142, 212, 282), 1))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="530" viewBox="0 0 480 530" role="img" aria-labelledby="title">
-<title id="title">{esc(OVERVIEW_ALT)}</title>
-<rect width="480" height="530" rx="16" fill="#132d35"/>
-<g font-family="Lato, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-<path d="M185 92V130M185 338V380" stroke="#9bb8bf" stroke-width="3"/><path d="M175 128L185 141L195 128ZM175 378L185 391L195 378Z" fill="#9bb8bf"/>
-<path d="M300 310H336A20 20 0 0 0 356 290V190A20 20 0 0 0 336 170H316" fill="none" stroke="#63c7b2" stroke-width="8"/>
-<path d="M317 158L302 170L317 182Z" fill="#63c7b2" stroke="#63c7b2" stroke-width="2" stroke-linejoin="round"/>
-<g fill="#1e3b44" stroke="#5d8588" stroke-width="1.5"><rect x="70" y="34" width="230" height="58" rx="12"/><rect x="70" y="392" width="230" height="58" rx="12"/></g>
-<g fill="#f6f5ed" font-size="23" font-weight="700"><text x="185" y="71">Input</text><text x="185" y="429">Output</text></g>
-{bars}
-<g fill="#8fd6c6" font-size="22" font-weight="700" text-anchor="start"><text x="374" y="226">Loop</text><text x="374" y="254">r times</text></g>
-<text x="240" y="496" fill="#c7d8da" font-size="18">3 stored layers × r loops = 3r layers of computation</text>
-</g></svg>
-'''
+OVERVIEW = runpy.run_path(str(ROOT / "scripts/build_overview.py"))
+OVERVIEW_ALT = OVERVIEW["ALT"]
 
 
 def title_link(p):
@@ -572,7 +530,7 @@ def build_index(papers):
   <div class="hero-copy"><p class="eyebrow">{esc(c["eyebrow"])}</p><h1 id="hero-title">{esc(c["headline"]).replace(chr(10), "<br>")}</h1><p class="lead">{esc(c["description"])}</p><div class="hero-actions"><a class="primary-link" href="#library">Explore the library ↓</a><a href="guide.html">Follow the reading guide →</a></div></div>
   <div class="collection-stats" aria-label="Collection overview"><div><strong>{total}</strong><span>curated references</span></div><div><strong>{len(c["categories"]):02d}</strong><span>research areas</span></div><p>Collection snapshot<br><time datetime="{esc(c["snapshot"])}">{esc(c["snapshot"])}</time></p></div>
 </section>
-<figure class="overview"><picture><source media="(max-width: 540px)" srcset="assets/overview-mobile.svg"><img src="assets/overview.svg" width="1100" height="310" alt="{OVERVIEW_ALT}"></picture></figure>
+<figure class="overview"><picture><source media="(max-width: 540px)" srcset="assets/overview-mobile.svg"><img src="assets/overview.svg" width="1100" height="416" alt="{OVERVIEW_ALT}"></picture></figure>
 <section class="library" id="library" aria-labelledby="library-title">
 <aside class="topic-panel js-only"><p class="eyebrow">Browse by topic</p><div class="categories" role="group" aria-label="Research topics">{sidebar}</div><p class="sidebar-note">One collection, several ways in.<br><a href="guide.html">Start with the introduction →</a></p></aside>
 <div class="library-main">
@@ -608,7 +566,7 @@ def main():
     outputs = {
         "README.md": build_readme(papers), "catalog.md": build_catalog(papers), "popular.md": build_popular(papers), "README_zh.md": build_readme_zh(papers),
         "index.html": build_index(papers), "guide.html": build_guide(),
-        "assets/overview.svg": overview(), "assets/overview-mobile.svg": mobile_overview(),
+        "assets/overview.svg": OVERVIEW["wide"](), "assets/overview-mobile.svg": OVERVIEW["narrow"](),
         # A script rather than JSON, because browsers block fetch() for pages opened from disk.
         "assets/abstracts.js": "window.LIBRARY_ABSTRACTS = " + json.dumps(shown, ensure_ascii=False, indent=0, sort_keys=True) + ";\n",
         "data/library.json": json.dumps(papers, ensure_ascii=False, indent=2) + "\n",

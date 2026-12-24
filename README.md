@@ -22,7 +22,7 @@ A **looped transformer** applies the same layers several times to the same token
 
 <picture>
   <source media="(max-width: 540px)" srcset="assets/overview-mobile.svg">
-  <img src="assets/overview.svg" alt="Input passes through the same three layers r times, feeding the hidden state back each time, before the output." width="100%">
+  <img src="assets/overview.svg" alt="Animation: the input passes through the same three layers several times. The hidden state loops back each time, and the next-word prediction becomes more certain." width="100%">
 </picture>
 
 ## What's inside

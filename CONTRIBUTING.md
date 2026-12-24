@@ -50,7 +50,8 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Comparisons with standard transformers | [evidence.md](evidence.md) |
 | Blog posts | [blogs.md](blogs.md); read the post first, and add a note if its evidence is thin |
 | Browser style and behavior | [assets/library.css](assets/library.css), [assets/library.js](assets/library.js) |
-| Page structure and overview diagram | [scripts/build_site.py](scripts/build_site.py) |
+| Page structure | [scripts/build_site.py](scripts/build_site.py) |
+| Animated overview diagram | [scripts/build_overview.py](scripts/build_overview.py) |
 | Logo | `assets/logo.svg`, `assets/logo-dark.svg`, `assets/favicon.svg`, and `MARK` in [scripts/build_site.py](scripts/build_site.py) |
 | Social card | [assets/banner.svg](assets/banner.svg), then render it to `assets/banner.png` at 1280 × 640 |
 | English report diagrams | [scripts/build_english_figures.py](scripts/build_english_figures.py) |
