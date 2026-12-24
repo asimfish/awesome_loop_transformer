@@ -125,4 +125,4 @@ Read the five core papers in this order. Each has notes in this repository:
 4. [LoopCoder-v2](reports/en/04_loopcoder_v2.md) runs loops in parallel to keep latency low.
 5. [Loop the Loopies!](reports/en/05_loop_the_loopies.md) beats a standard model given the same training time.
 
-Then read the [survey](survey/en/survey_en.md) for the wider picture, try one of the [open models](models.md), or [search all the papers](https://asimfish.github.io/awesome_loop_transformer/).
+For other explanations, including one with more than 30 diagrams, see these [blog posts](blogs.md). Then read the [survey](survey/en/survey_en.md) for the wider picture, try one of the [open models](models.md), or [search all the papers](https://asimfish.github.io/awesome_loop_transformer/).

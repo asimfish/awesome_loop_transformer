@@ -32,6 +32,7 @@ A **looped transformer** applies the same layers several times to the same token
 - **[Does looping win?](evidence.md)** 31 comparisons with standard transformers, with what each one holds equal.
 - **[Survey](survey/en/survey_en.md)**: what the research shows so far, in ten takeaways, and what is still open.
 - **[Open models and tools](models.md)**: 25 releases, with loop counts and licenses.
+- **[Blog posts](blogs.md)**: 13 explainers and hands-on tests, with what to keep in mind about each.
 - **[Slides](slides/beamer/loop_transformer_slides.pdf)**: a ready-made talk.
 - **Data**: [CSV](data/papers.csv), [JSON](data/library.json), [BibTeX](data/papers.bib), and an [Atom feed](https://asimfish.github.io/awesome_loop_transformer/feed.xml) of new papers.
 

@@ -284,6 +284,7 @@ def build_readme(papers):
     topics = "".join(f'| [{t["label"]}](catalog.md#{slug(t["name"])}) | {primary[t["name"]]} | '
                      f'{" · ".join(f"[{label}]({url[key]})" for label, key in t["start"])} |\n' for t in c["topics"])
     highlights = "".join(f"- {item}\n" for item in c["update"]["highlights"])
+    posts = count_rows("blogs.md", r"- \*\*\[.*https://")
     lists = (popular(papers, count=5), popular(papers, 365, "cited_recently", 5), popular(papers, 90, count=5))
     ranks = "".join("| " + " | ".join(f'[{short_name(p)}]({p["links"][0]["url"]})' for p in row) + " |\n" for row in zip(*lists))
     return f'''<p align="center">
@@ -320,6 +321,7 @@ A **looped transformer** applies the same layers several times to the same token
 - **[Does looping win?](evidence.md)** {count_rows("evidence.md")} comparisons with standard transformers, with what each one holds equal.
 - **[Survey](survey/en/survey_en.md)**: what the research shows so far, in ten takeaways, and what is still open.
 - **[Open models and tools](models.md)**: {count_rows("models.md")} releases, with loop counts and licenses.
+- **[Blog posts](blogs.md)**: {posts} explainers and hands-on tests, with what to keep in mind about each.
 - **[Slides](slides/beamer/loop_transformer_slides.pdf)**: a ready-made talk.
 - **Data**: [CSV](data/papers.csv), [JSON](data/library.json), [BibTeX](data/papers.bib), and an [Atom feed]({SITE_URL}feed.xml) of new papers.
 

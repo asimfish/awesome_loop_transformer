@@ -1,4 +1,4 @@
-name: Suggest a paper or model
+name: Suggest a paper, model, or blog post
 description: Point us to work that is missing from the collection
 title: "[paper] "
 labels: [paper]
@@ -7,7 +7,7 @@ body:
     id: link
     attributes:
       label: Link
-      description: An arXiv, publisher, or model page.
+      description: An arXiv, publisher, model, or blog page.
       placeholder: https://arxiv.org/abs/2502.05171
     validations:
       required: true
@@ -30,6 +30,7 @@ body:
         - "Surveys"
         - "Related: Latent Reasoning Beyond Looping"
         - Open model or tool
+        - Blog post
         - Not sure
     validations:
       required: true

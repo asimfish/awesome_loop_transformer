@@ -26,6 +26,7 @@
 - **[入门介绍](guide.md)**：十分钟讲清原理，附一个可以自己运行的小例子（英文）。
 - **[逐篇解读](reports/zh/)**：五篇核心论文，每篇开头有速览和示意图，结尾有术语小词典（[合订 PDF](reports/pdf/awesome_loop_transformer_report_zh.pdf)）。
 - **[热门论文](popular.md)**：按本库论文之间的引用排名，包括领域内被引最多、上升最快和最新受关注的论文（英文）。
+- **[博客文章](blogs.md)**：13 篇讲解、实测和讨论，并注明阅读时要注意什么（英文）。
 - **[循环真的更好吗](evidence.md)**：循环模型与标准 Transformer 的对比，逐条注明匹配条件（英文）。
 - **[开源模型与工具](models.md)**：循环次数、训练量和许可证（英文）。
 - **幻灯片**：[在线版](https://asimfish.github.io/awesome_loop_transformer/slides/html/)、[可编辑 PPTX](slides/pptx/awesome_loop_transformer_slides_zh.pptx)、[英文 Beamer](slides/beamer/loop_transformer_slides.pdf)。

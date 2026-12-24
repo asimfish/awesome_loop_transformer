@@ -256,6 +256,8 @@ def command_links(args):
         for url in (row["code"], "" if row["arxiv"] else row["link"]):
             if url:
                 urls.setdefault(url, row["title"])
+    for title, url in re.findall(r"\*\*\[([^\]]+)\]\((https://[^)]+)\)", (ROOT / "blogs.md").read_text(encoding="utf-8")):
+        urls.setdefault(url, title)
     with ThreadPoolExecutor(16) as pool:
         statuses = dict(zip(urls, pool.map(link_status, urls)))
     dead = [url for url, status in statuses.items() if status in (404, 410)]

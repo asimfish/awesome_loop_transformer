@@ -48,6 +48,7 @@ Edit its row in [data/papers.csv](data/papers.csv) and rebuild. Support correcti
 | Chinese guide | [data/readme_zh.md](data/readme_zh.md) |
 | Models and tools | [models.md](models.md) |
 | Comparisons with standard transformers | [evidence.md](evidence.md) |
+| Blog posts | [blogs.md](blogs.md); read the post first, and add a note if its evidence is thin |
 | Browser style and behavior | [assets/library.css](assets/library.css), [assets/library.js](assets/library.js) |
 | Page structure and overview diagram | [scripts/build_site.py](scripts/build_site.py) |
 | Logo | `assets/logo.svg`, `assets/logo-dark.svg`, `assets/favicon.svg`, and `MARK` in [scripts/build_site.py](scripts/build_site.py) |
