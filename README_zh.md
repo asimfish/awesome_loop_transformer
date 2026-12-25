@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-647-17675d" alt="647 篇论文"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2026--12--23-17675d" alt="更新于 2026-12-23"></a>
+  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-658-17675d" alt="658 篇论文"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2026--12--24-17675d" alt="更新于 2026-12-24"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_4.0-596d75" alt="许可：CC BY 4.0"></a>
 </p>
 
@@ -21,10 +21,12 @@
 
 ## 内容
 
-- **[论文浏览器](https://asimfish.github.io/awesome_loop_transformer/)**：按标题、作者或主题搜索 647 篇论文并查看摘要，也可以看[完整列表](catalog.md)（英文）。
+- **[论文浏览器](https://asimfish.github.io/awesome_loop_transformer/)**：按标题、作者或主题搜索 658 篇论文并查看摘要，也可以看[完整列表](catalog.md)（英文）。
 - **[综述](survey/zh/survey_zh.md)**：发展脉络、十条结论、常见误读和未解问题（[PDF](survey/zh/survey_zh.pdf)）。
 - **[入门介绍](guide.md)**：十分钟讲清原理，附一个可以自己运行的小例子（英文）。
 - **[逐篇解读](reports/zh/)**：五篇核心论文，每篇开头有速览和示意图，结尾有术语小词典（[合订 PDF](reports/pdf/awesome_loop_transformer_report_zh.pdf)）。
+- **[热门论文](popular.md)**：按本库论文之间的引用排名，包括领域内被引最多、上升最快和最新受关注的论文（英文）。
+- **[博客文章](blogs.md)**：13 篇讲解、实测和讨论，并注明阅读时要注意什么（英文）。
 - **[循环真的更好吗](evidence.md)**：循环模型与标准 Transformer 的对比，逐条注明匹配条件（英文）。
 - **[开源模型与工具](models.md)**：循环次数、训练量和许可证（英文）。
 - **幻灯片**：[在线版](https://asimfish.github.io/awesome_loop_transformer/slides/html/)、[可编辑 PPTX](slides/pptx/awesome_loop_transformer_slides_zh.pptx)、[英文 Beamer](slides/beamer/loop_transformer_slides.pdf)。
@@ -37,7 +39,7 @@
 截至 2026 年 12 月，数字均由论文作者报告。
 
 - **循环已进入主流模型。** [Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) 把 24 层中的中间 12 层运行 3 次。
-- **同等算力下可以胜出，但并非总是如此。** 69B 和 51B 的[循环 MoE](https://arxiv.org/abs/2611.34276) 胜过同预算基线；而一项[近 600 次训练的缩放研究](https://arxiv.org/abs/2610.26030)略微支持不循环。
+- **同等算力下可以胜出，但并非总是如此。** 69B 和 51B 的[循环 MoE](https://arxiv.org/abs/2611.34276) 胜过同预算基线；一项最大 3B 的[对照研究](https://arxiv.org/abs/2611.34821)则把这类收益归因于网络形状，而不是权重复用。
 - **推理速度正在改善。** [LoopMax](https://arxiv.org/abs/2612.11533) 用浅层循环起草 token，报告相对自回归解码平均加速 9.9 倍。
 - **一次循环不等于一步推理。** 在开源模型中，后面的循环只[改变 3%–22%](https://arxiv.org/abs/2612.25599) 的生成 token。
 - **安全性随循环次数变化。** 只在最大深度上做对齐时，[一次循环](https://arxiv.org/abs/2612.32260)可能最缺乏保护。
@@ -56,7 +58,7 @@
 
 ## 十条结论（简版）
 
-1. **训练算力相同时循环可以胜出，主要是在 MoE 模型中。** 普通稠密模型往往小幅落后。
+1. **训练算力相同时循环可以胜出，主要是在 MoE 模型中。** 但收益可能来自网络形状；普通稠密模型往往落后。
 2. **两次循环是常见选择，不是定律。** 更好的设计在三到五次时仍有收益。
 3. **算力受限时，循环中间的层。** 首尾各层分工专门，中间的层更容易复用。
 4. **给已训练的模型加循环有用，但要把算力算进去。** 计入算力后，收益会缩小甚至消失。

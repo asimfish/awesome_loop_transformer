@@ -2,7 +2,7 @@
 title: "Looped Transformers and Recurrent Depth: A Survey"
 subtitle: "How transformers that reuse their layers work, when they win, and what they cost"
 author: "awesome_loop_transformer project"
-date: "2026-12-23 (second edition; first edition 2026-09-06)"
+date: "2026-12-24 (second edition; first edition 2026-09-06)"
 ---
 
 # Summary
@@ -12,7 +12,7 @@ A looped transformer runs the same layers several times, so it can compute more 
 What the evidence supports in December 2026:
 
 - **At equal size, looping usually wins.** It also does more computation, so this says little about efficiency.
-- **At equal training compute, results are split.** Several mixture-of-experts recipes beat standard models. Plain looping of dense language models tends to lose, by a little or a lot depending on the study and the loop count.
+- **At equal training compute, results are split.** Several mixture-of-experts recipes beat standard models, although a controlled study at up to 3B parameters credits the network's shape, not the reuse of weights. Plain looping of dense language models tends to lose, by a little or a lot depending on the study and the loop count.
 - **Inference is where the cost lands.** Each loop adds time and, by default, another key-value cache. Speculative decoding and cache compression recover much of it.
 - **A loop is not a reasoning step.** Later loops mostly sharpen a prediction that is already there. In open looped models, longer written reasoning helps more than extra loops at equal compute.
 - **Behavior changes with the loop count.** This includes safety, so a model must be tested at every depth it can run at.
@@ -89,7 +89,9 @@ In 2026, several mixture-of-experts recipes got past this. [Loopie](https://arxi
 
 The result is not universal. In a [scaling study of nearly 600 runs](https://arxiv.org/abs/2610.26030), no looping is narrowly best at equal compute. Two loops trail by 0.001 to 0.008 nats while storing 27% to 32% fewer non-embedding parameters. [Loo-P](https://arxiv.org/abs/2611.36567) narrows the gap in language without closing it, and [one looped mixture-of-experts model](https://arxiv.org/abs/2609.40316) trails a standard one on average over 14 benchmarks.
 
-There is no agreed explanation for the wins. Loopie points to memory: looping stores fewer activations, which allows larger batches per device and wider layers. SMELT finds that the second pass moves attention away from uninformative tokens. The [comparison page](../../evidence.md) lists 30 results with what each one holds equal.
+What causes the wins is in dispute. Loopie points to memory: looping stores fewer activations, which allows larger batches per device and wider layers. SMELT finds that the second pass moves attention away from uninformative tokens. [LoopTitan](https://arxiv.org/abs/2611.34821) tests the question directly. It takes a SMELT-style recipe and trains a control with the same deeper, narrower shape but no reused weights. The control keeps all of the gain, so reuse itself adds almost nothing. Part of the gain comes from a learning-rate effect that disappears with a different optimizer. The study covers one recipe, at 1.3B and 3B parameters, and measures test loss only, so larger models remain an open question.
+
+The [comparison page](../../evidence.md) lists 31 results with what each one holds equal.
 
 ## 4.2 Two loops is a common choice, not a law
 
@@ -216,7 +218,7 @@ The [model directory](../../models.md) covers more releases, with licenses. For 
 
 1. **More than two loops at scale.** LOOM's gains at four and five loops are at 700M. In October, a [looped mixture-of-experts model](https://arxiv.org/abs/2610.23036) that stores 75% fewer parameters beat a 112-layer standard one on two benchmarks at equal compute and stayed competitive on others. Nothing comparable exists at frontier size.
 2. **The full bill.** Few papers report training time, inference latency, memory, and energy together. Without all four, a win on one can hide a loss on another.
-3. **Why looping helps when it does.** Memory savings, attention changes, and easier optimization have each been proposed. No study separates them.
+3. **Why looping helps when it does.** In mixture-of-experts models of up to 3B parameters, [LoopTitan](https://arxiv.org/abs/2611.34821) traces the gain to network shape and learning rate, not to reused weights. Nobody has run the same control at larger sizes, for other recipes, or on downstream tasks.
 4. **Halting that saves time in practice.** Gains must survive batched generation.
 5. **Better uses of the same compute.** Running the last loop twice in parallel [beat adding another loop](https://arxiv.org/abs/2612.04683) in 11 of 12 settings at 150M to 500M parameters. Spending compute on [longer internal sequences](https://arxiv.org/abs/2607.08186) is another rival that has been tested above 100B. Direct comparisons are missing.
 6. **Oversight of hidden reasoning.** Text may not show the computation, and tools for reading hidden states depend heavily on the layer and method used.
@@ -231,7 +233,7 @@ In September 2026, The Information reported that GPT-6 Astra uses recurrent dept
 
 # 8. Conclusion
 
-Looping is now a real option for training language models, with clear conditions. It pays off most reliably in mixture-of-experts models with two or a few loops, and shows promise in tasks that refine one answer. Plain looping does not make a dense model cheaper to train, it does not add knowledge, and it moves cost to inference.
+Looping is now a real option for training language models, with clear conditions. Its best results at equal training compute are in mixture-of-experts models with two or a few loops, though a standard model of the same shape may do as well. It also shows promise in tasks that refine one answer. Plain looping does not make a dense model cheaper to train, it does not add knowledge, and it moves cost to inference.
 
 For anyone building with it, three habits prevent most mistakes: state what is held equal in every comparison, measure latency and memory on the target hardware, and test accuracy and safety at every loop count the model can run.
 
@@ -255,7 +257,7 @@ The first edition was dated September 6, 2026, with updates in November and Dece
 
 | September view | View now |
 |---|---|
-| Looping has passed the test of equal compute | True for several mixture-of-experts recipes; plain dense models still tend to lose |
+| Looping has passed the test of equal compute | Several mixture-of-experts recipes win, but the network's shape may explain the gain; plain dense models still tend to lose |
 | Two loops is the answer under a fixed budget | Two is the most common choice; better designs gain from three to five |
 | Retrofitting is nearly free | Gains are real, but they shrink or vanish once compute is counted |
 | Inference cost splits into latency, memory, and quantization | Speculative decoding from early loops is now the main answer |
@@ -267,7 +269,7 @@ Two figures were also corrected. Gains from gated looping of Qwen3-4B continue a
 
 # Appendix C: Method and sources
 
-- **Papers.** The collection comes from arXiv searches repeated through December 23, 2026, and from public reading lists. It has 647 entries. This survey cites the ones that bear most directly on its conclusions.
+- **Papers.** The collection comes from arXiv searches repeated through December 24, 2026, and from public reading lists. It has 658 entries. This survey cites the ones that bear most directly on its conclusions.
 - **Numbers.** They come from the cited paper's abstract or full text, or from a model card where one is linked. The five core papers and every paper on the comparison page were checked in full text.
 - **Limits.** Most sources are preprints by the authors of the method being tested. None of the published results are reproduced here. The introduction reports a small experiment of our own.
 

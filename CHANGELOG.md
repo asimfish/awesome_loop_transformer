@@ -2,6 +2,15 @@
 
 Notable changes to the collection, newest first. Dates are collection snapshots.
 
+## 2026-12-24
+
+- **New [popular papers](popular.md) page.** It ranks papers by citations from the other papers in this collection, not by total citations, and lists the leaders, rising papers, new papers that are already noticed, and the top three in each topic. The website can sort by the same counts.
+- **Added LoopTitan to the survey, introduction, and [comparison page](evidence.md).** It trains an unlooped control of the same shape and finds that the shape, not the reuse of weights, explains the gain of one looped mixture-of-experts recipe. The survey had said that no study separates the two.
+- **New [blog posts](blogs.md) page:** 13 explainers, tests, and debates, each with what to keep in mind.
+- **Animated overview diagram.** The hidden state now moves through the layers and loops back while the prediction sharpens. It stays still for readers who prefer reduced motion.
+- Added 11 papers that the collection had missed, found by comparing it with [Awesome Loop Models](https://github.com/huskydoge/Awesome-Loop-Models). The catalog now has 658 entries.
+- `python3 src/catalog.py citations` updates the counts from Semantic Scholar.
+
 ## 2026-12-23.2
 
 - **New [introduction](guide.md).** It replaces the short reading guide and explains how looping works, how to choose a design, and how to compare fairly. It includes a small experiment of our own, with [code](examples/tiny_loop.py) that runs on a CPU: a looped model with a quarter of the parameters matches a standard one at following a chain, and recalls far fewer facts.

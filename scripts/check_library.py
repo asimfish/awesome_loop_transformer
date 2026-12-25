@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIMARY = ["README.md", "catalog.md", "guide.md", "models.md", "evidence.md", "CONTRIBUTING.md", "CHANGELOG.md", "index.html", "guide.html", "data/library.json",
+PRIMARY = ["README.md", "catalog.md", "popular.md", "guide.md", "models.md", "evidence.md", "blogs.md", "CONTRIBUTING.md", "CHANGELOG.md", "index.html", "guide.html", "data/library.json",
            "assets/overview.svg", "assets/overview-mobile.svg", "assets/favicon.svg", "assets/logo.svg", "assets/logo-dark.svg", "assets/banner.svg",
            "feed.xml", "sitemap.xml"]
 CJK = re.compile(r"[\u3400-\u9fff]")

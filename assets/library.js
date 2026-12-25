@@ -71,6 +71,11 @@
     if (mode === "title") current.sort((a, b) => a.title.localeCompare(b.title, "en"));
     else if (mode === "oldest") current.sort((a, b) => a.published.localeCompare(b.published) || a.title.localeCompare(b.title, "en"));
     else if (mode === "newest") current.sort((a, b) => b.published.localeCompare(a.published) || a.title.localeCompare(b.title, "en"));
+    else if (mode === "cited") current.sort((a, b) => b.cited_here - a.cited_here || b.cited_total - a.cited_total || a.title.localeCompare(b.title, "en"));
+    else if (mode === "rising") {
+      current = current.filter(p => p.published >= data.yearAgo);
+      current.sort((a, b) => b.cited_recently - a.cited_recently || b.cited_here - a.cited_here || b.cited_total - a.cited_total || a.title.localeCompare(b.title, "en"));
+    }
     // The default keeps catalog order: core readings, then newest first.
     render();
     if (updateURL) syncURL();

@@ -2,15 +2,15 @@
 
 [Back to the overview](README.md) · [Search with abstracts and filters](https://asimfish.github.io/awesome_loop_transformer/#library)
 
-647 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
+658 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
 
 The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints.
 
-- **Foundations & theory:** [Foundations & Precursors](#foundations-precursors) (34), [Theory: Expressivity, ICL & Length Generalization](#theory-expressivity-icl-length-generalization) (58)
-- **Architectures & pretraining:** [Scaled Pretraining](#scaled-pretraining) (79), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83)
-- **Training & adaptation:** [Stability & Training Theory](#stability-training-theory) (28), [Retrofitting & Training-Free](#retrofitting-training-free) (33), [Post-Training & RL for Looped Models](#post-training-rl-for-looped-models) (22)
+- **Foundations & theory:** [Foundations & Precursors](#foundations-precursors) (36), [Theory: Expressivity, ICL & Length Generalization](#theory-expressivity-icl-length-generalization) (59)
+- **Architectures & pretraining:** [Scaled Pretraining](#scaled-pretraining) (80), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83)
+- **Training & adaptation:** [Stability & Training Theory](#stability-training-theory) (28), [Retrofitting & Training-Free](#retrofitting-training-free) (35), [Post-Training & RL for Looped Models](#post-training-rl-for-looped-models) (22)
 - **Inference & efficiency:** [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (74), [Adaptive Computation & Halting](#adaptive-computation-halting) (31)
-- **Analysis & applications:** [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (43), [Applications & Cross-Modal](#applications-cross-modal) (125)
+- **Analysis & applications:** [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (44), [Applications & Cross-Modal](#applications-cross-modal) (129)
 - **Surveys & related reasoning:** [Surveys](#surveys) (7), [Related: Latent Reasoning Beyond Looping](#related-latent-reasoning-beyond-looping) (30)
 
 <a id="foundations-precursors"></a>
@@ -37,6 +37,7 @@ Universal Transformers, adaptive computation, deep equilibrium models, and early
 - [Recurrent Vision Transformer for Solving Visual Reasoning Problems](https://arxiv.org/abs/2111.14576) (arXiv, 2021-11)
 - [Sliced Recursive Transformer](https://arxiv.org/abs/2111.05297) (ECCV, 2022) · [Code](https://github.com/szq0214/SReT)
 - [On Training Implicit Models](https://arxiv.org/abs/2111.05177) (NeurIPS, 2021)
+- [The Neural Data Router: Adaptive Control Flow in Transformers Improves Systematic Generalization](https://arxiv.org/abs/2110.07732) (ICLR, 2022) · [Code](https://github.com/robertcsordas/ndr)
 - [The Devil is in the Detail: Simple Tricks Improve Systematic Generalization of Transformers](https://arxiv.org/abs/2108.12284) (EMNLP, 2021)
 - [Recurrent multiple shared layers in Depth for Neural Machine Translation](https://arxiv.org/abs/2108.10417) (arXiv, 2021-08)
 - [PonderNet: Learning to Ponder](https://arxiv.org/abs/2107.05407) (ICML Workshop, 2021)
@@ -44,6 +45,7 @@ Universal Transformers, adaptive computation, deep equilibrium models, and early
 - [Lessons on Parameter Sharing across Layers in Transformers](https://arxiv.org/abs/2104.06022) (arXiv, 2021-04)
 - [The Uncanny Similarity of Recurrence and Depth](https://arxiv.org/abs/2102.11011) (arXiv, 2021-02)
 - [Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers](https://arxiv.org/abs/2101.00234) (EMNLP Findings, 2021) · [Code](https://github.com/machelreid/subformer)
+- [Parameter Efficient Multimodal Transformers for Video Representation Learning](https://arxiv.org/abs/2012.04124) (ICLR, 2021)
 - [Multiscale Deep Equilibrium Models](https://arxiv.org/abs/2006.08656) (NeurIPS, 2020) · [Code](https://github.com/locuslab/mdeq)
 - [Depth-Adaptive Transformer](https://arxiv.org/abs/1910.10073) (ICLR, 2020)
 - [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://arxiv.org/abs/1909.11942) (ICLR, 2020) · [Code](https://github.com/google-research/ALBERT)
@@ -63,6 +65,7 @@ Universal Transformers, adaptive computation, deep equilibrium models, and early
 What looped models can represent, learn in context, and extrapolate to.
 
 - [When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers](https://arxiv.org/abs/2612.33405) (arXiv, 2026-12) · [Code](https://github.com/haonan-xiao/looped-overthinking)
+- [Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences](https://arxiv.org/abs/2612.30035) (arXiv, 2026-12)
 - [How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks](https://arxiv.org/abs/2612.29078) (ICLR, 2027)
 - [PoFormer: Recurrent Pointer Addressing for Length Generalization](https://arxiv.org/abs/2612.19518) (NeurIPS Workshop, 2026)
 - [When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers](https://arxiv.org/abs/2612.15632) (arXiv, 2026-12)
@@ -147,6 +150,7 @@ Recurrent-depth language models trained from scratch, including looped mixture-o
 - [MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477) (arXiv, 2026-11)
 - [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567) (arXiv, 2026-11)
 - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) (arXiv, 2026-11) · [Code](https://github.com/hustvl/MoLT)
+- [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821) (arXiv, 2026-11) · [Code](https://github.com/datamllab/LoopTitan)
 - [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](https://arxiv.org/abs/2611.34276) (arXiv, 2026-11) · [Code](https://github.com/lxi01766/Scaling-Looped-MoE-Language-Models-under-Matched-Budgets-Information-Flow-and-Parameter-Allocation)
 - [InfuseLoop: Cross-Trajectory Latent Injection for Scalable Parallel Looped Transformers](https://arxiv.org/abs/2611.22426) (arXiv, 2026-11)
 - [Loopback Transformer: Towards a Unified View of Residual Looped Transformers](https://arxiv.org/abs/2611.07226) (arXiv, 2026-11) · [Code](https://github.com/yancyou/Loopback)
@@ -355,6 +359,7 @@ Adding loops to, or distilling them into and out of, pretrained models.
 - [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273) (arXiv, 2026-11)
 - [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://arxiv.org/abs/2611.38227) (arXiv, 2026-11) · [Code](https://github.com/Visionary-Laboratory/LoopVGGT)
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](https://arxiv.org/abs/2611.31094) (arXiv, 2026-11) · [Code](https://github.com/NUS-HPC-AI-Lab/LoopRes)
+- [Folding Language Models into Themselves](https://arxiv.org/abs/2611.18113) (arXiv, 2026-11) · [Code](https://github.com/myboker/concertina)
 - [Extending Reasoning in Typed Decision Models via Looping](https://arxiv.org/abs/2611.07736) (arXiv, 2026-11)
 - [There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?](https://arxiv.org/abs/2610.42030) (arXiv, 2026-10)
 - [One Model, Two Paths: Balancing Single-Pass and Looped Performance in Language Models](https://arxiv.org/abs/2610.33517) (arXiv, 2026-10)
@@ -362,6 +367,7 @@ Adding loops to, or distilling them into and out of, pretrained models.
 - [UpLoop: Upcycling Large Language Models with Gated Loop](https://arxiv.org/abs/2610.25004) (arXiv, 2026-10)
 - [Retrofitting Recurrent Vision-Language Models from Pretrained Backbones](https://arxiv.org/abs/2610.22075) (arXiv, 2026-10) · [Code](https://madhavesdios.github.io/recurrent-vlms)
 - [Decoding Looped Transformers Better for (Almost) Free](https://arxiv.org/abs/2610.02185) (arXiv, 2026-10)
+- [Programs-of-Layers in LLMs through the Lens of Cortical Areas](https://arxiv.org/abs/2609.31360) (arXiv, 2026-09) · [Code](https://github.com/DATEXIS/RE-PoLar)
 - [LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models](https://arxiv.org/abs/2609.24196) (EMNLP, 2026)
 - [Training-Free Hidden-State Refinement for Flow-Matching Image Generators](https://arxiv.org/abs/2608.29160) (AAAI, 2027) · [Code](https://github.com/a1443356159/looped-flow-matching)
 - [Recirculation](https://arxiv.org/abs/2608.17981) (arXiv, 2026-08)
@@ -579,6 +585,7 @@ What each loop computes, and how depth affects safety and privacy.
 - [The Ignition Is Real, and It Lives at the Readout: Latent composition, difficulty-clocked ignition, and the interface-constituted commit in a recurrent-depth reasoner](https://arxiv.org/abs/2608.03263) (arXiv, 2026-08) · [Code](https://github.com/primecalibre-research/ltg-replication-receipts)
 - [Operational Proto-Introspection in Looped Language Models: Reading Correctness Before the Answer](https://arxiv.org/abs/2607.18553) (arXiv, 2026-07)
 - [Observable Patterns Are Not Explanations: A Causal-Geometric Analysis of Latent Reasoning Models](https://arxiv.org/abs/2606.12689) (arXiv, 2026-06) · [Code](https://github.com/darpanaswal/InterpretingLatents)
+- [Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models](https://arxiv.org/abs/2605.06510) (ICML, 2026) · [Code](https://github.com/amirbalef/is_one_layer_enough)
 - [A Mechanistic Analysis of Looped Reasoning Language Models](https://arxiv.org/abs/2604.11791) (NeurIPS, 2026)
 - [Reading Human Preference from Looped Transformer Internal States](https://arxiv.org/abs/2604.09870) (arXiv, 2026-04)
 - [Step-resolved data attribution for looped transformers](https://arxiv.org/abs/2602.10097) (arXiv, 2026-02) · [Code](https://github.com/gkaissis/step-decomposed-influence-oss)
@@ -594,6 +601,7 @@ What each loop computes, and how depth affects safety and privacy.
 
 Vision, diffusion, robotics, science, and recommendation.
 
+- [Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology](https://arxiv.org/abs/2612.33832) (arXiv, 2026-12)
 - [How Should We Loop a Video Diffusion Transformer?](https://arxiv.org/abs/2612.32796) (arXiv, 2026-12)
 - [Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling](https://arxiv.org/abs/2612.29763) (arXiv, 2026-12)
 - [OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers](https://arxiv.org/abs/2612.28420) (arXiv, 2026-12)
@@ -655,6 +663,7 @@ Vision, diffusion, robotics, science, and recommendation.
 - [HistoLoop: Coarse-to-Fine Spatial Context Integration with a Looped Transformer for Histology-Based Spatial Gene Expression Prediction](https://arxiv.org/abs/2610.28339) (arXiv, 2026-10)
 - [Exploring Recurrent-Depth Language Models for Multitask Clinical Text Processing](https://arxiv.org/abs/2610.27559) (arXiv, 2026-10)
 - [recAMPLIFY: Large-Scale Pretraining of Recursive Protein Language Models](https://arxiv.org/abs/2610.26747) (arXiv, 2026-10) · [Code](https://github.com/chandar-lab/AMPLIFY/tree/recamplify)
+- [AdaLoop: Thinking with the Vision Encoder](https://arxiv.org/abs/2610.21323) (arXiv, 2026-10) · [Code](https://github.com/xrhan/AdaLoop)
 - [LoopREG: Representation Supervision Enables Test-Time Recurrent Depth in Diffusion Transformers](https://arxiv.org/abs/2610.17877) (arXiv, 2026-10)
 - [Chain Dimension Scaling: Communication-Efficient Loop-Style Scaling for Industrial Short-Video Ranking](https://arxiv.org/abs/2610.16415) (arXiv, 2026-10)
 - [Recurrent In-Context Learning for Tabular Foundation Models](https://arxiv.org/abs/2610.14998) (arXiv, 2026-10)
@@ -684,6 +693,7 @@ Vision, diffusion, robotics, science, and recommendation.
 - [Same path, different walk: a mechanistic comparison of looped and stacked transformer encoders on 12-lead ECG](https://arxiv.org/abs/2609.15498) (arXiv, 2026-09)
 - [FlowTSFM: Turning Encoder Depth into Quantile Transport](https://arxiv.org/abs/2609.13640) (arXiv, 2026-09)
 - [LoopVAE: Recurrent Depth Across Scales for Visual Tokenization](https://arxiv.org/abs/2609.11516) (arXiv, 2026-09)
+- [Reason Through the Latent! Making Latent Visual Reasoning Necessary](https://arxiv.org/abs/2609.06746) (arXiv, 2026-09)
 - [Looped Language Models Improve Compositional Tool Calling](https://arxiv.org/abs/2608.18171) (arXiv, 2026-08)
 - [bioMoR: Biology-Guided Mixture-of-Recursions for Effective Genomic Learning](https://arxiv.org/abs/2608.06727) (arXiv, 2026-08)
 - [Training Crossroads for Recurrent Vision Transformers: Recurrence, Neural ODEs, and Deep Supervision](https://arxiv.org/abs/2608.04879) (arXiv, 2026-08)
@@ -704,6 +714,7 @@ Vision, diffusion, robotics, science, and recommendation.
 - [Fixed-Point Masked Generative Modeling](https://arxiv.org/abs/2605.31215) (arXiv, 2026-05) · [Code](https://github.com/andreamiele/fp-mgm)
 - [Déjà View: Looping Transformers for Multi-View 3D Reconstruction](https://arxiv.org/abs/2605.30215) (NeurIPS, 2026) · [Code](https://github.com/nv-tlabs/dvlt)
 - [Recursive Vision Transformer with Dynamic Depth and Width Adjustment for Resource-Efficient Image Semantic Communication](https://arxiv.org/abs/2606.00114) (arXiv, 2026-05)
+- [PERL: Parameter Efficient Reasoning in CLIP Latent Space](https://arxiv.org/abs/2605.18464) (arXiv, 2026-05)
 - [One Pass Is Not Enough: Recursive Latent Refinement for Generative Models](https://arxiv.org/abs/2605.15309) (arXiv, 2026-05)
 - [Investigating Single-Block Recurrence in Vision Transformers for Image Recognition](https://arxiv.org/abs/2605.10661) (arXiv, 2026-05)
 - [LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models](https://arxiv.org/abs/2605.09948) (arXiv, 2026-05)

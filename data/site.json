@@ -34,7 +34,7 @@
     ]
   ],
   "coreLabel": "Five core papers",
-  "snapshot": "2026-12-23",
+  "snapshot": "2026-12-24",
   "topics": [
     {
       "name": "Foundations & Precursors",
@@ -301,7 +301,7 @@
     "date": "December 2026",
     "highlights": [
       "**Looping is in mainstream models.** [Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) runs the middle 12 of its 24 layers three times.",
-      "**It can win at equal compute, but not always.** [Looped mixture-of-experts models](https://arxiv.org/abs/2611.34276) of 69B and 51B parameters beat matched baselines, while a [scaling study of nearly 600 runs](https://arxiv.org/abs/2610.26030) narrowly favors no looping.",
+      "**It can win at equal compute, but not always.** [Looped mixture-of-experts models](https://arxiv.org/abs/2611.34276) of 69B and 51B parameters beat matched baselines. A [controlled study](https://arxiv.org/abs/2611.34821) at up to 3B traces such gains to the network's shape, not to reused weights.",
       "**Inference is catching up.** [LoopMax](https://arxiv.org/abs/2612.11533) uses early loops to draft tokens and reports a 9.9x average speedup over autoregressive decoding.",
       "**A loop is not a reasoning step.** In open models, a later loop [replaces only 3% to 22%](https://arxiv.org/abs/2612.25599) of generated tokens.",
       "**Safety depends on loop count.** Alignment trained only at full depth can be [weakest at a single loop](https://arxiv.org/abs/2612.32260)."

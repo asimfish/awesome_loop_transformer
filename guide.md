@@ -10,7 +10,7 @@ A standard transformer passes its input through a stack of layers, and each laye
 
 A looped transformer reuses its layers instead. The output of the stack goes back in as input, and the same weights run again.
 
-![Input passes through the same three layers r times, feeding the hidden state back each time, before the output.](assets/overview.svg)
+![Animation: the input passes through the same three layers several times. The hidden state loops back each time, and the next-word prediction becomes more certain.](assets/overview.svg)
 
 Two layers run four times do as much work as eight layers, but store a quarter of the weights. The number of loops can also change after training, so one model can spend more effort on harder inputs.
 
@@ -87,7 +87,7 @@ These are sensible starting points from published results. The [survey](survey/e
 | Loop count at inference | Fixed, unless you train for more | Quality is only reliable at depths the model was trained on |
 | Update size | Divide by the number of loops | Repeated updates from shared layers add up |
 | Gradients | Through every loop, if memory allows | It beats cutting them off early at equal compute |
-| Type of model | Mixture of experts | This is where looping has won at equal training compute |
+| Type of model | Mixture of experts | This is where looping has won at equal training compute, though the [network's shape](https://arxiv.org/abs/2611.34821) may explain it |
 
 ## When to use looping
 
@@ -108,12 +108,12 @@ It is a poor fit when:
 Most wrong conclusions about looping come from one of these mistakes:
 
 1. **Comparing only at equal size.** The looped model did more work. Also compare it with a standard model that costs the same to train, and with one that costs the same to run.
-2. **Leaving out the unlooped control.** If you fine-tune a model and add loops, fine-tune it without loops too. Otherwise you cannot tell which change helped.
+2. **Leaving out the unlooped control.** If you fine-tune a model and add loops, fine-tune it without loops too. Otherwise you cannot tell which change helped. If you train from scratch, include an unlooped model of the same shape.
 3. **Counting FLOPs but not time.** Equal FLOPs can mean different training times and different latency.
 4. **Reading a loop as a reasoning step.** In open language models, later loops mostly sharpen a prediction the model already had.
 5. **Testing at one depth.** Accuracy and safety both change with the loop count. Test every depth you will allow.
 
-The [comparison page](evidence.md) applies these checks to 30 published results.
+The [comparison page](evidence.md) applies these checks to 31 published results.
 
 ## Where to go next
 
@@ -125,4 +125,4 @@ Read the five core papers in this order. Each has notes in this repository:
 4. [LoopCoder-v2](reports/en/04_loopcoder_v2.md) runs loops in parallel to keep latency low.
 5. [Loop the Loopies!](reports/en/05_loop_the_loopies.md) beats a standard model given the same training time.
 
-Then read the [survey](survey/en/survey_en.md) for the wider picture, try one of the [open models](models.md), or [search all the papers](https://asimfish.github.io/awesome_loop_transformer/).
+For other explanations, including one with more than 30 diagrams, see these [blog posts](blogs.md). Then read the [survey](survey/en/survey_en.md) for the wider picture, try one of the [open models](models.md), or [search all the papers](https://asimfish.github.io/awesome_loop_transformer/).

@@ -8,6 +8,7 @@ the arXiv API; categories, venues, code links, and notes are curated by hand.
     python3 src/catalog.py discover --days 14   # list recent papers that nobody has reviewed
     python3 src/catalog.py skip 2612.00001 --reason "Agent loops"   # stop discover from listing a paper
     python3 src/catalog.py links            # find code and project links that no longer resolve
+    python3 src/catalog.py citations        # update citation counts from Semantic Scholar
 
 Run `python3 src/generator.py` after any change to the catalog.
 """
@@ -29,10 +30,12 @@ ROOT = Path(__file__).resolve().parents[1]
 CSV_PATH = ROOT / "data/papers.csv"
 ABSTRACTS_PATH = ROOT / "data/abstracts.json"
 SKIPPED_PATH = ROOT / "data/skipped.csv"
+CITATIONS_PATH = ROOT / "data/citations.json"
 FIELDS = ["category", "title", "publisher", "year", "type", "link", "authors", "code",
           "arxiv", "published", "note", "added"]
 SKIPPED_FIELDS = ["arxiv", "title", "reason"]
 API = "https://export.arxiv.org/api/query?"
+SCHOLAR = "https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount,references.externalIds"
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV = "{http://arxiv.org/schemas/atom}"
 ARXIV_ID = re.compile(r"\d{4}\.\d{4,5}")
@@ -253,6 +256,8 @@ def command_links(args):
         for url in (row["code"], "" if row["arxiv"] else row["link"]):
             if url:
                 urls.setdefault(url, row["title"])
+    for title, url in re.findall(r"\*\*\[([^\]]+)\]\((https://[^)]+)\)", (ROOT / "blogs.md").read_text(encoding="utf-8")):
+        urls.setdefault(url, title)
     with ThreadPoolExecutor(16) as pool:
         statuses = dict(zip(urls, pool.map(link_status, urls)))
     dead = [url for url, status in statuses.items() if status in (404, 410)]
@@ -262,6 +267,49 @@ def command_links(args):
     for url in unclear:
         print(f"Could not verify {url} (status {statuses[url] or 'unreachable'})", file=sys.stderr)
     print(f"{len(urls)} links checked; {len(dead)} missing, {len(unclear)} unverified.", file=sys.stderr)
+
+
+def fetch_citations(ids, catalog_ids):
+    """Return the total citation count of each paper, and which catalog papers it cites."""
+    body = json.dumps({"ids": ["ARXIV:" + i for i in ids]}).encode()
+    request = urllib.request.Request(SCHOLAR, body, {**HEADERS, "Content-Type": "application/json"})
+    for attempt in range(40):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                results = json.load(response)
+            break
+        except urllib.error.HTTPError as error:
+            if error.code != 429 and error.code < 500:
+                raise
+        except OSError:
+            pass
+        time.sleep(min(30, 5 * (attempt + 1)))  # Anonymous requests share one rate limit.
+    else:
+        sys.exit("Semantic Scholar did not respond. Run the command again later.")
+    found = {}
+    for paper_id, result in zip(ids, results):
+        if result:
+            references = result.get("references") or []
+            cited = {(ref.get("externalIds") or {}).get("ArXiv") for ref in references}
+            found[paper_id] = {"total": result["citationCount"], "has_references": bool(references),
+                               "cites": sorted((cited & catalog_ids) - {paper_id})}
+    return found
+
+
+def save_citations(papers, day, path=CITATIONS_PATH):
+    lines = ",\n".join(f"{json.dumps(key)}: {json.dumps(papers[key])}" for key in sorted(papers))
+    path.write_text(f'{{"source": "Semantic Scholar", "date": "{day}", "papers": {{\n{lines}\n}}}}\n', encoding="utf-8")
+
+
+def command_citations(args):
+    ids = [row["arxiv"] for row in load_rows() if row["arxiv"]]
+    papers = {}
+    for start in range(0, len(ids), 80):
+        papers.update(fetch_citations(ids[start:start + 80], set(ids)))
+        print(f"{min(start + 80, len(ids))} of {len(ids)} papers", file=sys.stderr)
+        time.sleep(2)
+    save_citations(papers, date.today().isoformat())
+    print(f"Saved counts for {len(papers)} papers. Next: python3 src/generator.py")
 
 
 def arxiv_id(text):
@@ -294,6 +342,8 @@ def main(argv=None):
     discover.set_defaults(run=command_discover)
     links = commands.add_parser("links", help="report links that return 404 or 410")
     links.set_defaults(run=command_links)
+    citations = commands.add_parser("citations", help="update citation counts from Semantic Scholar; takes several minutes")
+    citations.set_defaults(run=command_citations)
     args = parser.parse_args(argv)
     args.run(args)
 

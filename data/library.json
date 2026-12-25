@@ -35,7 +35,10 @@
       "Foundations & Precursors"
     ],
     "summary": "A shared transformer block with optional adaptive computation time.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 371,
+    "cited_recently": 213,
+    "cited_total": 1409
   },
   {
     "id": "loop-2502.05171",
@@ -73,7 +76,10 @@
       "Scaled Pretraining"
     ],
     "summary": "Recurrent-depth pretraining with a variable amount of latent computation at inference.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 384,
+    "cited_recently": 239,
+    "cited_total": 754
   },
   {
     "id": "loop-2605.23872",
@@ -107,7 +113,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "A training-free route to repeated computation in a pretrained transformer.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 28,
+    "cited_recently": 25,
+    "cited_total": 34
   },
   {
     "id": "loop-2606.18023",
@@ -145,7 +154,10 @@
       "Scaled Pretraining"
     ],
     "summary": "Parallel looping for coding models, with explicit compute and latency trade-offs.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 12,
+    "cited_total": 15
   },
   {
     "id": "loop-2607.16051",
@@ -183,7 +195,10 @@
       "Scaled Pretraining"
     ],
     "summary": "Studies loop granularity and mixture-of-experts models under matched training budgets.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 12,
+    "cited_total": 17
   },
   {
     "id": "loop-2612.36998",
@@ -213,7 +228,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.35519",
@@ -241,7 +259,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.35102",
@@ -268,7 +289,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.35043",
@@ -294,7 +318,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.34918",
@@ -320,7 +347,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.34239",
@@ -346,7 +376,41 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.33832",
+    "title": "Learning When to Stop: Adaptive Depth for Spatial Gene Expression Prediction from Histology",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Koushik Howlader, Tirtho Roy, Md Tauhidul Islam, Wei Le",
+    "published": "2026-12-21",
+    "added": "2026-12-24",
+    "arxiv": "2612.33832",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.33832"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications",
+      "Inference & efficiency"
+    ],
+    "tags": [
+      "Applications & Cross-Modal",
+      "Adaptive Computation & Halting"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.33405",
@@ -376,7 +440,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.33353",
@@ -402,7 +469,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32796",
@@ -428,7 +498,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32628",
@@ -454,7 +527,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32448",
@@ -480,7 +556,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32260",
@@ -508,7 +587,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32176",
@@ -534,7 +616,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.32117",
@@ -560,7 +645,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-a-survey-of-looped-transformers",
@@ -590,7 +678,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.30129",
@@ -616,7 +707,39 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.30035",
+    "title": "Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Lei Huang, Lingyou Pang, Chenglong Ye",
+    "published": "2026-12-18",
+    "added": "2026-12-24",
+    "arxiv": "2612.30035",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.30035"
+      }
+    ],
+    "core": false,
+    "category": "Foundations & theory",
+    "categories": [
+      "Foundations & theory"
+    ],
+    "tags": [
+      "Theory: Expressivity, ICL & Length Generalization"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.29763",
@@ -642,7 +765,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.29078",
@@ -668,7 +794,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.28420",
@@ -696,7 +825,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.28220",
@@ -726,7 +858,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.28061",
@@ -754,7 +889,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.26922",
@@ -780,7 +918,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.26865",
@@ -808,7 +949,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.26528",
@@ -838,7 +982,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.26501",
@@ -868,7 +1015,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.26350",
@@ -898,7 +1048,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.25599",
@@ -924,7 +1077,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.24815",
@@ -954,7 +1110,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.24497",
@@ -980,7 +1139,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.24410",
@@ -1006,7 +1168,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.23966",
@@ -1034,7 +1199,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.23876",
@@ -1064,7 +1232,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.23492",
@@ -1092,7 +1263,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.22671",
@@ -1120,7 +1294,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.22025",
@@ -1152,7 +1329,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.21667",
@@ -1178,7 +1358,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.21644",
@@ -1204,7 +1387,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.21564",
@@ -1230,7 +1416,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.21288",
@@ -1256,7 +1445,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.23081",
@@ -1284,7 +1476,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.20623",
@@ -1311,7 +1506,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.20507",
@@ -1337,7 +1535,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.20448",
@@ -1365,7 +1566,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.20316",
@@ -1391,7 +1595,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.19950",
@@ -1421,7 +1628,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.19736",
@@ -1447,7 +1657,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.19518",
@@ -1473,7 +1686,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.19421",
@@ -1499,7 +1715,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.19383",
@@ -1525,7 +1744,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.19236",
@@ -1557,7 +1779,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.18672",
@@ -1583,7 +1808,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.17704",
@@ -1609,7 +1837,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.17080",
@@ -1635,7 +1866,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.16395",
@@ -1661,7 +1895,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.15928",
@@ -1689,7 +1926,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.15632",
@@ -1715,7 +1955,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.15467",
@@ -1741,7 +1984,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.15005",
@@ -1767,7 +2013,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.14915",
@@ -1793,7 +2042,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.14712",
@@ -1821,7 +2073,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.14519",
@@ -1847,7 +2102,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.13385",
@@ -1873,7 +2131,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 6
   },
   {
     "id": "loop-2612.12889",
@@ -1899,7 +2160,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.12494",
@@ -1929,7 +2193,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.12434",
@@ -1959,7 +2226,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.12433",
@@ -1985,7 +2255,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 4
   },
   {
     "id": "loop-2612.12385",
@@ -2011,7 +2284,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.12107",
@@ -2041,7 +2317,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.11715",
@@ -2071,7 +2350,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.11533",
@@ -2101,7 +2383,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 5
   },
   {
     "id": "loop-2612.11435",
@@ -2129,7 +2414,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.10918",
@@ -2155,7 +2443,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.10865",
@@ -2187,7 +2478,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2612.10823",
@@ -2217,7 +2511,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.10513",
@@ -2243,7 +2540,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.10105",
@@ -2269,7 +2569,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.09976",
@@ -2295,7 +2598,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.09152",
@@ -2327,7 +2633,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.09015",
@@ -2359,7 +2668,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.08874",
@@ -2385,7 +2697,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.08401",
@@ -2413,7 +2728,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.07682",
@@ -2439,7 +2757,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.07005",
@@ -2467,7 +2788,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.06822",
@@ -2497,7 +2821,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.06316",
@@ -2527,7 +2854,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.06303",
@@ -2557,7 +2887,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.05572",
@@ -2583,7 +2916,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.04990",
@@ -2609,7 +2945,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.04683",
@@ -2635,7 +2974,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.03907",
@@ -2665,7 +3007,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2612.03418",
@@ -2691,7 +3036,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2612.03196",
@@ -2717,7 +3065,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.03102",
@@ -2743,7 +3094,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.03067",
@@ -2775,7 +3129,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.02990",
@@ -2801,7 +3158,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2612.02451",
@@ -2829,7 +3189,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.01625",
@@ -2859,7 +3222,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2612.00989",
@@ -2885,7 +3251,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.41903",
@@ -2911,7 +3280,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.41582",
@@ -2937,7 +3309,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.41178",
@@ -2963,7 +3338,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.41108",
@@ -2995,7 +3373,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.40948",
@@ -3021,7 +3402,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.40542",
@@ -3051,7 +3435,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.40535",
@@ -3079,7 +3466,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.40037",
@@ -3109,7 +3499,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.39694",
@@ -3141,7 +3534,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.39477",
@@ -3167,7 +3563,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.39471",
@@ -3193,7 +3592,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.39287",
@@ -3219,7 +3621,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.38273",
@@ -3245,7 +3650,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.38227",
@@ -3277,7 +3685,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.37814",
@@ -3303,7 +3714,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.37142",
@@ -3330,7 +3744,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.36567",
@@ -3358,7 +3775,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.36219",
@@ -3388,7 +3808,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.35881",
@@ -3414,7 +3837,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.35712",
@@ -3440,7 +3866,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.34923",
@@ -3470,7 +3899,45 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 7
+  },
+  {
+    "id": "loop-2611.34821",
+    "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun",
+    "published": "2026-11-25",
+    "added": "2026-12-24",
+    "arxiv": "2611.34821",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.34821"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/datamllab/LoopTitan"
+      }
+    ],
+    "core": false,
+    "category": "Architectures & pretraining",
+    "categories": [
+      "Architectures & pretraining",
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Scaled Pretraining",
+      "Stability & Training Theory"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2611.34492",
@@ -3496,7 +3963,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.34276",
@@ -3526,7 +3996,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2611.34199",
@@ -3552,7 +4025,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.33952",
@@ -3578,7 +4054,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.33948",
@@ -3606,7 +4085,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.33896",
@@ -3636,7 +4118,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 7,
+    "cited_total": 7
   },
   {
     "id": "loop-2611.33722",
@@ -3664,7 +4149,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.33468",
@@ -3690,7 +4178,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.32452",
@@ -3716,7 +4207,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.32175",
@@ -3744,7 +4238,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.32067",
@@ -3776,7 +4273,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.31977",
@@ -3808,7 +4308,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 5
   },
   {
     "id": "loop-2611.31939",
@@ -3834,7 +4337,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.31513",
@@ -3864,7 +4370,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.31481",
@@ -3890,7 +4399,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.31154",
@@ -3920,7 +4432,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.31094",
@@ -3950,7 +4465,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.30844",
@@ -3980,7 +4498,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.30581",
@@ -4006,7 +4527,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.30205",
@@ -4032,7 +4556,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2611.29704",
@@ -4062,7 +4589,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.29462",
@@ -4088,7 +4618,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.29180",
@@ -4114,7 +4647,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.29171",
@@ -4140,7 +4676,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.29092",
@@ -4166,7 +4705,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.28971",
@@ -4194,7 +4736,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.28808",
@@ -4220,7 +4765,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.28774",
@@ -4248,7 +4796,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.28603",
@@ -4275,7 +4826,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.28575",
@@ -4307,7 +4861,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.28285",
@@ -4334,7 +4891,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.27823",
@@ -4360,7 +4920,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.27610",
@@ -4390,7 +4953,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.26752",
@@ -4418,7 +4984,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.26275",
@@ -4444,7 +5013,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.25595",
@@ -4474,7 +5046,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.25369",
@@ -4502,7 +5077,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.24576",
@@ -4532,7 +5110,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.24301",
@@ -4562,7 +5143,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2611.23677",
@@ -4588,7 +5172,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.22757",
@@ -4616,7 +5203,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.22737",
@@ -4644,7 +5234,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.22728",
@@ -4672,7 +5265,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.22426",
@@ -4698,7 +5294,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.21921",
@@ -4724,7 +5323,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.21608",
@@ -4750,7 +5352,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.20404",
@@ -4780,7 +5385,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2611.19896",
@@ -4806,7 +5414,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 5
   },
   {
     "id": "loop-2611.19827",
@@ -4832,7 +5443,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.19649",
@@ -4858,7 +5472,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 8
   },
   {
     "id": "loop-2611.19446",
@@ -4884,7 +5501,43 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
+  },
+  {
+    "id": "loop-2611.18113",
+    "title": "Folding Language Models into Themselves",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Ziyang Zhang, Yubin Jing, Yuyao Li, Haofan Wang, Yichen Gong",
+    "published": "2026-11-13",
+    "added": "2026-12-24",
+    "arxiv": "2611.18113",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.18113"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/myboker/concertina"
+      }
+    ],
+    "core": false,
+    "category": "Training & adaptation",
+    "categories": [
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Retrofitting & Training-Free"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.17309",
@@ -4914,7 +5567,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2611.16265",
@@ -4946,7 +5602,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.14947",
@@ -4976,7 +5635,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.13378",
@@ -5004,7 +5666,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.12293",
@@ -5030,7 +5695,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.11275",
@@ -5056,7 +5724,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.08977",
@@ -5088,7 +5759,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 7
   },
   {
     "id": "loop-2611.07736",
@@ -5116,7 +5790,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.07226",
@@ -5146,7 +5823,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.07211",
@@ -5172,7 +5852,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.06835",
@@ -5199,7 +5882,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.06206",
@@ -5227,7 +5913,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2611.06108",
@@ -5253,7 +5942,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2611.05304",
@@ -5283,7 +5975,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2611.05234",
@@ -5313,7 +6008,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 10,
+    "cited_total": 10
   },
   {
     "id": "loop-2611.05150",
@@ -5339,7 +6037,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 5
   },
   {
     "id": "loop-2611.04663",
@@ -5367,7 +6068,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.04137",
@@ -5393,7 +6097,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2611.03998",
@@ -5423,7 +6130,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 13,
+    "cited_recently": 13,
+    "cited_total": 17
   },
   {
     "id": "loop-2611.03526",
@@ -5453,7 +6163,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2611.02857",
@@ -5483,7 +6196,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 12
   },
   {
     "id": "loop-2611.02333",
@@ -5513,7 +6229,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.42030",
@@ -5539,7 +6258,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.41825",
@@ -5567,7 +6289,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.41819",
@@ -5595,7 +6320,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.41720",
@@ -5621,7 +6349,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.40325",
@@ -5649,7 +6380,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 10,
+    "cited_total": 12
   },
   {
     "id": "loop-2610.38822",
@@ -5679,7 +6413,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.38422",
@@ -5705,7 +6442,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.37903",
@@ -5735,7 +6475,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.37833",
@@ -5761,7 +6504,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.35556",
@@ -5787,7 +6533,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2610.35544",
@@ -5813,7 +6562,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.34639",
@@ -5843,7 +6595,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 5
   },
   {
     "id": "loop-2610.34563",
@@ -5869,7 +6624,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.34436",
@@ -5895,7 +6653,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.34427",
@@ -5923,7 +6684,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.34157",
@@ -5949,7 +6713,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.33517",
@@ -5975,7 +6742,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.33360",
@@ -6001,7 +6771,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.33288",
@@ -6029,7 +6802,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.32492",
@@ -6061,7 +6837,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.32246",
@@ -6087,7 +6866,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.31943",
@@ -6113,7 +6895,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.31633",
@@ -6139,7 +6924,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 11
   },
   {
     "id": "loop-2610.31421",
@@ -6167,7 +6955,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.30824",
@@ -6195,7 +6986,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.30128",
@@ -6227,7 +7021,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.30066",
@@ -6257,7 +7054,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.28871",
@@ -6287,7 +7087,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.28498",
@@ -6317,7 +7120,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.28489",
@@ -6343,7 +7149,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.28339",
@@ -6369,7 +7178,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.27628",
@@ -6395,7 +7207,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 9
   },
   {
     "id": "loop-2610.27559",
@@ -6421,7 +7236,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.26747",
@@ -6453,7 +7271,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.26666",
@@ -6483,7 +7304,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.26030",
@@ -6515,7 +7339,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 8
   },
   {
     "id": "loop-2610.25998",
@@ -6541,7 +7368,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.25646",
@@ -6573,7 +7403,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.26959",
@@ -6601,7 +7434,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.25086",
@@ -6629,7 +7465,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.25004",
@@ -6655,7 +7494,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.24998",
@@ -6685,7 +7527,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.24135",
@@ -6717,7 +7562,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2610.24112",
@@ -6745,7 +7593,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.23353",
@@ -6773,7 +7624,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.23302",
@@ -6801,7 +7655,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.23036",
@@ -6831,7 +7688,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 22,
+    "cited_recently": 22,
+    "cited_total": 23
   },
   {
     "id": "loop-2610.22796",
@@ -6861,7 +7721,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-looped-language-models-a-survey-and-meta-analysis-of-recurrent-depth-transformers",
@@ -6887,7 +7750,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.22075",
@@ -6919,7 +7785,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.21594",
@@ -6949,7 +7818,45 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 18,
+    "cited_total": 19
+  },
+  {
+    "id": "loop-2610.21323",
+    "title": "AdaLoop: Thinking with the Vision Encoder",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Xinran Nicole Han, Yiyang Lu, Katelyn Gan, Todd Zickler",
+    "published": "2026-10-15",
+    "added": "2026-12-24",
+    "arxiv": "2610.21323",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.21323"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/xrhan/AdaLoop"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications",
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Applications & Cross-Modal",
+      "Retrofitting & Training-Free"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.21182",
@@ -6977,7 +7884,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.20951",
@@ -7009,7 +7919,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 4
   },
   {
     "id": "loop-2610.19975",
@@ -7039,7 +7952,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.19768",
@@ -7067,7 +7983,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 5,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.19568",
@@ -7093,7 +8012,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.19552",
@@ -7121,7 +8043,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 4
   },
   {
     "id": "loop-2610.18649",
@@ -7151,7 +8076,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.18547",
@@ -7181,7 +8109,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.18174",
@@ -7213,7 +8144,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.18162",
@@ -7240,7 +8174,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.18127",
@@ -7266,7 +8203,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 7,
+    "cited_total": 9
   },
   {
     "id": "loop-2610.17877",
@@ -7292,7 +8232,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 5
   },
   {
     "id": "loop-2610.17679",
@@ -7320,7 +8263,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.16427",
@@ -7350,7 +8296,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.16415",
@@ -7376,7 +8325,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.16368",
@@ -7406,7 +8358,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 6
   },
   {
     "id": "loop-2610.15218",
@@ -7434,7 +8389,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 7,
+    "cited_total": 8
   },
   {
     "id": "loop-2610.15106",
@@ -7462,7 +8420,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.15081",
@@ -7488,7 +8449,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.14998",
@@ -7514,7 +8478,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.14456",
@@ -7540,7 +8507,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.14252",
@@ -7568,7 +8538,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.13660",
@@ -7598,7 +8571,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.13106",
@@ -7624,7 +8600,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.13041",
@@ -7650,7 +8629,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.12582",
@@ -7682,7 +8664,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 13,
+    "cited_recently": 13,
+    "cited_total": 14
   },
   {
     "id": "loop-2610.12448",
@@ -7708,7 +8693,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.11570",
@@ -7736,7 +8724,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 9,
+    "cited_total": 10
   },
   {
     "id": "loop-2610.11472",
@@ -7762,7 +8753,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 5
   },
   {
     "id": "loop-2610.10996",
@@ -7790,7 +8784,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.10625",
@@ -7818,7 +8815,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 7,
+    "cited_total": 8
   },
   {
     "id": "loop-2610.10623",
@@ -7844,7 +8844,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 8
   },
   {
     "id": "loop-2610.10381",
@@ -7870,7 +8873,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 13,
+    "cited_recently": 13,
+    "cited_total": 14
   },
   {
     "id": "loop-2610.09876",
@@ -7898,7 +8904,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.09013",
@@ -7925,7 +8934,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 12
   },
   {
     "id": "loop-2610.07940",
@@ -7951,7 +8963,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 11
   },
   {
     "id": "loop-2610.07730",
@@ -7983,7 +8998,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 5
   },
   {
     "id": "loop-2610.07591",
@@ -8013,7 +9031,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2610.07559",
@@ -8039,7 +9060,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.06833",
@@ -8071,7 +9095,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 15,
+    "cited_total": 17
   },
   {
     "id": "loop-2610.05538",
@@ -8097,7 +9124,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 15
   },
   {
     "id": "loop-2610.05265",
@@ -8123,7 +9153,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.05109",
@@ -8151,7 +9184,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.06949",
@@ -8179,7 +9215,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.04198",
@@ -8211,7 +9250,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 3
   },
   {
     "id": "loop-2610.02741",
@@ -8237,7 +9279,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2610.02383",
@@ -8265,7 +9310,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 12
   },
   {
     "id": "loop-2610.02185",
@@ -8293,7 +9341,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 10
   },
   {
     "id": "loop-2610.01981",
@@ -8323,7 +9374,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.01926",
@@ -8349,7 +9403,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.01153",
@@ -8377,7 +9434,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 12
   },
   {
     "id": "loop-2610.14030",
@@ -8405,7 +9465,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.00673",
@@ -8437,7 +9500,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 15,
+    "cited_total": 16
   },
   {
     "id": "loop-2610.00541",
@@ -8463,7 +9529,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2610.00368",
@@ -8491,7 +9560,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.40316",
@@ -8517,7 +9589,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 5
   },
   {
     "id": "loop-2609.40305",
@@ -8547,7 +9622,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 23,
+    "cited_recently": 23,
+    "cited_total": 31
   },
   {
     "id": "loop-2609.39967",
@@ -8575,7 +9653,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.39892",
@@ -8605,7 +9686,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2609.39277",
@@ -8633,7 +9717,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.38426",
@@ -8665,7 +9752,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 9
   },
   {
     "id": "loop-2609.37905",
@@ -8691,7 +9781,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.37818",
@@ -8717,7 +9810,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.37631",
@@ -8743,7 +9839,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.37432",
@@ -8775,7 +9874,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.37379",
@@ -8801,7 +9903,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.36653",
@@ -8829,7 +9934,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.36636",
@@ -8859,7 +9967,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2609.36108",
@@ -8885,7 +9996,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.35751",
@@ -8915,7 +10029,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 5
   },
   {
     "id": "loop-2609.35748",
@@ -8947,7 +10064,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 13,
+    "cited_recently": 13,
+    "cited_total": 13
   },
   {
     "id": "loop-2609.35643",
@@ -8975,7 +10095,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.34585",
@@ -9003,7 +10126,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.34538",
@@ -9029,7 +10155,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 12,
+    "cited_recently": 12,
+    "cited_total": 13
   },
   {
     "id": "loop-2609.34488",
@@ -9057,7 +10186,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.34218",
@@ -9087,7 +10219,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2610.08830",
@@ -9115,7 +10250,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.33540",
@@ -9143,7 +10281,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.33306",
@@ -9169,7 +10310,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.33270",
@@ -9199,7 +10343,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.33144",
@@ -9231,7 +10378,45 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
+  },
+  {
+    "id": "loop-2609.31360",
+    "title": "Programs-of-Layers in LLMs through the Lens of Cortical Areas",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Justus Westerhoff, Stephan Olbrich, Hatem Oraby, Walter Senn, Matthew Evan Larkum, Felix Alexander Gers",
+    "published": "2026-09-25",
+    "added": "2026-12-24",
+    "arxiv": "2609.31360",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.31360"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/DATEXIS/RE-PoLar"
+      }
+    ],
+    "core": false,
+    "category": "Training & adaptation",
+    "categories": [
+      "Training & adaptation",
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Retrofitting & Training-Free",
+      "Interpretability & Latent Dynamics"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.30820",
@@ -9257,7 +10442,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.29812",
@@ -9289,7 +10477,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "Training-free cross-loop token-sparse updates, sparse attention, and KV-residual quantization.",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 25,
+    "cited_recently": 25,
+    "cited_total": 25
   },
   {
     "id": "loop-2609.29768",
@@ -9315,7 +10506,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.28809",
@@ -9343,7 +10537,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.27373",
@@ -9373,7 +10570,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2609.26487",
@@ -9401,7 +10601,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.25778",
@@ -9427,7 +10630,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.24196",
@@ -9453,7 +10659,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 4
   },
   {
     "id": "loop-2609.24042",
@@ -9481,7 +10690,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.23033",
@@ -9511,7 +10723,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 24,
+    "cited_recently": 24,
+    "cited_total": 27
   },
   {
     "id": "loop-2609.22824",
@@ -9543,7 +10758,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.21605",
@@ -9571,7 +10789,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.21383",
@@ -9597,7 +10818,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.19934",
@@ -9623,7 +10847,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.19818",
@@ -9649,7 +10876,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.19521",
@@ -9681,7 +10911,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.19107",
@@ -9711,7 +10944,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 9,
+    "cited_total": 11
   },
   {
     "id": "loop-2609.18176",
@@ -9741,7 +10977,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 5
   },
   {
     "id": "loop-2609.17184",
@@ -9771,7 +11010,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 33,
+    "cited_recently": 32,
+    "cited_total": 36
   },
   {
     "id": "loop-2609.16665",
@@ -9799,7 +11041,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.15498",
@@ -9826,7 +11071,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2609.15160",
@@ -9857,7 +11105,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2609.13640",
@@ -9883,7 +11134,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.11801",
@@ -9909,7 +11163,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 15,
+    "cited_total": 25
   },
   {
     "id": "loop-2609.11516",
@@ -9935,7 +11192,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.09691",
@@ -9963,7 +11223,39 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
+  },
+  {
+    "id": "loop-2609.06746",
+    "title": "Reason Through the Latent! Making Latent Visual Reasoning Necessary",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Suhyeong Park, Junha Jung, Jaewoo Kang",
+    "published": "2026-09-06",
+    "added": "2026-12-24",
+    "arxiv": "2609.06746",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.06746"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Applications & Cross-Modal"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 7
   },
   {
     "id": "loop-2609.05988",
@@ -9991,7 +11283,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2609.04963",
@@ -10019,7 +11314,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 6
   },
   {
     "id": "loop-2609.22228",
@@ -10049,7 +11347,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.03379",
@@ -10075,7 +11376,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 8,
+    "cited_total": 11
   },
   {
     "id": "loop-2609.01924",
@@ -10101,7 +11405,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 11,
+    "cited_total": 16
   },
   {
     "id": "loop-2609.01449",
@@ -10127,7 +11434,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 4
   },
   {
     "id": "loop-2609.01343",
@@ -10153,7 +11463,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 44,
+    "cited_recently": 40,
+    "cited_total": 49
   },
   {
     "id": "loop-2609.01117",
@@ -10181,7 +11494,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2608.31067",
@@ -10207,7 +11523,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2609.22197",
@@ -10239,7 +11558,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2608.29376",
@@ -10267,7 +11589,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2608.29160",
@@ -10299,7 +11624,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2608.26973",
@@ -10325,7 +11653,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2608.26556",
@@ -10353,7 +11684,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2608.24136",
@@ -10379,7 +11713,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2608.22347",
@@ -10409,7 +11746,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.18230",
@@ -10435,7 +11775,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 4,
+    "cited_total": 6
   },
   {
     "id": "loop-2608.18222",
@@ -10461,7 +11804,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 6,
+    "cited_total": 10
   },
   {
     "id": "loop-2608.17981",
@@ -10487,7 +11833,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 4,
+    "cited_total": 17
   },
   {
     "id": "loop-2608.18171",
@@ -10513,7 +11862,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2608.16085",
@@ -10543,7 +11895,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2608.15062",
@@ -10573,7 +11928,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 5,
+    "cited_total": 8
   },
   {
     "id": "loop-2608.13987",
@@ -10603,7 +11961,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2608.13517",
@@ -10634,7 +11995,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.13141",
@@ -10662,7 +12026,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.09888",
@@ -10692,7 +12059,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2608.09444",
@@ -10723,7 +12093,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 23,
+    "cited_recently": 22,
+    "cited_total": 28
   },
   {
     "id": "loop-2608.08113",
@@ -10751,7 +12124,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.06727",
@@ -10779,7 +12155,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.05872",
@@ -10809,7 +12188,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2608.04879",
@@ -10835,7 +12217,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.03624",
@@ -10861,7 +12246,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 7,
+    "cited_total": 10
   },
   {
     "id": "loop-2608.03263",
@@ -10891,7 +12279,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2608.02346",
@@ -10917,7 +12308,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.01534",
@@ -10943,7 +12337,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.00857",
@@ -10973,7 +12370,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2608.11233",
@@ -10999,7 +12399,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 9,
+    "cited_total": 13
   },
   {
     "id": "loop-2607.29586",
@@ -11031,7 +12434,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 4
   },
   {
     "id": "loop-2607.28751",
@@ -11057,7 +12463,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2607.27656",
@@ -11083,7 +12492,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2607.27251",
@@ -11109,7 +12521,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.25915",
@@ -11137,7 +12552,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.22083",
@@ -11169,7 +12587,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 13,
+    "cited_total": 22
   },
   {
     "id": "loop-2607.21981",
@@ -11195,7 +12616,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 4
   },
   {
     "id": "loop-2607.20594",
@@ -11225,7 +12649,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 9
   },
   {
     "id": "loop-2607.19691",
@@ -11257,7 +12684,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2607.18618",
@@ -11287,7 +12717,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2607.18553",
@@ -11313,7 +12746,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2607.17843",
@@ -11339,7 +12775,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.15456",
@@ -11365,7 +12804,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 28,
+    "cited_recently": 26,
+    "cited_total": 31
   },
   {
     "id": "loop-2607.15178",
@@ -11397,7 +12839,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 6,
+    "cited_total": 24
   },
   {
     "id": "loop-2607.14427",
@@ -11427,7 +12872,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2607.13491",
@@ -11453,7 +12901,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 12,
+    "cited_total": 15
   },
   {
     "id": "loop-2607.12945",
@@ -11479,7 +12930,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 4
   },
   {
     "id": "loop-2607.11116",
@@ -11509,7 +12963,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.10681",
@@ -11539,7 +12996,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2607.10541",
@@ -11565,7 +13025,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2607.10128",
@@ -11597,7 +13060,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2607.10110",
@@ -11623,7 +13089,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2607.08186",
@@ -11653,7 +13122,10 @@
       "Scaled Pretraining"
     ],
     "summary": "contrast: sequence-length scaling",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 6
   },
   {
     "id": "loop-2607.20519",
@@ -11679,7 +13151,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 19,
+    "cited_recently": 17,
+    "cited_total": 20
   },
   {
     "id": "loop-2607.19405",
@@ -11705,7 +13180,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.02491",
@@ -11733,7 +13211,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2607.00774",
@@ -11759,7 +13240,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2607.00341",
@@ -11785,7 +13269,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 11,
+    "cited_total": 17
   },
   {
     "id": "loop-2606.31796",
@@ -11813,7 +13300,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 1,
+    "cited_total": 2
   },
   {
     "id": "loop-2606.31779",
@@ -11843,7 +13333,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 13,
+    "cited_total": 28
   },
   {
     "id": "loop-2606.29983",
@@ -11871,7 +13364,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 8,
+    "cited_total": 10
   },
   {
     "id": "loop-2606.29150",
@@ -11901,7 +13397,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 7,
+    "cited_total": 19
   },
   {
     "id": "loop-2607.16237",
@@ -11929,7 +13428,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.26488",
@@ -11957,7 +13459,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2606.22462",
@@ -11989,7 +13494,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2606.20737",
@@ -12017,7 +13525,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2606.18524",
@@ -12043,7 +13554,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 17,
+    "cited_total": 19
   },
   {
     "id": "loop-2606.18208",
@@ -12071,7 +13585,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 4,
+    "cited_total": 10
   },
   {
     "id": "loop-2606.18206",
@@ -12103,7 +13620,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 39,
+    "cited_recently": 32,
+    "cited_total": 57
   },
   {
     "id": "loop-2606.18022",
@@ -12131,7 +13651,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 8
   },
   {
     "id": "loop-2606.17524",
@@ -12163,7 +13686,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2606.16825",
@@ -12193,7 +13719,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 6,
+    "cited_total": 8
   },
   {
     "id": "loop-2606.16620",
@@ -12225,7 +13754,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2606.24898",
@@ -12255,7 +13787,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 5,
+    "cited_total": 8
   },
   {
     "id": "loop-2606.13106",
@@ -12285,7 +13820,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.12689",
@@ -12315,7 +13853,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 12
   },
   {
     "id": "loop-2606.12316",
@@ -12343,7 +13884,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 6
   },
   {
     "id": "loop-2606.09357",
@@ -12369,7 +13913,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2606.08357",
@@ -12395,7 +13942,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.07720",
@@ -12421,7 +13971,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2606.06574",
@@ -12451,7 +14004,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 9,
+    "cited_total": 20
   },
   {
     "id": "loop-2606.06245",
@@ -12479,7 +14035,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.04678",
@@ -12509,7 +14068,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.04438",
@@ -12535,7 +14097,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 19,
+    "cited_recently": 15,
+    "cited_total": 22
   },
   {
     "id": "loop-2606.03741",
@@ -12561,7 +14126,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2606.03287",
@@ -12591,7 +14159,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 3
   },
   {
     "id": "loop-2606.01495",
@@ -12623,7 +14194,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 3,
+    "cited_total": 6
   },
   {
     "id": "loop-2606.00895",
@@ -12655,7 +14229,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2606.00605",
@@ -12681,7 +14258,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 3,
+    "cited_total": 6
   },
   {
     "id": "loop-2605.31215",
@@ -12713,7 +14293,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 3,
+    "cited_total": 8
   },
   {
     "id": "loop-2605.30757",
@@ -12739,7 +14322,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 4,
+    "cited_total": 5
   },
   {
     "id": "loop-2605.30215",
@@ -12769,7 +14355,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 10,
+    "cited_total": 40
   },
   {
     "id": "loop-2605.30202",
@@ -12795,7 +14384,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2606.00114",
@@ -12821,7 +14413,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 3
   },
   {
     "id": "loop-2605.28919",
@@ -12853,7 +14448,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.26797",
@@ -12879,7 +14477,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 7,
+    "cited_total": 17
   },
   {
     "id": "loop-2605.26733",
@@ -12905,7 +14506,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 35,
+    "cited_recently": 27,
+    "cited_total": 40
   },
   {
     "id": "loop-2605.26106",
@@ -12933,7 +14537,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 8,
+    "cited_total": 15
   },
   {
     "id": "loop-2605.26035",
@@ -12959,7 +14566,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.25230",
@@ -12989,7 +14599,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 7,
+    "cited_total": 9
   },
   {
     "id": "loop-2605.22422",
@@ -13021,7 +14634,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2605.21488",
@@ -13053,7 +14669,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 37,
+    "cited_recently": 25,
+    "cited_total": 43
   },
   {
     "id": "loop-2605.20784",
@@ -13081,7 +14700,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.20670",
@@ -13111,7 +14733,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 19,
+    "cited_recently": 16,
+    "cited_total": 22
   },
   {
     "id": "loop-2605.20613",
@@ -13142,7 +14767,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 17,
+    "cited_recently": 11,
+    "cited_total": 20
   },
   {
     "id": "loop-2605.19943",
@@ -13172,7 +14800,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 24,
+    "cited_recently": 16,
+    "cited_total": 32
   },
   {
     "id": "loop-2605.19376",
@@ -13202,7 +14833,41 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 17,
+    "cited_recently": 12,
+    "cited_total": 24
+  },
+  {
+    "id": "loop-2605.18464",
+    "title": "PERL: Parameter Efficient Reasoning in CLIP Latent Space",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Simone Carnemolla, Salvatore Calcagno, Daniela Giordano, Concetto Spampinato, Matteo Pennisi",
+    "published": "2026-05-18",
+    "added": "2026-12-24",
+    "arxiv": "2605.18464",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2605.18464"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications",
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Applications & Cross-Modal",
+      "Retrofitting & Training-Free"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2605.17811",
@@ -13234,7 +14899,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.16048",
@@ -13260,7 +14928,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2605.15309",
@@ -13286,7 +14957,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.12466",
@@ -13318,7 +14992,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 20,
+    "cited_recently": 14,
+    "cited_total": 24
   },
   {
     "id": "loop-2605.18797",
@@ -13344,7 +15021,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 13,
+    "cited_recently": 10,
+    "cited_total": 15
   },
   {
     "id": "loop-2605.11262",
@@ -13372,7 +15052,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2605.10661",
@@ -13398,7 +15081,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 4,
+    "cited_total": 7
   },
   {
     "id": "loop-2605.09948",
@@ -13426,7 +15112,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 6
   },
   {
     "id": "loop-2605.11011",
@@ -13456,7 +15145,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 25,
+    "cited_recently": 15,
+    "cited_total": 28
   },
   {
     "id": "loop-2605.09165",
@@ -13486,7 +15178,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 24,
+    "cited_recently": 19,
+    "cited_total": 27
   },
   {
     "id": "loop-2605.08605",
@@ -13516,7 +15211,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 4
   },
   {
     "id": "loop-2605.16343",
@@ -13542,7 +15240,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 5,
+    "cited_total": 7
   },
   {
     "id": "loop-2605.07721",
@@ -13568,7 +15269,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 42,
+    "cited_recently": 34,
+    "cited_total": 44
   },
   {
     "id": "loop-2605.07277",
@@ -13596,7 +15300,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2605.06609",
@@ -13622,7 +15329,44 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 3
+  },
+  {
+    "id": "loop-2605.06510",
+    "title": "Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models",
+    "year": 2026,
+    "venue": "ICML",
+    "authors": "Amir Rezaei Balef, Mykhailo Koshil, Katharina Eggensperger",
+    "published": "2026-05-07",
+    "added": "2026-12-24",
+    "arxiv": "2605.06510",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2605.06510"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/amirbalef/is_one_layer_enough"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Interpretability & Latent Dynamics",
+      "Applications & Cross-Modal"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 6,
+    "cited_total": 15
   },
   {
     "id": "loop-2605.03999",
@@ -13648,7 +15392,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2605.01220",
@@ -13678,7 +15425,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2605.00206",
@@ -13704,7 +15454,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2604.25917",
@@ -13734,7 +15487,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 16
   },
   {
     "id": "loop-2604.25299",
@@ -13760,7 +15516,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2604.21999",
@@ -13790,7 +15549,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 5,
+    "cited_total": 10
   },
   {
     "id": "loop-2604.21254",
@@ -13818,7 +15580,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 21,
+    "cited_recently": 15,
+    "cited_total": 25
   },
   {
     "id": "loop-2604.21106",
@@ -13850,7 +15615,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 51,
+    "cited_recently": 40,
+    "cited_total": 61
   },
   {
     "id": "loop-2604.19550",
@@ -13876,7 +15644,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2604.18839",
@@ -13906,7 +15677,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 2,
+    "cited_total": 7
   },
   {
     "id": "loop-2604.17224",
@@ -13934,7 +15708,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2604.17121",
@@ -13960,7 +15737,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 5
   },
   {
     "id": "loop-2604.15259",
@@ -13990,7 +15770,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 17,
+    "cited_recently": 11,
+    "cited_total": 20
   },
   {
     "id": "loop-2604.14442",
@@ -14017,7 +15800,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 2,
+    "cited_total": 6
   },
   {
     "id": "loop-2604.13521",
@@ -14043,7 +15829,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 1,
+    "cited_total": 4
   },
   {
     "id": "loop-2604.12946",
@@ -14075,7 +15864,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 104,
+    "cited_recently": 73,
+    "cited_total": 123
   },
   {
     "id": "loop-2604.11791",
@@ -14101,7 +15893,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 41,
+    "cited_recently": 24,
+    "cited_total": 48
   },
   {
     "id": "loop-2604.09870",
@@ -14127,7 +15922,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 4
   },
   {
     "id": "loop-2604.09168",
@@ -14153,7 +15951,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 26,
+    "cited_recently": 23,
+    "cited_total": 36
   },
   {
     "id": "loop-2604.08816",
@@ -14183,7 +15984,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2604.07822",
@@ -14213,7 +16017,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 50,
+    "cited_recently": 25,
+    "cited_total": 60
   },
   {
     "id": "loop-2604.02051",
@@ -14243,7 +16050,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2604.25930",
@@ -14269,7 +16079,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2604.01220",
@@ -14297,7 +16110,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 6,
+    "cited_total": 6
   },
   {
     "id": "loop-2603.29057",
@@ -14323,7 +16139,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2603.23998",
@@ -14355,7 +16174,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 5
   },
   {
     "id": "loop-2603.22871",
@@ -14381,7 +16203,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 1
   },
   {
     "id": "loop-2603.21676",
@@ -14411,7 +16236,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2603.19714",
@@ -14437,7 +16265,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 7,
+    "cited_total": 15
   },
   {
     "id": "loop-2603.19503",
@@ -14465,7 +16296,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2603.14593",
@@ -14497,7 +16331,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2603.10544",
@@ -14523,7 +16360,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2603.08391",
@@ -14551,7 +16391,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 7,
+    "cited_total": 18
   },
   {
     "id": "loop-2603.08082",
@@ -14581,7 +16424,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 1,
+    "cited_total": 7
   },
   {
     "id": "loop-2603.05234",
@@ -14607,7 +16453,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 3,
+    "cited_total": 4
   },
   {
     "id": "loop-2603.04971",
@@ -14633,7 +16482,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 4,
+    "cited_total": 13
   },
   {
     "id": "loop-2603.15641",
@@ -14663,7 +16515,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 3
   },
   {
     "id": "loop-2603.02193",
@@ -14693,7 +16548,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 4,
+    "cited_total": 6
   },
   {
     "id": "loop-2603.02023",
@@ -14719,7 +16577,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 2,
+    "cited_total": 6
   },
   {
     "id": "loop-2603.01914",
@@ -14745,7 +16606,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 9,
+    "cited_total": 19
   },
   {
     "id": "loop-2602.16490",
@@ -14773,7 +16637,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 12,
+    "cited_recently": 10,
+    "cited_total": 18
   },
   {
     "id": "loop-2602.14759",
@@ -14799,7 +16666,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 2,
+    "cited_total": 4
   },
   {
     "id": "loop-2602.12078",
@@ -14825,7 +16695,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 0,
+    "cited_total": 7
   },
   {
     "id": "loop-2602.11698",
@@ -14851,7 +16724,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 6,
+    "cited_total": 17
   },
   {
     "id": "loop-2602.11451",
@@ -14881,7 +16757,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 100,
+    "cited_recently": 63,
+    "cited_total": 126
   },
   {
     "id": "loop-2602.10520",
@@ -14911,7 +16790,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 14,
+    "cited_total": 23
   },
   {
     "id": "loop-2602.10097",
@@ -14941,7 +16823,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 1,
+    "cited_total": 6
   },
   {
     "id": "loop-2602.09080",
@@ -14967,7 +16852,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 7,
+    "cited_total": 11
   },
   {
     "id": "loop-2602.08864",
@@ -14997,7 +16885,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 2,
+    "cited_total": 7
   },
   {
     "id": "loop-2602.07845",
@@ -15027,7 +16918,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 6,
+    "cited_total": 29
   },
   {
     "id": "loop-2602.02156",
@@ -15057,7 +16951,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 17,
+    "cited_recently": 8,
+    "cited_total": 24
   },
   {
     "id": "loop-2602.00927",
@@ -15083,7 +16980,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2601.21582",
@@ -15109,7 +17009,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 6,
+    "cited_total": 17
   },
   {
     "id": "loop-2601.19085",
@@ -15141,7 +17044,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 2,
+    "cited_total": 2
   },
   {
     "id": "loop-2601.10679",
@@ -15171,7 +17077,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 10,
+    "cited_total": 18
   },
   {
     "id": "loop-2601.10242",
@@ -15197,7 +17106,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 4,
+    "cited_total": 14
   },
   {
     "id": "loop-2601.09588",
@@ -15225,7 +17137,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2601.07675",
@@ -15253,7 +17168,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 5
   },
   {
     "id": "loop-2601.01754",
@@ -15279,7 +17197,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 6
   },
   {
     "id": "loop-2512.19941",
@@ -15309,7 +17230,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 10,
+    "cited_total": 31
   },
   {
     "id": "loop-2512.16824",
@@ -15337,7 +17261,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 5
   },
   {
     "id": "loop-2512.14693",
@@ -15367,7 +17294,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 8,
+    "cited_total": 17
   },
   {
     "id": "loop-2512.14531",
@@ -15397,7 +17327,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 0,
+    "cited_total": 2
   },
   {
     "id": "loop-2512.12880",
@@ -15427,7 +17360,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2512.11847",
@@ -15459,7 +17395,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 1,
+    "cited_total": 9
   },
   {
     "id": "loop-2511.21882",
@@ -15485,7 +17424,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 3
   },
   {
     "id": "loop-2511.16886",
@@ -15515,7 +17457,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 4,
+    "cited_total": 9
   },
   {
     "id": "loop-2511.08653",
@@ -15547,7 +17492,10 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 2,
+    "cited_total": 6
   },
   {
     "id": "loop-2511.08577",
@@ -15577,7 +17525,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 16,
+    "cited_total": 21
   },
   {
     "id": "loop-2511.07384",
@@ -15607,7 +17558,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 103,
+    "cited_recently": 75,
+    "cited_total": 122
   },
   {
     "id": "loop-2511.02886",
@@ -15633,7 +17587,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 0,
+    "cited_total": 6
   },
   {
     "id": "loop-2510.25741",
@@ -15663,7 +17620,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 266,
+    "cited_recently": 174,
+    "cited_total": 356
   },
   {
     "id": "loop-2510.24824",
@@ -15691,7 +17651,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 36,
+    "cited_recently": 22,
+    "cited_total": 50
   },
   {
     "id": "loop-2510.22832",
@@ -15719,7 +17682,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2510.18431",
@@ -15747,7 +17713,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2510.14961",
@@ -15777,7 +17746,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 9,
+    "cited_total": 16
   },
   {
     "id": "loop-2510.14095",
@@ -15809,7 +17781,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 1,
+    "cited_total": 6
   },
   {
     "id": "loop-2510.13117",
@@ -15835,7 +17810,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 0,
+    "cited_total": 13
   },
   {
     "id": "loop-2510.10089",
@@ -15861,7 +17839,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 3
   },
   {
     "id": "loop-2510.07739",
@@ -15891,7 +17872,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 6,
+    "cited_total": 17
   },
   {
     "id": "loop-2510.07358",
@@ -15917,7 +17901,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 32,
+    "cited_recently": 14,
+    "cited_total": 39
   },
   {
     "id": "loop-2510.04871",
@@ -15947,7 +17934,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2510.03638",
@@ -15977,7 +17967,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 1,
+    "cited_total": 3
   },
   {
     "id": "loop-2510.03598",
@@ -16005,7 +17998,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2510.03206",
@@ -16031,7 +18027,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 0,
+    "cited_total": 35
   },
   {
     "id": "loop-2510.00355",
@@ -16057,7 +18056,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 4,
+    "cited_total": 14
   },
   {
     "id": "loop-2509.26314",
@@ -16089,7 +18091,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 4,
+    "cited_total": 28
   },
   {
     "id": "loop-2509.23314",
@@ -16117,7 +18122,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 18,
+    "cited_recently": 8,
+    "cited_total": 21
   },
   {
     "id": "loop-2509.25239",
@@ -16143,7 +18151,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 5,
+    "cited_total": 23
   },
   {
     "id": "loop-2509.02350",
@@ -16173,7 +18184,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 6,
+    "cited_recently": 1,
+    "cited_total": 56
   },
   {
     "id": "loop-2508.16745",
@@ -16203,7 +18217,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 6
   },
   {
     "id": "loop-2507.10524",
@@ -16234,7 +18251,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 184,
+    "cited_recently": 116,
+    "cited_total": 282
   },
   {
     "id": "loop-2507.08567",
@@ -16260,7 +18280,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 0,
+    "cited_total": 8
   },
   {
     "id": "loop-2507.07996",
@@ -16286,7 +18309,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 8,
+    "cited_total": 27
   },
   {
     "id": "loop-2507.06203",
@@ -16316,7 +18342,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 11,
+    "cited_recently": 3,
+    "cited_total": 71
   },
   {
     "id": "loop-2507.02199",
@@ -16346,7 +18375,10 @@
       "Interpretability & Latent Dynamics"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 25,
+    "cited_recently": 12,
+    "cited_total": 38
   },
   {
     "id": "loop-2506.21734",
@@ -16376,7 +18408,10 @@
       "Tiny Recursive Reasoners"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 122,
+    "cited_recently": 51,
+    "cited_total": 256
   },
   {
     "id": "loop-2506.18233",
@@ -16402,7 +18437,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 4,
+    "cited_total": 5
   },
   {
     "id": "loop-2506.15329",
@@ -16428,7 +18466,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 9
   },
   {
     "id": "loop-2505.20674",
@@ -16458,7 +18499,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 30,
+    "cited_recently": 7,
+    "cited_total": 62
   },
   {
     "id": "loop-2505.19245",
@@ -16484,7 +18528,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 8,
+    "cited_recently": 1,
+    "cited_total": 11
   },
   {
     "id": "loop-2505.16865",
@@ -16510,7 +18557,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 35
   },
   {
     "id": "loop-2505.16782",
@@ -16540,7 +18590,10 @@
       "Surveys"
     ],
     "summary": "",
-    "kind": "Survey"
+    "kind": "Survey",
+    "cited_here": 10,
+    "cited_recently": 3,
+    "cited_total": 89
   },
   {
     "id": "loop-2502.21212",
@@ -16566,7 +18619,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 43
   },
   {
     "id": "loop-2502.17416",
@@ -16592,7 +18648,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 250,
+    "cited_recently": 140,
+    "cited_total": 418
   },
   {
     "id": "loop-2502.13842",
@@ -16618,7 +18677,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 30,
+    "cited_recently": 8,
+    "cited_total": 79
   },
   {
     "id": "loop-2502.15794",
@@ -16648,7 +18710,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 10
   },
   {
     "id": "loop-2502.13181",
@@ -16678,7 +18743,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 2,
+    "cited_total": 8
   },
   {
     "id": "loop-2502.12214",
@@ -16706,7 +18774,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 6
   },
   {
     "id": "loop-2502.11646",
@@ -16736,7 +18807,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 4
   },
   {
     "id": "loop-2502.08482",
@@ -16766,7 +18840,10 @@
       "Post-Training & RL for Looped Models"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 12,
+    "cited_recently": 3,
+    "cited_total": 28
   },
   {
     "id": "loop-2502.07503",
@@ -16792,7 +18869,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 10,
+    "cited_total": 19
   },
   {
     "id": "loop-2502.07827",
@@ -16823,7 +18903,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 6,
+    "cited_recently": 2,
+    "cited_total": 31
   },
   {
     "id": "loop-2501.18596",
@@ -16849,7 +18932,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 5
   },
   {
     "id": "loop-2501.14713",
@@ -16875,7 +18961,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 1,
+    "cited_total": 7
   },
   {
     "id": "loop-2501.10688",
@@ -16901,7 +18990,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 10
   },
   {
     "id": "loop-2412.13171",
@@ -16927,7 +19019,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 23,
+    "cited_recently": 3,
+    "cited_total": 238
   },
   {
     "id": "loop-2412.06769",
@@ -16957,7 +19052,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 142,
+    "cited_recently": 51,
+    "cited_total": 1032
   },
   {
     "id": "loop-2410.21698",
@@ -16983,7 +19081,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 7,
+    "cited_recently": 0,
+    "cited_total": 12
   },
   {
     "id": "loop-2410.20672",
@@ -17011,7 +19112,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 140,
+    "cited_recently": 94,
+    "cited_total": 190
   },
   {
     "id": "loop-2410.11268",
@@ -17037,7 +19141,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 10,
+    "cited_recently": 4,
+    "cited_total": 37
   },
   {
     "id": "loop-2410.09375",
@@ -17063,7 +19170,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 1,
+    "cited_total": 25
   },
   {
     "id": "loop-2410.08292",
@@ -17089,7 +19199,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 46,
+    "cited_recently": 16,
+    "cited_total": 82
   },
   {
     "id": "loop-2410.03020",
@@ -17120,7 +19233,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 12
   },
   {
     "id": "loop-2410.01405",
@@ -17150,7 +19266,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 34,
+    "cited_recently": 14,
+    "cited_total": 54
   },
   {
     "id": "loop-2409.15647",
@@ -17180,7 +19299,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 90,
+    "cited_recently": 42,
+    "cited_total": 139
   },
   {
     "id": "loop-2405.16039",
@@ -17212,7 +19334,10 @@
       "Scaled Pretraining"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 54,
+    "cited_recently": 25,
+    "cited_total": 93
   },
   {
     "id": "loop-2404.02258",
@@ -17238,7 +19363,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 49,
+    "cited_recently": 20,
+    "cited_total": 363
   },
   {
     "id": "loop-2402.13572",
@@ -17268,7 +19396,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 0,
+    "cited_total": 10
   },
   {
     "id": "loop-2402.01107",
@@ -17298,7 +19429,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 2,
+    "cited_total": 43
   },
   {
     "id": "loop-2402.00976",
@@ -17328,7 +19462,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 5,
+    "cited_recently": 1,
+    "cited_total": 8
   },
   {
     "id": "loop-2311.12424",
@@ -17358,7 +19495,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 172,
+    "cited_recently": 89,
+    "cited_total": 260
   },
   {
     "id": "loop-2311.06964",
@@ -17386,7 +19526,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 12
   },
   {
     "id": "loop-2310.12818",
@@ -17414,7 +19557,10 @@
       "Efficiency: Latency, KV Cache & Quantization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2310.10845",
@@ -17442,7 +19588,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 23,
+    "cited_recently": 6,
+    "cited_total": 42
   },
   {
     "id": "loop-2310.08866",
@@ -17470,7 +19619,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 8
   },
   {
     "id": "loop-2310.07096",
@@ -17500,7 +19652,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 22,
+    "cited_recently": 7,
+    "cited_total": 47
   },
   {
     "id": "loop-2310.02226",
@@ -17526,7 +19681,10 @@
       "Related: Latent Reasoning Beyond Looping"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 50,
+    "cited_recently": 12,
+    "cited_total": 416
   },
   {
     "id": "loop-2307.08013",
@@ -17552,7 +19710,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
   },
   {
     "id": "loop-2307.04895",
@@ -17578,7 +19739,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 4,
+    "cited_recently": 0,
+    "cited_total": 29
   },
   {
     "id": "loop-2301.13196",
@@ -17608,7 +19772,10 @@
       "Theory: Expressivity, ICL & Length Generalization"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 180,
+    "cited_recently": 92,
+    "cited_total": 400
   },
   {
     "id": "loop-2211.09961",
@@ -17634,7 +19801,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 33,
+    "cited_recently": 14,
+    "cited_total": 58
   },
   {
     "id": "loop-2210.06425",
@@ -17666,7 +19836,10 @@
       "Retrofitting & Training-Free"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 12
   },
   {
     "id": "loop-2202.05826",
@@ -17696,7 +19869,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 20,
+    "cited_recently": 7,
+    "cited_total": 46
   },
   {
     "id": "loop-2111.14576",
@@ -17724,7 +19900,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 1,
+    "cited_recently": 0,
+    "cited_total": 16
   },
   {
     "id": "loop-2111.05297",
@@ -17756,7 +19935,10 @@
       "Applications & Cross-Modal"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 15,
+    "cited_recently": 6,
+    "cited_total": 49
   },
   {
     "id": "loop-2111.05177",
@@ -17784,7 +19966,44 @@
       "Stability & Training Theory"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 16,
+    "cited_recently": 6,
+    "cited_total": 125
+  },
+  {
+    "id": "loop-2110.07732",
+    "title": "The Neural Data Router: Adaptive Control Flow in Transformers Improves Systematic Generalization",
+    "year": 2022,
+    "venue": "ICLR",
+    "authors": "Róbert Csordás, Kazuki Irie, Jürgen Schmidhuber",
+    "published": "2021-10-14",
+    "added": "2026-12-24",
+    "arxiv": "2110.07732",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2110.07732"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/robertcsordas/ndr"
+      }
+    ],
+    "core": false,
+    "category": "Foundations & theory",
+    "categories": [
+      "Foundations & theory"
+    ],
+    "tags": [
+      "Foundations & Precursors",
+      "Theory: Expressivity, ICL & Length Generalization"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 9,
+    "cited_recently": 3,
+    "cited_total": 80
   },
   {
     "id": "loop-2108.12284",
@@ -17810,7 +20029,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 12,
+    "cited_recently": 1,
+    "cited_total": 171
   },
   {
     "id": "loop-2108.10417",
@@ -17836,7 +20058,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 1,
+    "cited_total": 6
   },
   {
     "id": "loop-2107.05407",
@@ -17864,7 +20089,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 104,
+    "cited_recently": 55,
+    "cited_total": 280
   },
   {
     "id": "loop-2106.04537",
@@ -17894,7 +20122,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 64,
+    "cited_recently": 28,
+    "cited_total": 175
   },
   {
     "id": "loop-2104.06022",
@@ -17920,7 +20151,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 39,
+    "cited_recently": 9,
+    "cited_total": 153
   },
   {
     "id": "loop-2102.11011",
@@ -17946,7 +20180,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 3,
+    "cited_recently": 0,
+    "cited_total": 13
   },
   {
     "id": "loop-2101.00234",
@@ -17976,7 +20213,41 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 11,
+    "cited_recently": 2,
+    "cited_total": 75
+  },
+  {
+    "id": "loop-2012.04124",
+    "title": "Parameter Efficient Multimodal Transformers for Video Representation Learning",
+    "year": 2021,
+    "venue": "ICLR",
+    "authors": "Sangho Lee, Youngjae Yu, Gunhee Kim, Thomas Breuel, Jan Kautz, Yale Song",
+    "published": "2020-12-08",
+    "added": "2026-12-24",
+    "arxiv": "2012.04124",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2012.04124"
+      }
+    ],
+    "core": false,
+    "category": "Foundations & theory",
+    "categories": [
+      "Foundations & theory",
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Foundations & Precursors",
+      "Applications & Cross-Modal"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 98
   },
   {
     "id": "loop-2006.08656",
@@ -18006,7 +20277,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 24,
+    "cited_recently": 8,
+    "cited_total": 294
   },
   {
     "id": "loop-1910.10073",
@@ -18034,7 +20308,10 @@
       "Adaptive Computation & Halting"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 42,
+    "cited_recently": 13,
+    "cited_total": 359
   },
   {
     "id": "loop-1909.11942",
@@ -18064,7 +20341,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 171,
+    "cited_recently": 89,
+    "cited_total": 8152
   },
   {
     "id": "loop-1909.01377",
@@ -18094,7 +20374,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 142,
+    "cited_recently": 60,
+    "cited_total": 1177
   },
   {
     "id": "loop-1807.05353",
@@ -18120,7 +20403,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 14,
+    "cited_recently": 4,
+    "cited_total": 76
   },
   {
     "id": "loop-1711.08028",
@@ -18146,7 +20432,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 19,
+    "cited_recently": 7,
+    "cited_total": 194
   },
   {
     "id": "loop-1603.08983",
@@ -18172,7 +20461,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 197,
+    "cited_recently": 96,
+    "cited_total": 1092
   },
   {
     "id": "loop-1511.08228",
@@ -18202,7 +20494,10 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 20,
+    "cited_recently": 3,
+    "cited_total": 422
   },
   {
     "id": "loop-1511.04491",
@@ -18228,6 +20523,9 @@
       "Foundations & Precursors"
     ],
     "summary": "",
-    "kind": "Paper"
+    "kind": "Paper",
+    "cited_here": 2,
+    "cited_recently": 1,
+    "cited_total": 2850
   }
 ]
