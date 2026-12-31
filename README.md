@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-658-17675d" alt="658 papers"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2026--12--24-17675d" alt="Updated 2026-12-24"></a>
+  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-659-17675d" alt="659 papers"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2026--12--31-17675d" alt="Updated 2026-12-31"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_4.0-596d75" alt="License: CC BY 4.0"></a>
 </p>
 
@@ -28,7 +28,7 @@ A **looped transformer** applies the same layers several times to the same token
 ## What's inside
 
 - **[Introduction](guide.md)**: the idea in ten minutes, with a small experiment you can run.
-- **[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)**: search 658 papers by title, author, or topic, and read the abstracts. There is also a [plain list](catalog.md).
+- **[Paper browser](https://asimfish.github.io/awesome_loop_transformer/)**: search 659 papers by title, author, or topic, and read the abstracts. There is also a [plain list](catalog.md).
 - **[Does looping win?](evidence.md)** 31 comparisons with standard transformers, with what each one holds equal.
 - **[Survey](survey/en/survey_en.md)**: what the research shows so far, in ten takeaways, and what is still open.
 - **[Open models and tools](models.md)**: 25 releases, with loop counts and licenses.
@@ -81,7 +81,7 @@ Each topic links to its full list. The papers on the right are good starting poi
 | [Stable training](catalog.md#stability-training-theory) | 28 | [Fixed-Point Reasoners](https://arxiv.org/abs/2606.18206) · [Loop-μP](https://arxiv.org/abs/2606.18524) · [Loop-count schedules](https://arxiv.org/abs/2611.29704) |
 | [Retrofitting trained models](catalog.md#retrofitting-training-free) | 35 | [Retrofitted Recurrence](https://arxiv.org/abs/2511.07384) · [LoopRes](https://arxiv.org/abs/2611.31094) · [There Is No Free Loop](https://arxiv.org/abs/2610.42030) |
 | [Post-training and RL](catalog.md#post-training-rl-for-looped-models) | 22 | [Rewarding latent trajectories](https://arxiv.org/abs/2602.10520) · [LoopRPT](https://arxiv.org/abs/2603.19714) · [Safety across depths](https://arxiv.org/abs/2610.10625) |
-| [Fast inference](catalog.md#efficiency-latency-kv-cache-quantization) | 74 | [Parallel samplers](https://arxiv.org/abs/2510.14961) · [LoopMax](https://arxiv.org/abs/2612.11533) · [LoopVQ](https://arxiv.org/abs/2611.05304) |
+| [Fast inference](catalog.md#efficiency-latency-kv-cache-quantization) | 75 | [Parallel samplers](https://arxiv.org/abs/2510.14961) · [LoopMax](https://arxiv.org/abs/2612.11533) · [LoopVQ](https://arxiv.org/abs/2611.05304) |
 | [Adaptive depth](catalog.md#adaptive-computation-halting) | 31 | [Mixture-of-Recursions](https://arxiv.org/abs/2507.10524) · [LoopFormer](https://arxiv.org/abs/2602.11451) · [Do halting heads save compute?](https://arxiv.org/abs/2610.32246) |
 | [Interpretability and safety](catalog.md#interpretability-latent-dynamics) | 44 | [Mechanistic analysis](https://arxiv.org/abs/2604.11791) · [Decoding Huginn](https://arxiv.org/abs/2507.02199) · [Do loops count as steps?](https://arxiv.org/abs/2612.25599) |
 | [Vision, robotics, and science](catalog.md#applications-cross-modal) | 129 | [Déjà View](https://arxiv.org/abs/2605.30215) · [Looped-DiT](https://arxiv.org/abs/2609.40305) · [Recurrent-Depth VLA](https://arxiv.org/abs/2602.07845) |
