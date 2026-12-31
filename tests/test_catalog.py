@@ -180,6 +180,9 @@ class GeneratorTests(unittest.TestCase):
                          f'<p>Use <strong>two</strong> <code>a&lt;b&gt;</code> <a href="{SITE["REPO_URL"]}/blob/main/models.md">notes</a>.</p>')
         self.assertIn(f'{SITE["REPO_URL"]}/blob/main/examples/tiny_loop.py', render("[code](examples/tiny_loop.py)"))
         self.assertEqual(render("- a\n- b"), "<ul><li>a</li><li>b</li></ul>")
+        # A URL may hold one balanced pair of parentheses, as Wikipedia URLs do.
+        self.assertEqual(render("See [Loop](https://en.wikipedia.org/wiki/Loop_(computing))."),
+                         '<p>See <a href="https://en.wikipedia.org/wiki/Loop_(computing)">Loop</a>.</p>')
         self.assertIn("<td>2</td>", render("| a | b |\n| --- | --- |\n| 1 | 2 |"))
         self.assertIn("**not bold**", render("```\n**not bold**\n```"))
 

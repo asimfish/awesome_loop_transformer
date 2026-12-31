@@ -47,7 +47,7 @@ def check_local(base, url):
 
 def markdown_refs(source):
     """Link targets in Markdown, including embedded HTML such as the logo."""
-    return re.findall(r"\]\(([^)]+)\)", source) + re.findall(r'\b(?:src|srcset|href)="([^"]+)"', source)
+    return re.findall(r"\]\(((?:[^()]|\([^()]*\))*)\)", source) + re.findall(r'\b(?:src|srcset|href)="([^"]+)"', source)
 
 def main():
     papers = json.loads((ROOT / "data/library.json").read_text(encoding="utf-8"))

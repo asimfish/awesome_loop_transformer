@@ -477,8 +477,9 @@ def inline(text):
             parts[n] = f"<code>{esc(part[1:-1])}</code>"
             continue
         part = esc(part).replace("&#x27;", "'").replace("&quot;", '"')
-        part = re.sub(r"!\[([^]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1">', part)
-        part = re.sub(r"\[([^]]+)\]\(([^)]+)\)", link, part)
+        # A target may hold one balanced pair of parentheses, as Wikipedia URLs do.
+        part = re.sub(r"!\[([^]]*)\]\(((?:[^()]|\([^()]*\))*)\)", r'<img src="\2" alt="\1">', part)
+        part = re.sub(r"\[([^]]+)\]\(((?:[^()]|\([^()]*\))*)\)", link, part)
         part = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", part)
         parts[n] = re.sub(r"(?<![*\w])\*([^*]+)\*(?![*\w])", r"<em>\1</em>", part)
     return "".join(parts)
