@@ -183,6 +183,7 @@ class GeneratorTests(unittest.TestCase):
         # A URL may hold one balanced pair of parentheses, as Wikipedia URLs do.
         self.assertEqual(render("See [Loop](https://en.wikipedia.org/wiki/Loop_(computing))."),
                          '<p>See <a href="https://en.wikipedia.org/wiki/Loop_(computing)">Loop</a>.</p>')
+        self.assertEqual(render("[empty]()"), "<p>[empty]()</p>")
         self.assertIn("<td>2</td>", render("| a | b |\n| --- | --- |\n| 1 | 2 |"))
         self.assertIn("**not bold**", render("```\n**not bold**\n```"))
 
