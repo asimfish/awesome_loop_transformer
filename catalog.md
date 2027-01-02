@@ -2,14 +2,14 @@
 
 [Back to the overview](README.md) · [Search with abstracts and filters](https://asimfish.github.io/awesome_loop_transformer/#library)
 
-658 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
+659 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
 
 The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints.
 
 - **Foundations & theory:** [Foundations & Precursors](#foundations-precursors) (36), [Theory: Expressivity, ICL & Length Generalization](#theory-expressivity-icl-length-generalization) (59)
 - **Architectures & pretraining:** [Scaled Pretraining](#scaled-pretraining) (80), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83)
 - **Training & adaptation:** [Stability & Training Theory](#stability-training-theory) (28), [Retrofitting & Training-Free](#retrofitting-training-free) (35), [Post-Training & RL for Looped Models](#post-training-rl-for-looped-models) (22)
-- **Inference & efficiency:** [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (74), [Adaptive Computation & Halting](#adaptive-computation-halting) (31)
+- **Inference & efficiency:** [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (75), [Adaptive Computation & Halting](#adaptive-computation-halting) (31)
 - **Analysis & applications:** [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (44), [Applications & Cross-Modal](#applications-cross-modal) (129)
 - **Surveys & related reasoning:** [Surveys](#surveys) (7), [Related: Latent Reasoning Beyond Looping](#related-latent-reasoning-beyond-looping) (30)
 
@@ -425,6 +425,7 @@ Distillation, preference optimization, and reinforcement learning across depths.
 
 Speculative decoding, cache sharing, compression, and serving systems.
 
+- [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794) (arXiv, 2026-12) · [Code](https://github.com/ZhixuDu/ROLM)
 - [Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU](https://arxiv.org/abs/2612.34918) (arXiv, 2026-12)
 - [Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models](https://arxiv.org/abs/2612.33353) (arXiv, 2026-12)
 - [Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs](https://arxiv.org/abs/2612.32117) (arXiv, 2026-12)
