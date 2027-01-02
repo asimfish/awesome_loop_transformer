@@ -234,6 +234,209 @@
     "cited_total": 0
   },
   {
+    "id": "loop-2612.41432",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
+    "published": "2026-12-24",
+    "added": "2027-01-02",
+    "arxiv": "2612.41432",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.41432"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/mbzuai-oryx/LoopedWSP"
+      }
+    ],
+    "core": false,
+    "category": "Foundations & theory",
+    "categories": [
+      "Foundations & theory"
+    ],
+    "tags": [
+      "Theory: Expressivity, ICL & Length Generalization"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.41143",
+    "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Mengqi Li, Xiao Li",
+    "published": "2026-12-24",
+    "added": "2027-01-02",
+    "arxiv": "2612.41143",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.41143"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ElementQi/looped-kv"
+      }
+    ],
+    "core": false,
+    "category": "Inference & efficiency",
+    "categories": [
+      "Inference & efficiency"
+    ],
+    "tags": [
+      "Efficiency: Latency, KV Cache & Quantization"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.39723",
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
+    "published": "2026-12-23",
+    "added": "2027-01-02",
+    "arxiv": "2612.39723",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.39723"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/simeronAI/marlin"
+      }
+    ],
+    "core": false,
+    "category": "Foundations & theory",
+    "categories": [
+      "Foundations & theory",
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Theory: Expressivity, ICL & Length Generalization",
+      "Post-Training & RL for Looped Models"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.39608",
+    "title": "Polyphase Looped Language Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge",
+    "published": "2026-12-23",
+    "added": "2027-01-02",
+    "arxiv": "2612.39608",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.39608"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models"
+      }
+    ],
+    "core": false,
+    "category": "Architectures & pretraining",
+    "categories": [
+      "Architectures & pretraining",
+      "Training & adaptation"
+    ],
+    "tags": [
+      "Scaled Pretraining",
+      "Stability & Training Theory"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.38938",
+    "title": "RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Daichi Watanabe",
+    "published": "2026-12-23",
+    "added": "2027-01-02",
+    "arxiv": "2612.38938",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.38938"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/i-Qbu/singul/tree/main/research/r8-k2"
+      }
+    ],
+    "core": false,
+    "category": "Inference & efficiency",
+    "categories": [
+      "Inference & efficiency"
+    ],
+    "tags": [
+      "Adaptive Computation & Halting",
+      "Efficiency: Latency, KV Cache & Quantization"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
+    "id": "loop-2612.38583",
+    "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": "Boxuan Jiang, Lingyu Li, Yingyuan Pu, Yang Yao, Yan Teng, Xia Hu",
+    "published": "2026-12-23",
+    "added": "2027-01-02",
+    "arxiv": "2612.38583",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.38583"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/smart-pigsy/reversal-blocking-cot"
+      }
+    ],
+    "core": false,
+    "category": "Analysis & applications",
+    "categories": [
+      "Analysis & applications"
+    ],
+    "tags": [
+      "Interpretability & Latent Dynamics"
+    ],
+    "summary": "",
+    "kind": "Paper",
+    "cited_here": 0,
+    "cited_recently": 0,
+    "cited_total": 0
+  },
+  {
     "id": "loop-2612.36998",
     "title": "Looping Can Improve LLM Self-Assessment",
     "year": 2026,

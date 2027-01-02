@@ -2,15 +2,15 @@
 
 [Back to the overview](README.md) · [Search with abstracts and filters](https://asimfish.github.io/awesome_loop_transformer/#library)
 
-659 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
+665 papers, each listed once under its main topic, newest first. Preprints show the month they were first posted; published papers show the venue year.
 
 The collection covers models that repeat layers with shared weights, compact recursive reasoners, and methods for training, serving, or analyzing them. Work on latent chain-of-thought is included only when it compares with or builds on looping. Inclusion is not an endorsement: most entries are preprints.
 
-- **Foundations & theory:** [Foundations & Precursors](#foundations-precursors) (36), [Theory: Expressivity, ICL & Length Generalization](#theory-expressivity-icl-length-generalization) (59)
-- **Architectures & pretraining:** [Scaled Pretraining](#scaled-pretraining) (80), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83)
+- **Foundations & theory:** [Foundations & Precursors](#foundations-precursors) (36), [Theory: Expressivity, ICL & Length Generalization](#theory-expressivity-icl-length-generalization) (61)
+- **Architectures & pretraining:** [Scaled Pretraining](#scaled-pretraining) (81), [Tiny Recursive Reasoners](#tiny-recursive-reasoners) (83)
 - **Training & adaptation:** [Stability & Training Theory](#stability-training-theory) (28), [Retrofitting & Training-Free](#retrofitting-training-free) (35), [Post-Training & RL for Looped Models](#post-training-rl-for-looped-models) (22)
-- **Inference & efficiency:** [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (75), [Adaptive Computation & Halting](#adaptive-computation-halting) (31)
-- **Analysis & applications:** [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (44), [Applications & Cross-Modal](#applications-cross-modal) (129)
+- **Inference & efficiency:** [Efficiency: Latency, KV Cache & Quantization](#efficiency-latency-kv-cache-quantization) (76), [Adaptive Computation & Halting](#adaptive-computation-halting) (32)
+- **Analysis & applications:** [Interpretability & Latent Dynamics](#interpretability-latent-dynamics) (45), [Applications & Cross-Modal](#applications-cross-modal) (129)
 - **Surveys & related reasoning:** [Surveys](#surveys) (7), [Related: Latent Reasoning Beyond Looping](#related-latent-reasoning-beyond-looping) (30)
 
 <a id="foundations-precursors"></a>
@@ -64,6 +64,8 @@ Universal Transformers, adaptive computation, deep equilibrium models, and early
 
 What looped models can represent, learn in context, and extrapolate to.
 
+- [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432) (arXiv, 2026-12) · [Code](https://github.com/mbzuai-oryx/LoopedWSP)
+- [Marlin: Recurrent KV Memory for Looped Language Models](https://arxiv.org/abs/2612.39723) (arXiv, 2026-12) · [Code](https://github.com/simeronAI/marlin)
 - [When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers](https://arxiv.org/abs/2612.33405) (arXiv, 2026-12) · [Code](https://github.com/haonan-xiao/looped-overthinking)
 - [Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences](https://arxiv.org/abs/2612.30035) (arXiv, 2026-12)
 - [How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks](https://arxiv.org/abs/2612.29078) (ICLR, 2027)
@@ -135,6 +137,7 @@ Recurrent-depth language models trained from scratch, including looped mixture-o
 - [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171) (arXiv, 2025-02) · [Code](https://github.com/seal-rg/recurrent-pretraining) · [Notes](reports/en/02_recurrent_depth_huginn.md) · [PDF](https://arxiv.org/pdf/2502.05171)
 - [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2606.18023) (arXiv, 2026-06) · [Model](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) · [Notes](reports/en/04_loopcoder_v2.md) · [PDF](https://arxiv.org/pdf/2606.18023)
 - [Loop the Loopies!](https://arxiv.org/abs/2607.16051) (arXiv, 2026-07) · [Model](https://huggingface.co/zitian-gao/Loopie-20B-A2B-preview) · [Notes](reports/en/05_loop_the_loopies.md) · [PDF](https://arxiv.org/pdf/2607.16051)
+- [Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608) (arXiv, 2026-12) · [Code](https://github.com/ndrsn0208/Polyphase-Looped-Language-Models)
 - [OmegaLoop: Towards Scalable Deep Looping in Language Models](https://arxiv.org/abs/2612.35519) (arXiv, 2026-12)
 - [HelixLoop: Scaling Looped Transformers with Loop Transition Blocks](https://arxiv.org/abs/2612.24497) (arXiv, 2026-12)
 - [Orthogonal Looped Transformer](https://arxiv.org/abs/2612.24410) (arXiv, 2026-12)
@@ -426,6 +429,7 @@ Distillation, preference optimization, and reinforcement learning across depths.
 Speculative decoding, cache sharing, compression, and serving systems.
 
 - [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794) (arXiv, 2026-12) · [Code](https://github.com/ZhixuDu/ROLM)
+- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](https://arxiv.org/abs/2612.41143) (arXiv, 2026-12) · [Code](https://github.com/ElementQi/looped-kv)
 - [Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU](https://arxiv.org/abs/2612.34918) (arXiv, 2026-12)
 - [Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models](https://arxiv.org/abs/2612.33353) (arXiv, 2026-12)
 - [Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs](https://arxiv.org/abs/2612.32117) (arXiv, 2026-12)
@@ -509,6 +513,7 @@ Speculative decoding, cache sharing, compression, and serving systems.
 
 Choosing how many loops each token or request receives.
 
+- [RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion](https://arxiv.org/abs/2612.38938) (arXiv, 2026-12) · [Code](https://github.com/i-Qbu/singul/tree/main/research/r8-k2)
 - [Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers](https://arxiv.org/abs/2612.32628) (arXiv, 2026-12)
 - [Closing the Loop with Fixed-Point Self-Attention](https://arxiv.org/abs/2611.40535) (NeurIPS, 2026)
 - [SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers](https://arxiv.org/abs/2611.31481) (arXiv, 2026-11)
@@ -549,6 +554,7 @@ Choosing how many loops each token or request receives.
 
 What each loop computes, and how depth affects safety and privacy.
 
+- [Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?](https://arxiv.org/abs/2612.38583) (arXiv, 2026-12) · [Code](https://github.com/smart-pigsy/reversal-blocking-cot)
 - [Looping Can Improve LLM Self-Assessment](https://arxiv.org/abs/2612.36998) (arXiv, 2026-12) · [Code](https://github.com/ShiyuNee/LoopConf)
 - [The Depth Tax: How Looped Language Models Spend Recurrence Across Languages](https://arxiv.org/abs/2612.35043) (arXiv, 2026-12)
 - [Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation](https://arxiv.org/abs/2612.32448) (arXiv, 2026-12)

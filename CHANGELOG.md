@@ -2,6 +2,17 @@
 
 Notable changes to the collection, newest first. Dates are collection snapshots.
 
+## 2027-01-02
+
+- Reviewed the seven papers in the [weekly report](https://github.com/asimfish/awesome_loop_transformer/issues/7) and added six, each with the authors' code. The catalog now has 665 entries.
+  - [Looped Weight-Space Programming](https://arxiv.org/abs/2612.41432): a language model writes the weights of looped transformers that run long algorithms.
+  - [Good Readers Can Be Poor Writers](https://arxiv.org/abs/2612.41143): how reusing cached keys and values across loops changes the cache itself.
+  - [Marlin](https://arxiv.org/abs/2612.39723): a memory that helps pretrained looped models combine two facts without writing out the steps.
+  - [Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608): predicts from several nearby states instead of one.
+  - [RefractLoop](https://arxiv.org/abs/2612.38938): adaptive depth that leaves the shared cache unchanged.
+  - [Reversal Blocking](https://arxiv.org/abs/2612.38583): which steps looped and standard models still have to write down.
+- Left out ACE Music v1 Flash, because its authors withdrew the report on December 31. [data/skipped.csv](data/skipped.csv) records the reason.
+
 ## 2026-12-31
 
 - Added [Read Once, Loop Many](https://arxiv.org/abs/2612.46794), on faster long-context decoding, with the authors' code. Thanks to [@ZhixuDu](https://github.com/ZhixuDu), one of its authors ([#20](https://github.com/asimfish/awesome_loop_transformer/pull/20)). The catalog now has 659 entries.
