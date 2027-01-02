@@ -4,3 +4,4 @@ arxiv,title,reason
 2612.35771,From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer,Diffusion theory primer; mentions looped diffusion transformers only in passing
 2612.36244,Post-Training Loops Do Work in Hybrid LLMs,Duplicate arXiv submission of 2612.35102
 2612.36551,Unifying Latent Denoiser with Decoder Makes Robust Image Generation,Diffusion denoiser with a shared decoder; not a looped transformer
+2612.40640,ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation,Withdrawn by its authors on 2026-12-31; reconsider if they post a corrected version

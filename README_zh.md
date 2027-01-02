@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-659-17675d" alt="659 篇论文"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2026--12--31-17675d" alt="更新于 2026-12-31"></a>
+  <a href="catalog.md"><img src="https://img.shields.io/badge/papers-665-17675d" alt="665 篇论文"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/updated-2027--01--02-17675d" alt="更新于 2027-01-02"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_4.0-596d75" alt="许可：CC BY 4.0"></a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## 内容
 
-- **[论文浏览器](https://asimfish.github.io/awesome_loop_transformer/)**：按标题、作者或主题搜索 659 篇论文并查看摘要，也可以看[完整列表](catalog.md)（英文）。
+- **[论文浏览器](https://asimfish.github.io/awesome_loop_transformer/)**：按标题、作者或主题搜索 665 篇论文并查看摘要，也可以看[完整列表](catalog.md)（英文）。
 - **[综述](survey/zh/survey_zh.md)**：发展脉络、十条结论、常见误读和未解问题（[PDF](survey/zh/survey_zh.pdf)）。
 - **[入门介绍](guide.md)**：十分钟讲清原理，附一个可以自己运行的小例子（英文）。
 - **[逐篇解读](reports/zh/)**：五篇核心论文，每篇开头有速览和示意图，结尾有术语小词典（[合订 PDF](reports/pdf/awesome_loop_transformer_report_zh.pdf)）。

@@ -5,7 +5,7 @@
 <id>https://asimfish.github.io/awesome_loop_transformer/feed.xml</id>
 <link rel="self" type="application/atom+xml" href="https://asimfish.github.io/awesome_loop_transformer/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://asimfish.github.io/awesome_loop_transformer/"/>
-<updated>2026-12-31T00:00:00Z</updated>
+<updated>2027-01-02T00:00:00Z</updated>
 <entry>
 <title>Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models</title>
 <id>https://arxiv.org/abs/2612.46794</id>
@@ -14,6 +14,60 @@
 <updated>2026-12-31T00:00:00Z</updated>
 <author><name>Zhixu Du</name></author><author><name>Yuhan Cheng</name></author><author><name>Hancheng Ye</name></author><author><name>Dongting Li</name></author><author><name>Mingyuan Ma</name></author><author><name>Hai Helen Li</name></author><author><name>Yiran Chen</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
 <summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+<id>https://arxiv.org/abs/2612.41432</id>
+<link href="https://arxiv.org/abs/2612.41432"/>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Abdelrahman Elsayed</name></author><author><name>Ahmed Heakl</name></author><author><name>Abdelrahman Shaker</name></author><author><name>Fahad Khan</name></author><author><name>Salman Khan</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
+</entry>
+<entry>
+<title>Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.41143</id>
+<link href="https://arxiv.org/abs/2612.41143"/>
+<published>2026-12-24T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Mengqi Li</name></author><author><name>Xiao Li</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Marlin: Recurrent KV Memory for Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.39723</id>
+<link href="https://arxiv.org/abs/2612.39723"/>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Konstantinos Sarantinos</name></author><author><name>Gregory Sarantinos</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/><category term="Post-Training &amp; RL for Looped Models"/>
+<summary>Theory: Expressivity, ICL &amp; Length Generalization · Post-Training &amp; RL for Looped Models</summary>
+</entry>
+<entry>
+<title>Polyphase Looped Language Models</title>
+<id>https://arxiv.org/abs/2612.39608</id>
+<link href="https://arxiv.org/abs/2612.39608"/>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Zekun Wang</name></author><author><name>Shijie Geng</name></author><author><name>Huiyuan Chen</name></author><author><name>Chuanneng Sun</name></author><author><name>Zekai Wang</name></author><author><name>Yingqiang Ge</name></author><category term="Scaled Pretraining"/><category term="Stability &amp; Training Theory"/>
+<summary>Scaled Pretraining · Stability &amp; Training Theory</summary>
+</entry>
+<entry>
+<title>RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion</title>
+<id>https://arxiv.org/abs/2612.38938</id>
+<link href="https://arxiv.org/abs/2612.38938"/>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Daichi Watanabe</name></author><category term="Adaptive Computation &amp; Halting"/><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
+<summary>Adaptive Computation &amp; Halting · Efficiency: Latency, KV Cache &amp; Quantization</summary>
+</entry>
+<entry>
+<title>Reversal Blocking: Which Steps Must Stay in a Transformer&#x27;s Chain of Thought?</title>
+<id>https://arxiv.org/abs/2612.38583</id>
+<link href="https://arxiv.org/abs/2612.38583"/>
+<published>2026-12-23T00:00:00Z</published>
+<updated>2027-01-02T00:00:00Z</updated>
+<author><name>Boxuan Jiang</name></author><author><name>Lingyu Li</name></author><author><name>Yingyuan Pu</name></author><author><name>Yang Yao</name></author><author><name>Yan Teng</name></author><author><name>Xia Hu</name></author><category term="Interpretability &amp; Latent Dynamics"/>
+<summary>Interpretability &amp; Latent Dynamics</summary>
 </entry>
 <entry>
 <title>Looping Can Improve LLM Self-Assessment</title>
@@ -401,59 +455,5 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <author><name>Yerzhigit Issa</name></author><author><name>Alua Makpyr</name></author><author><name>Nurdana Bakytzhan</name></author><author><name>Asylnur Isagali</name></author><author><name>Arlan Baikurazov</name></author><author><name>Makhambet Aldabergenov</name></author><author><name>Sanzhar Kali</name></author><author><name>Marua Makpyr</name></author><category term="Tiny Recursive Reasoners"/><category term="Scaled Pretraining"/>
 <summary>Tiny Recursive Reasoners · Scaled Pretraining</summary>
-</entry>
-<entry>
-<title>LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity</title>
-<id>https://arxiv.org/abs/2612.20507</id>
-<link href="https://arxiv.org/abs/2612.20507"/>
-<published>2026-12-13T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Sukmin Cho</name></author><author><name>Jihoon Kim</name></author><author><name>Seungjae Moon</name></author><author><name>Sangjin Choi</name></author><author><name>Youngjin Kwon</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/>
-<summary>Efficiency: Latency, KV Cache &amp; Quantization</summary>
-</entry>
-<entry>
-<title>The Cost of Pruning Looped Language Models</title>
-<id>https://arxiv.org/abs/2612.20448</id>
-<link href="https://arxiv.org/abs/2612.20448"/>
-<published>2026-12-13T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Aakash Kumar Nain</name></author><author><name>Ayush Thakur</name></author><author><name>Anmol Sharma</name></author><category term="Efficiency: Latency, KV Cache &amp; Quantization"/><category term="Interpretability &amp; Latent Dynamics"/>
-<summary>Efficiency: Latency, KV Cache &amp; Quantization · Interpretability &amp; Latent Dynamics</summary>
-</entry>
-<entry>
-<title>ReCoIL: Recognition-Control Inertia in Looped Language Models</title>
-<id>https://arxiv.org/abs/2612.20316</id>
-<link href="https://arxiv.org/abs/2612.20316"/>
-<published>2026-12-12T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Wang Rui</name></author><category term="Interpretability &amp; Latent Dynamics"/>
-<summary>Interpretability &amp; Latent Dynamics</summary>
-</entry>
-<entry>
-<title>Autonomous Self-Optimization of a Variable-Loop Transformer</title>
-<id>https://arxiv.org/abs/2612.19950</id>
-<link href="https://arxiv.org/abs/2612.19950"/>
-<published>2026-12-12T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Canyon Grey Dell&#x27;Omo</name></author><category term="Post-Training &amp; RL for Looped Models"/>
-<summary>Post-Training &amp; RL for Looped Models</summary>
-</entry>
-<entry>
-<title>Light the Corners: Slot-Memories Control Information Highways over Loops</title>
-<id>https://arxiv.org/abs/2612.19736</id>
-<link href="https://arxiv.org/abs/2612.19736"/>
-<published>2026-12-12T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Shan Zhang</name></author><author><name>Stephen Gould</name></author><author><name>Anton van den Hengel</name></author><category term="Scaled Pretraining"/>
-<summary>Scaled Pretraining</summary>
-</entry>
-<entry>
-<title>PoFormer: Recurrent Pointer Addressing for Length Generalization</title>
-<id>https://arxiv.org/abs/2612.19518</id>
-<link href="https://arxiv.org/abs/2612.19518"/>
-<published>2026-12-12T00:00:00Z</published>
-<updated>2026-12-22T00:00:00Z</updated>
-<author><name>Entang Wang</name></author><author><name>Tianze Chang</name></author><author><name>Michael Hahn</name></author><category term="Theory: Expressivity, ICL &amp; Length Generalization"/>
-<summary>Theory: Expressivity, ICL &amp; Length Generalization</summary>
 </entry>
 </feed>
