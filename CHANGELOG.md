@@ -2,6 +2,11 @@
 
 Notable changes to the collection, newest first. Dates are collection snapshots.
 
+## 2026-12-31
+
+- Added [Read Once, Loop Many](https://arxiv.org/abs/2612.46794), on faster long-context decoding, with the authors' code. Thanks to [@ZhixuDu](https://github.com/ZhixuDu), one of its authors ([#20](https://github.com/asimfish/awesome_loop_transformer/pull/20)). The catalog now has 659 entries.
+- Links whose address contains parentheses, such as many Wikipedia pages, now work in the introduction and are checked in full. Thanks to [@muhammadrauf786](https://github.com/muhammadrauf786) for the report and the fix ([#19](https://github.com/asimfish/awesome_loop_transformer/pull/19)).
+
 ## 2026-12-24
 
 - **New [popular papers](popular.md) page.** It ranks papers by citations from the other papers in this collection, not by total citations, and lists the leaders, rising papers, new papers that are already noticed, and the top three in each topic. The website can sort by the same counts.
